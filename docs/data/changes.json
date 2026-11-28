@@ -4,52 +4,57 @@
     {
       "id": "evaa-protocol",
       "name": "EVAA Protocol",
-      "score": 53
+      "score": 57
+    },
+    {
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
+      "score": 55
     },
     {
       "id": "usdu",
       "name": "USDu",
-      "score": 53
+      "score": 55
     },
     {
-      "id": "laqira-protocol",
-      "name": "Laqira Protocol",
-      "score": 49
+      "id": "sogni-ai",
+      "name": "Sogni AI",
+      "score": 52
     },
     {
       "id": "nkyc-token",
       "name": "NKYC Token",
-      "score": 47
-    },
-    {
-      "id": "puffer-finance",
-      "name": "Puffer",
-      "score": 45
+      "score": 46
     },
     {
       "id": "radicle",
       "name": "Radworks",
-      "score": 44
+      "score": 43
+    },
+    {
+      "id": "affine",
+      "name": "affine",
+      "score": 38
+    },
+    {
+      "id": "pocket-network",
+      "name": "Pocket Network",
+      "score": 34
     },
     {
       "id": "hunt-token",
       "name": "Hunt",
-      "score": 30
+      "score": 32
+    },
+    {
+      "id": "variational-x",
+      "name": "Variational X",
+      "score": 31
     },
     {
       "id": "mass-vehicle-ledger",
       "name": "MVL",
       "score": 27
-    },
-    {
-      "id": "metadium",
-      "name": "Metadium",
-      "score": 23
-    },
-    {
-      "id": "ergo",
-      "name": "Ergo",
-      "score": 20
     }
   ],
   "left": [
@@ -59,8 +64,23 @@
       "reason": "low volume"
     },
     {
-      "id": "anime",
-      "name": "anime",
+      "id": "airtor-protocol",
+      "name": "ANyONe Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "apro",
+      "name": "apro",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bitcast",
+      "name": "bitcast",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "caldera",
+      "name": "caldera",
       "reason": "dropped out of top N"
     },
     {
@@ -89,6 +109,21 @@
       "reason": "low volume"
     },
     {
+      "id": "lorenzo-protocol",
+      "name": "lorenzo-protocol",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "mag7-ssi",
+      "name": "MAG7.ssi",
+      "reason": "low volume"
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "reason": "low volume"
+    },
+    {
       "id": "pepe-wojak",
       "name": "pepe-wojak",
       "reason": "dropped out of top N"
@@ -99,8 +134,23 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "railgun",
+      "name": "Railgun",
+      "reason": "low volume"
+    },
+    {
       "id": "rekt-4",
       "name": "Rekt",
+      "reason": "low volume"
+    },
+    {
+      "id": "super-iguana",
+      "name": "super-iguana",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
       "reason": "low volume"
     },
     {
@@ -111,6 +161,16 @@
     {
       "id": "token-pocket",
       "name": "TokenPocket Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "vvs-finance",
+      "name": "VVS Finance",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
