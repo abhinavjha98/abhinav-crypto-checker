@@ -2,24 +2,44 @@
   "compared_to": "2026-11-28",
   "entered": [
     {
-      "id": "super-iguana",
-      "name": "Super Iguana",
-      "score": 61
+      "id": "fight-2",
+      "name": "FIGHT",
+      "score": 71
     },
     {
-      "id": "kernel-2",
-      "name": "KernelDAO",
-      "score": 56
+      "id": "mag7-ssi",
+      "name": "MAG7.ssi",
+      "score": 58
     },
     {
       "id": "apro",
       "name": "Apro",
-      "score": 55
+      "score": 57
     },
     {
-      "id": "laqira-protocol",
-      "name": "Laqira Protocol",
+      "id": "super-iguana",
+      "name": "Super Iguana",
+      "score": 51
+    },
+    {
+      "id": "kernel-2",
+      "name": "KernelDAO",
       "score": 50
+    },
+    {
+      "id": "starpower",
+      "name": "Starpower",
+      "score": 50
+    },
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 48
+    },
+    {
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 46
     },
     {
       "id": "vin-2",
@@ -27,24 +47,59 @@
       "score": 44
     },
     {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 36
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "score": 43
     },
     {
-      "id": "chutes",
-      "name": "Chutes",
-      "score": 36
+      "id": "rekt-4",
+      "name": "Rekt",
+      "score": 41
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 29
+      "id": "pepe-intelligence",
+      "name": "Pepe Intelligence",
+      "score": 39
+    },
+    {
+      "id": "fartboy",
+      "name": "Fartboy",
+      "score": 39
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 38
     },
     {
       "id": "nano",
       "name": "Nano",
+      "score": 31
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 30
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 30
+    },
+    {
+      "id": "metadium",
+      "name": "Metadium",
       "score": 27
+    },
+    {
+      "id": "arcblock",
+      "name": "Arcblock",
+      "score": 26
+    },
+    {
+      "id": "burnedfi",
+      "name": "BurnedFi",
+      "score": 24
     }
   ],
   "left": [
@@ -74,9 +129,19 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "figure-heloc",
+      "name": "Figure Heloc",
+      "reason": "low volume"
+    },
+    {
       "id": "gama-token",
       "name": "Gama Token",
       "reason": "low volume"
+    },
+    {
+      "id": "grvt",
+      "name": "grvt",
+      "reason": "dropped out of top N"
     },
     {
       "id": "iota-2",
@@ -89,24 +154,14 @@
       "reason": "low volume"
     },
     {
-      "id": "meme-horse",
-      "name": "MEME HORSE",
+      "id": "medibloc",
+      "name": "Medibloc",
       "reason": "low volume"
-    },
-    {
-      "id": "omega-labs",
-      "name": "omega-labs",
-      "reason": "dropped out of top N"
     },
     {
       "id": "pocket-network",
       "name": "Pocket Network",
       "reason": "low volume"
-    },
-    {
-      "id": "pumpchan",
-      "name": "pumpchan",
-      "reason": "dropped out of top N"
     },
     {
       "id": "radicle",
@@ -119,19 +174,24 @@
       "reason": "low volume"
     },
     {
-      "id": "rollbit-coin",
-      "name": "Rollbit Coin",
-      "reason": "low volume"
-    },
-    {
       "id": "targon",
       "name": "Targon",
       "reason": "low volume"
     },
     {
+      "id": "the-innovation-game",
+      "name": "the-innovation-game",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "tokamak-network",
       "name": "Tokamak Network",
       "reason": "low volume"
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "reason": "dropped out of top N"
     },
     {
       "id": "variational-x",
