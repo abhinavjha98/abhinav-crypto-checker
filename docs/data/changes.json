@@ -2,24 +2,49 @@
   "compared_to": "2026-11-28",
   "entered": [
     {
-      "id": "caldera",
-      "name": "Caldera",
-      "score": 47
+      "id": "super-iguana",
+      "name": "Super Iguana",
+      "score": 61
     },
     {
-      "id": "kaio",
-      "name": "KAIO",
-      "score": 37
+      "id": "kernel-2",
+      "name": "KernelDAO",
+      "score": 56
     },
     {
-      "id": "nano",
-      "name": "Nano",
-      "score": 29
+      "id": "apro",
+      "name": "Apro",
+      "score": 55
+    },
+    {
+      "id": "laqira-protocol",
+      "name": "Laqira Protocol",
+      "score": 50
+    },
+    {
+      "id": "vin-2",
+      "name": "VulgarTycoon",
+      "score": 44
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 36
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "score": 36
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
       "score": 29
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "score": 27
     }
   ],
   "left": [
@@ -29,8 +54,53 @@
       "reason": "low volume"
     },
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
+      "id": "apyusd",
+      "name": "apyUSD",
+      "reason": "low volume"
+    },
+    {
+      "id": "axis-robotics",
+      "name": "axis-robotics",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bim-2",
+      "name": "BIM",
+      "reason": "low volume"
+    },
+    {
+      "id": "cyberconnect",
+      "name": "cyberconnect",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "gama-token",
+      "name": "Gama Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "iota-2",
+      "name": "iota",
+      "reason": "low volume"
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "reason": "low volume"
+    },
+    {
+      "id": "meme-horse",
+      "name": "MEME HORSE",
+      "reason": "low volume"
+    },
+    {
+      "id": "omega-labs",
+      "name": "omega-labs",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "pocket-network",
+      "name": "Pocket Network",
       "reason": "low volume"
     },
     {
@@ -44,6 +114,11 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "rich-kids-of-tao",
+      "name": "Green Compute",
+      "reason": "low volume"
+    },
+    {
       "id": "rollbit-coin",
       "name": "Rollbit Coin",
       "reason": "low volume"
@@ -54,9 +129,14 @@
       "reason": "low volume"
     },
     {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
       "reason": "low volume"
+    },
+    {
+      "id": "variational-x",
+      "name": "variational-x",
+      "reason": "dropped out of top N"
     }
   ]
 }
