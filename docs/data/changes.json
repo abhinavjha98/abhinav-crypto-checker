@@ -4,12 +4,12 @@
     {
       "id": "fight-2",
       "name": "FIGHT",
-      "score": 71
+      "score": 72
     },
     {
       "id": "mag7-ssi",
       "name": "MAG7.ssi",
-      "score": 58
+      "score": 59
     },
     {
       "id": "apro",
@@ -19,21 +19,26 @@
     {
       "id": "super-iguana",
       "name": "Super Iguana",
+      "score": 54
+    },
+    {
+      "id": "goatseus-maximus",
+      "name": "Goatseus Maximus",
       "score": 51
     },
     {
       "id": "kernel-2",
       "name": "KernelDAO",
-      "score": 50
-    },
-    {
-      "id": "starpower",
-      "name": "Starpower",
-      "score": 50
+      "score": 51
     },
     {
       "id": "bitdca",
       "name": "BitDCA",
+      "score": 49
+    },
+    {
+      "id": "laqira-protocol",
+      "name": "Laqira Protocol",
       "score": 48
     },
     {
@@ -49,7 +54,7 @@
     {
       "id": "swissborg",
       "name": "SwissBorg",
-      "score": 43
+      "score": 42
     },
     {
       "id": "rekt-4",
@@ -57,24 +62,9 @@
       "score": 41
     },
     {
-      "id": "pepe-intelligence",
-      "name": "Pepe Intelligence",
-      "score": 39
-    },
-    {
       "id": "fartboy",
       "name": "Fartboy",
-      "score": 39
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 38
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "score": 31
+      "score": 40
     },
     {
       "id": "tacit-token",
@@ -82,19 +72,14 @@
       "score": 30
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "bitcast",
+      "name": "Bitcast",
       "score": 30
     },
     {
-      "id": "metadium",
-      "name": "Metadium",
-      "score": 27
-    },
-    {
-      "id": "arcblock",
-      "name": "Arcblock",
-      "score": 26
+      "id": "nano",
+      "name": "Nano",
+      "score": 29
     },
     {
       "id": "burnedfi",
@@ -169,23 +154,18 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "rich-kids-of-tao",
-      "name": "Green Compute",
-      "reason": "low volume"
-    },
-    {
       "id": "targon",
       "name": "Targon",
       "reason": "low volume"
     },
     {
-      "id": "the-innovation-game",
-      "name": "the-innovation-game",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "tokamak-network",
       "name": "Tokamak Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
       "reason": "low volume"
     },
     {
