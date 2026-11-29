@@ -1,176 +1,61 @@
 {
-  "compared_to": "2026-11-27",
+  "compared_to": "2026-11-28",
   "entered": [
     {
-      "id": "evaa-protocol",
-      "name": "EVAA Protocol",
-      "score": 57
-    },
-    {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "score": 55
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "score": 55
-    },
-    {
-      "id": "sogni-ai",
-      "name": "Sogni AI",
-      "score": 52
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 46
-    },
-    {
-      "id": "radicle",
-      "name": "Radworks",
-      "score": 43
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 38
-    },
-    {
-      "id": "pocket-network",
-      "name": "Pocket Network",
-      "score": 34
-    },
-    {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "score": 32
-    },
-    {
-      "id": "variational-x",
-      "name": "Variational X",
-      "score": 31
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "score": 27
-    }
-  ],
-  "left": [
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "reason": "low volume"
-    },
-    {
-      "id": "airtor-protocol",
-      "name": "ANyONe Protocol",
-      "reason": "low volume"
-    },
-    {
-      "id": "apro",
-      "name": "apro",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bitcast",
-      "name": "bitcast",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "caldera",
-      "name": "caldera",
-      "reason": "dropped out of top N"
+      "name": "Caldera",
+      "score": 47
     },
     {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "reason": "low volume"
-    },
-    {
-      "id": "freysa-ai",
-      "name": "freysa-ai",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "reason": "low volume"
-    },
-    {
-      "id": "kernel-2",
-      "name": "kernel-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "lcx",
-      "name": "LCX",
-      "reason": "low volume"
-    },
-    {
-      "id": "lorenzo-protocol",
-      "name": "lorenzo-protocol",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "mag7-ssi",
-      "name": "MAG7.ssi",
-      "reason": "low volume"
+      "id": "kaio",
+      "name": "KAIO",
+      "score": 37
     },
     {
       "id": "nano",
       "name": "Nano",
-      "reason": "low volume"
-    },
-    {
-      "id": "pepe-wojak",
-      "name": "pepe-wojak",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "perle",
-      "name": "perle",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "reason": "low volume"
-    },
-    {
-      "id": "rekt-4",
-      "name": "Rekt",
-      "reason": "low volume"
-    },
-    {
-      "id": "super-iguana",
-      "name": "super-iguana",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "reason": "low volume"
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "token-pocket",
-      "name": "TokenPocket Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "vvs-finance",
-      "name": "VVS Finance",
-      "reason": "low volume"
+      "score": 29
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
+      "score": 29
+    }
+  ],
+  "left": [
+    {
+      "id": "affine",
+      "name": "affine",
+      "reason": "low volume"
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "reason": "low volume"
+    },
+    {
+      "id": "pumpchan",
+      "name": "pumpchan",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "radicle",
+      "name": "radicle",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "rollbit-coin",
+      "name": "Rollbit Coin",
+      "reason": "low volume"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
       "reason": "low volume"
     }
   ]
