@@ -1,226 +1,136 @@
 {
-  "compared_to": "2026-11-29",
+  "compared_to": "2026-11-30",
   "entered": [
     {
-      "id": "grvt",
-      "name": "GRVT Token",
-      "score": 59
+      "id": "starpower",
+      "name": "Starpower",
+      "score": 57
     },
-    {
-      "id": "extended-2",
-      "name": "Extended",
-      "score": 58
-    },
-    {
-      "id": "perle",
-      "name": "Perle",
-      "score": 54
-    },
-    {
-      "id": "bitlight",
-      "name": "Bitlight",
-      "score": 53
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 47
-    },
-    {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "score": 47
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "score": 46
-    },
-    {
-      "id": "figure-heloc",
-      "name": "Figure Heloc",
-      "score": 46
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 45
-    },
-    {
-      "id": "wojak-8",
-      "name": "wojak",
-      "score": 43
-    },
-    {
-      "id": "targon",
-      "name": "Targon",
-      "score": 43
-    },
-    {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "score": 42
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 41
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 38
-    },
-    {
-      "id": "chutes",
-      "name": "Chutes",
-      "score": 37
-    },
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "score": 36
-    },
-    {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "score": 36
-    },
-    {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "score": 35
-    },
-    {
-      "id": "iota-2",
-      "name": "iota",
-      "score": 35
-    },
-    {
-      "id": "power-protocol",
-      "name": "Power Protocol",
-      "score": 32
-    },
-    {
-      "id": "tx",
-      "name": "tx",
-      "score": 31
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 30
-    },
-    {
-      "id": "airtor-protocol",
-      "name": "ANyONe Protocol",
-      "score": 28
-    }
-  ],
-  "left": [
     {
       "id": "antfun",
-      "name": "antfun",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "apro",
-      "name": "apro",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "asset",
-      "name": "REAL",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitcast",
-      "name": "bitcast",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "reason": "low volume"
-    },
-    {
-      "id": "blur",
-      "name": "blur",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "burnedfi",
-      "name": "BurnedFi",
-      "reason": "low volume"
-    },
-    {
-      "id": "evaa-protocol",
-      "name": "EVAA Protocol",
-      "reason": "price too high"
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "reason": "low volume"
+      "name": "AntFun",
+      "score": 56
     },
     {
       "id": "goatseus-maximus",
-      "name": "goatseus-maximus",
-      "reason": "dropped out of top N"
+      "name": "Goatseus Maximus",
+      "score": 52
     },
     {
-      "id": "goldfish-gold",
-      "name": "Goldfish Gold",
-      "reason": "low volume"
+      "id": "gama-token",
+      "name": "Gama Token",
+      "score": 52
     },
     {
       "id": "hastra-auto",
       "name": "Hastra AUTO",
-      "reason": "low volume"
+      "score": 52
     },
     {
-      "id": "kernel-2",
-      "name": "kernel-2",
-      "reason": "dropped out of top N"
+      "id": "bim-2",
+      "name": "BIM",
+      "score": 51
     },
     {
-      "id": "nano",
-      "name": "Nano",
-      "reason": "low volume"
+      "id": "wojak-5",
+      "name": "wojak",
+      "score": 50
     },
     {
-      "id": "omega-labs",
-      "name": "omega-labs",
-      "reason": "dropped out of top N"
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "score": 43
     },
     {
-      "id": "portal-2",
-      "name": "portal-2",
-      "reason": "dropped out of top N"
+      "id": "apriori",
+      "name": "Capricorn",
+      "score": 43
     },
     {
       "id": "rekt-4",
       "name": "Rekt",
+      "score": 40
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 37
+    },
+    {
+      "id": "omega-labs",
+      "name": "OMEGA Labs",
+      "score": 35
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "score": 34
+    },
+    {
+      "id": "pocket-network",
+      "name": "Pocket Network",
+      "score": 34
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "score": 30
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "score": 30
+    }
+  ],
+  "left": [
+    {
+      "id": "bc-token",
+      "name": "BCGame Coin",
       "reason": "low volume"
     },
     {
-      "id": "super-iguana",
-      "name": "super-iguana",
+      "id": "chutes",
+      "name": "Chutes",
+      "reason": "price too high"
+    },
+    {
+      "id": "dkargo",
+      "name": "dkargo",
       "reason": "dropped out of top N"
     },
     {
-      "id": "the-innovation-game",
-      "name": "the-innovation-game",
+      "id": "grvt",
+      "name": "grvt",
       "reason": "dropped out of top N"
     },
     {
-      "id": "usdu",
-      "name": "USDu",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
       "reason": "low volume"
     },
     {
-      "id": "vin-2",
-      "name": "VulgarTycoon",
+      "id": "pumpchan",
+      "name": "pumpchan",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
+      "reason": "low volume"
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "reason": "low volume"
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
