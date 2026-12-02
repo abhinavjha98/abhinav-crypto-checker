@@ -1,136 +1,171 @@
 {
-  "compared_to": "2026-11-30",
+  "compared_to": "2026-12-01",
   "entered": [
     {
-      "id": "starpower",
-      "name": "Starpower",
-      "score": 57
+      "id": "super-inu-2",
+      "name": "Super Inu",
+      "score": 67
     },
     {
-      "id": "antfun",
-      "name": "AntFun",
-      "score": 56
+      "id": "grvt",
+      "name": "GRVT Token",
+      "score": 60
     },
     {
-      "id": "goatseus-maximus",
-      "name": "Goatseus Maximus",
-      "score": 52
+      "id": "bitlayer-bitvm",
+      "name": "Bitlayer",
+      "score": 60
     },
     {
-      "id": "gama-token",
-      "name": "Gama Token",
-      "score": 52
+      "id": "usdai",
+      "name": "USDai",
+      "score": 58
     },
     {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "score": 52
+      "id": "kernel-2",
+      "name": "KernelDAO",
+      "score": 53
     },
     {
-      "id": "bim-2",
-      "name": "BIM",
+      "id": "apro",
+      "name": "Apro",
+      "score": 53
+    },
+    {
+      "id": "claudia-2",
+      "name": "Claudia",
       "score": 51
     },
     {
-      "id": "wojak-5",
-      "name": "wojak",
-      "score": 50
+      "id": "blur",
+      "name": "Blur",
+      "score": 48
     },
     {
-      "id": "qanplatform",
-      "name": "QANplatform",
-      "score": 43
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "score": 47
     },
     {
-      "id": "apriori",
-      "name": "Capricorn",
-      "score": 43
-    },
-    {
-      "id": "rekt-4",
-      "name": "Rekt",
+      "id": "chutes",
+      "name": "Chutes",
       "score": 40
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 37
+      "id": "playnance",
+      "name": "Playnance",
+      "score": 33
     },
     {
-      "id": "omega-labs",
-      "name": "OMEGA Labs",
-      "score": 35
+      "id": "gradients",
+      "name": "Gradients",
+      "score": 32
     },
     {
-      "id": "lcx",
-      "name": "LCX",
-      "score": 34
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 32
     },
     {
-      "id": "pocket-network",
-      "name": "Pocket Network",
-      "score": 34
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "score": 30
-    },
-    {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
+      "id": "templar",
+      "name": "\u03c4emplar",
       "score": 30
     }
   ],
   "left": [
     {
-      "id": "bc-token",
-      "name": "BCGame Coin",
+      "id": "ao-computer",
+      "name": "ao Computer",
       "reason": "low volume"
     },
     {
-      "id": "chutes",
-      "name": "Chutes",
-      "reason": "price too high"
+      "id": "bim-2",
+      "name": "BIM",
+      "reason": "low volume"
     },
     {
-      "id": "dkargo",
-      "name": "dkargo",
+      "id": "bitlight",
+      "name": "bitlight",
       "reason": "dropped out of top N"
     },
     {
-      "id": "grvt",
-      "name": "grvt",
+      "id": "bora",
+      "name": "BORA",
+      "reason": "low volume"
+    },
+    {
+      "id": "centrifuge-2",
+      "name": "centrifuge-2",
       "reason": "dropped out of top N"
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "pumpchan",
-      "name": "pumpchan",
+      "id": "coredaoorg",
+      "name": "coredaoorg",
       "reason": "dropped out of top N"
     },
     {
-      "id": "railgun",
-      "name": "Railgun",
+      "id": "fartboy",
+      "name": "Fartboy",
       "reason": "low volume"
     },
     {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
+      "id": "goatseus-maximus",
+      "name": "goatseus-maximus",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hunt-token",
+      "name": "Hunt",
       "reason": "low volume"
     },
     {
-      "id": "tx",
-      "name": "tx",
+      "id": "incentiv",
+      "name": "Incentiv",
       "reason": "low volume"
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "laqira-protocol",
+      "name": "laqira-protocol",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "reason": "low volume"
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "reason": "low volume"
+    },
+    {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "reason": "low volume"
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "reason": "low volume"
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "wojak-5",
+      "name": "wojak-5",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
       "reason": "low volume"
     }
   ]
