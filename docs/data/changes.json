@@ -1,172 +1,227 @@
 {
-  "compared_to": "2026-12-01",
+  "compared_to": "2026-12-02",
   "entered": [
     {
-      "id": "super-inu-2",
-      "name": "Super Inu",
-      "score": 67
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "score": 72
     },
     {
-      "id": "grvt",
-      "name": "GRVT Token",
-      "score": 60
-    },
-    {
-      "id": "bitlayer-bitvm",
-      "name": "Bitlayer",
-      "score": 60
-    },
-    {
-      "id": "usdai",
-      "name": "USDai",
-      "score": 58
-    },
-    {
-      "id": "kernel-2",
-      "name": "KernelDAO",
-      "score": 53
-    },
-    {
-      "id": "apro",
-      "name": "Apro",
-      "score": 53
-    },
-    {
-      "id": "claudia-2",
-      "name": "Claudia",
-      "score": 51
-    },
-    {
-      "id": "blur",
-      "name": "Blur",
-      "score": 48
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 47
-    },
-    {
-      "id": "chutes",
-      "name": "Chutes",
-      "score": 40
-    },
-    {
-      "id": "playnance",
-      "name": "Playnance",
-      "score": 33
-    },
-    {
-      "id": "gradients",
-      "name": "Gradients",
-      "score": 32
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 32
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "score": 30
-    }
-  ],
-  "left": [
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
-    },
-    {
-      "id": "bim-2",
-      "name": "BIM",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitlight",
-      "name": "bitlight",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
-    },
-    {
-      "id": "centrifuge-2",
-      "name": "centrifuge-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "coredaoorg",
-      "name": "coredaoorg",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "fartboy",
-      "name": "Fartboy",
-      "reason": "low volume"
-    },
-    {
-      "id": "goatseus-maximus",
-      "name": "goatseus-maximus",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "reason": "low volume"
+      "id": "evaa-protocol",
+      "name": "EVAA Protocol",
+      "score": 65
     },
     {
       "id": "incentiv",
       "name": "Incentiv",
-      "reason": "low volume"
+      "score": 62
     },
     {
-      "id": "laqira-protocol",
-      "name": "laqira-protocol",
-      "reason": "dropped out of top N"
+      "id": "axis-robotics",
+      "name": "Axis Robotics",
+      "score": 61
     },
     {
-      "id": "lcx",
-      "name": "LCX",
-      "reason": "low volume"
+      "id": "quantum-inu",
+      "name": "Quantum Inu",
+      "score": 58
     },
     {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
-      "reason": "low volume"
+      "id": "centrifuge-2",
+      "name": "Centrifuge",
+      "score": 56
     },
     {
-      "id": "qanplatform",
-      "name": "QANplatform",
-      "reason": "low volume"
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 51
     },
     {
       "id": "quantum-resistant-ledger",
       "name": "Quantum Resistant Ledger",
-      "reason": "low volume"
+      "score": 48
     },
     {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "reason": "low volume"
+      "id": "pact-2",
+      "name": "PACT",
+      "score": 46
     },
     {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "wojak-5",
-      "name": "wojak-5",
-      "reason": "dropped out of top N"
+      "id": "tree-capital",
+      "name": "Tree",
+      "score": 45
     },
     {
       "id": "zano",
       "name": "Zano",
+      "score": 45
+    },
+    {
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 44
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 43
+    },
+    {
+      "id": "billions-network",
+      "name": "Billions Network",
+      "score": 42
+    },
+    {
+      "id": "credible-finance",
+      "name": "Credible Finance",
+      "score": 42
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 41
+    },
+    {
+      "id": "idlemine",
+      "name": "IdleMine",
+      "score": 41
+    },
+    {
+      "id": "cargox",
+      "name": "CargoX",
+      "score": 39
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
+      "score": 38
+    },
+    {
+      "id": "vvs-finance",
+      "name": "VVS Finance",
+      "score": 37
+    },
+    {
+      "id": "fartboy",
+      "name": "Fartboy",
+      "score": 35
+    },
+    {
+      "id": "medibloc",
+      "name": "Medibloc",
+      "score": 34
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "score": 33
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "score": 32
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "score": 30
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "score": 29
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "score": 29
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 24
+    },
+    {
+      "id": "adshares",
+      "name": "Adshares",
+      "score": 24
+    }
+  ],
+  "left": [
+    {
+      "id": "adventure-gold",
+      "name": "adventure-gold",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "airtor-protocol",
+      "name": "airtor-protocol",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "apriori",
+      "name": "apriori",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bitlayer-bitvm",
+      "name": "bitlayer-bitvm",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "blur",
+      "name": "blur",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "claudia-2",
+      "name": "claudia-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "forta",
+      "name": "forta",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "gradients",
+      "name": "Gradients",
       "reason": "low volume"
+    },
+    {
+      "id": "mira-3",
+      "name": "mira-3",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "omega-labs",
+      "name": "omega-labs",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "orbio-so",
+      "name": "orbio-so",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "perle",
+      "name": "perle",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "playnance",
+      "name": "Playnance",
+      "reason": "low volume"
+    },
+    {
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "pumpcade",
+      "name": "pumpcade",
+      "reason": "dropped out of top N"
     }
   ]
 }
