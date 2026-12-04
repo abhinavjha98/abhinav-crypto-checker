@@ -2,64 +2,79 @@
   "compared_to": "2026-12-03",
   "entered": [
     {
+      "id": "mango-network",
+      "name": "Mango Network",
+      "score": 65
+    },
+    {
+      "id": "hermez-network-token",
+      "name": "Hermez Network",
+      "score": 57
+    },
+    {
       "id": "bitlayer-bitvm",
       "name": "Bitlayer",
-      "score": 58
+      "score": 57
     },
     {
-      "id": "usdu",
-      "name": "USDu",
-      "score": 48
-    },
-    {
-      "id": "cyberconnect",
-      "name": "CYBER",
-      "score": 47
-    },
-    {
-      "id": "playnance",
-      "name": "Playnance",
-      "score": 47
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
+      "id": "bitdca",
+      "name": "BitDCA",
       "score": 45
     },
     {
-      "id": "rhea-2",
-      "name": "RHEA",
-      "score": 41
+      "id": "coco-2",
+      "name": "coco",
+      "score": 42
     },
     {
-      "id": "adventure-gold",
-      "name": "Adventure Gold",
-      "score": 39
+      "id": "apertum",
+      "name": "Apertum",
+      "score": 40
     },
     {
       "id": "vin-2",
       "name": "VulgarTycoon",
-      "score": 38
+      "score": 39
+    },
+    {
+      "id": "kaio",
+      "name": "KAIO",
+      "score": 37
+    },
+    {
+      "id": "rhea-2",
+      "name": "RHEA",
+      "score": 35
     },
     {
       "id": "pumpcade",
       "name": "PUMPCADE",
-      "score": 31
+      "score": 30
     },
     {
       "id": "world-mobile-token",
       "name": "World Mobile Token",
-      "score": 30
+      "score": 29
+    },
+    {
+      "id": "dmt-nat",
+      "name": "DMT-NAT",
+      "score": 27
+    },
+    {
+      "id": "hunt-token",
+      "name": "Hunt",
+      "score": 22
     },
     {
       "id": "airtor-protocol",
       "name": "ANyONe Protocol",
-      "score": 29
+      "score": 22
     },
     {
       "id": "zcoin",
       "name": "Firo",
-      "score": 22
+      "score": 20
     }
   ],
   "left": [
@@ -67,6 +82,16 @@
       "id": "affine",
       "name": "affine",
       "reason": "low volume"
+    },
+    {
+      "id": "aixbt",
+      "name": "aixbt",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "akedo",
+      "name": "akedo",
+      "reason": "dropped out of top N"
     },
     {
       "id": "anime",
@@ -79,13 +104,13 @@
       "reason": "low volume"
     },
     {
-      "id": "axis-robotics",
-      "name": "axis-robotics",
+      "id": "apro",
+      "name": "apro",
       "reason": "dropped out of top N"
     },
     {
-      "id": "bankercoin-2",
-      "name": "bankercoin-2",
+      "id": "axis-robotics",
+      "name": "axis-robotics",
       "reason": "dropped out of top N"
     },
     {
@@ -94,9 +119,14 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
+      "id": "bonfida",
+      "name": "bonfida",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bubblemaps",
+      "name": "bubblemaps",
+      "reason": "dropped out of top N"
     },
     {
       "id": "cargox",
@@ -104,8 +134,18 @@
       "reason": "low volume"
     },
     {
+      "id": "chromaway",
+      "name": "chromaway",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "czs-dog",
       "name": "czs-dog",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "dappos",
+      "name": "dappos",
       "reason": "dropped out of top N"
     },
     {
@@ -119,13 +159,23 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "dogs-2",
+      "name": "dogs-2",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "evaa-protocol",
       "name": "evaa-protocol",
       "reason": "dropped out of top N"
     },
     {
-      "id": "gigachad-2",
-      "name": "gigachad-2",
+      "id": "hakimi",
+      "name": "hakimi",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hemi",
+      "name": "hemi",
       "reason": "dropped out of top N"
     },
     {
@@ -134,13 +184,18 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "idlemine",
-      "name": "IdleMine",
-      "reason": "low volume"
-    },
-    {
       "id": "kernel-2",
       "name": "kernel-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "lobster-2",
+      "name": "lobster-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "lumia",
+      "name": "lumia",
       "reason": "dropped out of top N"
     },
     {
@@ -154,8 +209,23 @@
       "reason": "low volume"
     },
     {
+      "id": "orochi-network",
+      "name": "orochi-network",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "pact-2",
       "name": "pact-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "pippin",
+      "name": "pippin",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "pocket-network",
+      "name": "pocket-network",
       "reason": "dropped out of top N"
     },
     {
@@ -169,9 +239,19 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "ravencoin",
+      "name": "ravencoin",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "starpower",
       "name": "starpower",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "reason": "low volume"
     },
     {
       "id": "tree-capital",
@@ -182,11 +262,6 @@
       "id": "tx",
       "name": "tx",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "reason": "low volume"
     }
   ]
 }
