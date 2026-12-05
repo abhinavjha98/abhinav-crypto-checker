@@ -2,39 +2,64 @@
   "compared_to": "2026-12-04",
   "entered": [
     {
+      "id": "le-chonk",
+      "name": "Le Chonk",
+      "score": 57
+    },
+    {
       "id": "flying-tulip",
       "name": "Flying Tulip",
       "score": 51
     },
     {
+      "id": "asset",
+      "name": "REAL",
+      "score": 47
+    },
+    {
       "id": "deapcoin",
       "name": "DEAPCOIN",
-      "score": 44
-    },
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 39
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 39
-    },
-    {
-      "id": "orbio-so",
-      "name": "Orbio.so",
-      "score": 38
+      "score": 45
     },
     {
       "id": "kled-ai",
       "name": "Kled AI",
-      "score": 38
+      "score": 44
     },
     {
       "id": "auki-labs",
       "name": "Auki",
-      "score": 36
+      "score": 41
+    },
+    {
+      "id": "marcopolo",
+      "name": "MAP Protocol",
+      "score": 39
+    },
+    {
+      "id": "tellor",
+      "name": "Tellor Tributes",
+      "score": 38
+    },
+    {
+      "id": "cargox",
+      "name": "CargoX",
+      "score": 37
+    },
+    {
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 37
+    },
+    {
+      "id": "power-protocol",
+      "name": "Power Protocol",
+      "score": 35
+    },
+    {
+      "id": "tree-capital",
+      "name": "Tree",
+      "score": 35
     },
     {
       "id": "reental",
@@ -42,30 +67,55 @@
       "score": 34
     },
     {
-      "id": "bonfida",
-      "name": "Bonfida",
-      "score": 31
+      "id": "affine",
+      "name": "affine",
+      "score": 33
     },
     {
-      "id": "power-protocol",
-      "name": "Power Protocol",
-      "score": 29
+      "id": "tx",
+      "name": "tx",
+      "score": 30
     },
     {
-      "id": "verified-emeralds",
-      "name": "Verified Emeralds",
-      "score": 19
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 28
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "score": 24
+    },
+    {
+      "id": "arcblock",
+      "name": "Arcblock",
+      "score": 20
     },
     {
       "id": "ergo",
       "name": "Ergo",
+      "score": 16
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 16
+    },
+    {
+      "id": "verified-emeralds",
+      "name": "Verified Emeralds",
       "score": 14
     }
   ],
   "left": [
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
+      "id": "adshares",
+      "name": "adshares",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
       "reason": "low volume"
     },
     {
@@ -74,13 +124,23 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "credible-finance",
+      "name": "Credible Finance",
+      "reason": "low volume"
+    },
+    {
       "id": "fartboy",
       "name": "fartboy",
       "reason": "dropped out of top N"
     },
     {
-      "id": "idlemine",
-      "name": "idlemine",
+      "id": "gama-token",
+      "name": "Gama Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "hyperlane",
+      "name": "hyperlane",
       "reason": "dropped out of top N"
     },
     {
@@ -94,19 +154,29 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "lagrange",
+      "name": "lagrange",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "manadia",
       "name": "Manadia",
       "reason": "low volume"
     },
     {
-      "id": "rhea-2",
-      "name": "rhea-2",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "tornado-cash",
       "name": "Tornado Cash",
       "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "reason": "low volume"
+    },
+    {
+      "id": "zcoin",
+      "name": "zcoin",
+      "reason": "dropped out of top N"
     }
   ]
 }
