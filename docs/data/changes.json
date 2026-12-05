@@ -2,34 +2,34 @@
   "compared_to": "2026-12-04",
   "entered": [
     {
-      "id": "le-chonk",
-      "name": "Le Chonk",
-      "score": 57
-    },
-    {
       "id": "flying-tulip",
       "name": "Flying Tulip",
-      "score": 51
+      "score": 52
     },
     {
-      "id": "asset",
-      "name": "REAL",
+      "id": "usdu",
+      "name": "USDu",
+      "score": 48
+    },
+    {
+      "id": "tellor",
+      "name": "Tellor Tributes",
       "score": 47
     },
     {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "score": 45
+      "id": "tree-capital",
+      "name": "Tree",
+      "score": 43
     },
     {
-      "id": "kled-ai",
-      "name": "Kled AI",
-      "score": 44
+      "id": "pact-2",
+      "name": "PACT",
+      "score": 42
     },
     {
       "id": "auki-labs",
       "name": "Auki",
-      "score": 41
+      "score": 42
     },
     {
       "id": "marcopolo",
@@ -37,74 +37,69 @@
       "score": 39
     },
     {
-      "id": "tellor",
-      "name": "Tellor Tributes",
-      "score": 38
+      "id": "affine",
+      "name": "affine",
+      "score": 39
     },
     {
-      "id": "cargox",
-      "name": "CargoX",
+      "id": "bonfida",
+      "name": "Bonfida",
       "score": 37
     },
     {
-      "id": "gamebuild",
-      "name": "GameBuild",
+      "id": "kled-ai",
+      "name": "Kled AI",
       "score": 37
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "score": 35
+    },
+    {
+      "id": "ekubo-protocol",
+      "name": "Ekubo Protocol",
+      "score": 35
     },
     {
       "id": "power-protocol",
       "name": "Power Protocol",
-      "score": 35
-    },
-    {
-      "id": "tree-capital",
-      "name": "Tree",
-      "score": 35
-    },
-    {
-      "id": "reental",
-      "name": "Rnt",
       "score": 34
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 33
-    },
-    {
-      "id": "tx",
-      "name": "tx",
-      "score": 30
     },
     {
       "id": "ao-computer",
       "name": "ao Computer",
-      "score": 28
+      "score": 32
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "score": 31
     },
     {
       "id": "templar",
       "name": "\u03c4emplar",
-      "score": 24
+      "score": 29
     },
     {
-      "id": "arcblock",
-      "name": "Arcblock",
+      "id": "orbio-so",
+      "name": "Orbio.so",
+      "score": 29
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
       "score": 20
     },
     {
       "id": "ergo",
       "name": "Ergo",
-      "score": 16
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "score": 16
+      "score": 19
     },
     {
       "id": "verified-emeralds",
       "name": "Verified Emeralds",
-      "score": 14
+      "score": 13
     }
   ],
   "left": [
@@ -114,8 +109,8 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "bora",
-      "name": "BORA",
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
       "reason": "low volume"
     },
     {
@@ -166,11 +161,6 @@
     {
       "id": "tornado-cash",
       "name": "Tornado Cash",
-      "reason": "low volume"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
       "reason": "low volume"
     },
     {
