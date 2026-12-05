@@ -1,267 +1,112 @@
 {
-  "compared_to": "2026-12-03",
+  "compared_to": "2026-12-04",
   "entered": [
     {
-      "id": "mango-network",
-      "name": "Mango Network",
-      "score": 65
-    },
-    {
-      "id": "hermez-network-token",
-      "name": "Hermez Network",
-      "score": 57
-    },
-    {
-      "id": "bitlayer-bitvm",
-      "name": "Bitlayer",
-      "score": 57
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 45
-    },
-    {
-      "id": "coco-2",
-      "name": "coco",
-      "score": 42
-    },
-    {
-      "id": "apertum",
-      "name": "Apertum",
-      "score": 40
-    },
-    {
-      "id": "vin-2",
-      "name": "VulgarTycoon",
-      "score": 39
-    },
-    {
-      "id": "kaio",
-      "name": "KAIO",
-      "score": 37
-    },
-    {
-      "id": "rhea-2",
-      "name": "RHEA",
-      "score": 35
-    },
-    {
-      "id": "pumpcade",
-      "name": "PUMPCADE",
-      "score": 30
-    },
-    {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
-      "score": 29
-    },
-    {
-      "id": "dmt-nat",
-      "name": "DMT-NAT",
-      "score": 27
-    },
-    {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "score": 22
-    },
-    {
-      "id": "airtor-protocol",
-      "name": "ANyONe Protocol",
-      "score": 22
-    },
-    {
-      "id": "zcoin",
-      "name": "Firo",
-      "score": 20
-    }
-  ],
-  "left": [
-    {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
-    },
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "akedo",
-      "name": "akedo",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "anime",
-      "name": "anime",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
-    },
-    {
-      "id": "apro",
-      "name": "apro",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "axis-robotics",
-      "name": "axis-robotics",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "billions-network",
-      "name": "billions-network",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bonfida",
-      "name": "bonfida",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bubblemaps",
-      "name": "bubblemaps",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "cargox",
-      "name": "CargoX",
-      "reason": "low volume"
-    },
-    {
-      "id": "chromaway",
-      "name": "chromaway",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "czs-dog",
-      "name": "czs-dog",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "dappos",
-      "name": "dappos",
-      "reason": "dropped out of top N"
+      "id": "flying-tulip",
+      "name": "Flying Tulip",
+      "score": 51
     },
     {
       "id": "deapcoin",
       "name": "DEAPCOIN",
-      "reason": "low volume"
+      "score": 44
     },
     {
-      "id": "dkargo",
-      "name": "dkargo",
-      "reason": "dropped out of top N"
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 39
     },
     {
-      "id": "dogs-2",
-      "name": "dogs-2",
-      "reason": "dropped out of top N"
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 39
     },
     {
-      "id": "evaa-protocol",
-      "name": "evaa-protocol",
-      "reason": "dropped out of top N"
+      "id": "orbio-so",
+      "name": "Orbio.so",
+      "score": 38
     },
     {
-      "id": "hakimi",
-      "name": "hakimi",
-      "reason": "dropped out of top N"
+      "id": "kled-ai",
+      "name": "Kled AI",
+      "score": 38
     },
     {
-      "id": "hemi",
-      "name": "hemi",
-      "reason": "dropped out of top N"
+      "id": "auki-labs",
+      "name": "Auki",
+      "score": 36
     },
     {
-      "id": "humanity",
-      "name": "humanity",
-      "reason": "dropped out of top N"
+      "id": "reental",
+      "name": "Rnt",
+      "score": 34
     },
     {
-      "id": "kernel-2",
-      "name": "kernel-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "lobster-2",
-      "name": "lobster-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "lumia",
-      "name": "lumia",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "reason": "low volume"
-    },
-    {
-      "id": "nova-3",
-      "name": "NOVA",
-      "reason": "low volume"
-    },
-    {
-      "id": "orochi-network",
-      "name": "orochi-network",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "pact-2",
-      "name": "pact-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "pippin",
-      "name": "pippin",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "pocket-network",
-      "name": "pocket-network",
-      "reason": "dropped out of top N"
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 31
     },
     {
       "id": "power-protocol",
-      "name": "power-protocol",
-      "reason": "dropped out of top N"
+      "name": "Power Protocol",
+      "score": 29
     },
     {
-      "id": "quantum-inu",
-      "name": "quantum-inu",
-      "reason": "dropped out of top N"
+      "id": "verified-emeralds",
+      "name": "Verified Emeralds",
+      "score": 19
     },
     {
-      "id": "ravencoin",
-      "name": "ravencoin",
-      "reason": "dropped out of top N"
-    },
+      "id": "ergo",
+      "name": "Ergo",
+      "score": 14
+    }
+  ],
+  "left": [
     {
-      "id": "starpower",
-      "name": "starpower",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
       "reason": "low volume"
     },
     {
-      "id": "tree-capital",
-      "name": "Tree",
+      "id": "bulla-3",
+      "name": "bulla-3",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "fartboy",
+      "name": "fartboy",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "idlemine",
+      "name": "idlemine",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "janction",
+      "name": "janction",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "kaio",
+      "name": "kaio",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "manadia",
+      "name": "Manadia",
       "reason": "low volume"
     },
     {
-      "id": "tx",
-      "name": "tx",
+      "id": "rhea-2",
+      "name": "rhea-2",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "reason": "low volume"
     }
   ]
 }
