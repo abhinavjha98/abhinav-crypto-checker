@@ -4,11 +4,11 @@
     {
       "id": "prize-protocol",
       "name": "Prize Protocol",
-      "score": 53
+      "score": 48
     },
     {
-      "id": "wojak-5",
-      "name": "wojak",
+      "id": "lagrange",
+      "name": "Lagrange",
       "score": 46
     },
     {
@@ -17,29 +17,79 @@
       "score": 45
     },
     {
+      "id": "wojak-5",
+      "name": "wojak",
+      "score": 44
+    },
+    {
+      "id": "czs-dog",
+      "name": "CZ's Dog",
+      "score": 43
+    },
+    {
+      "id": "anime",
+      "name": "Animecoin",
+      "score": 43
+    },
+    {
+      "id": "aixbt",
+      "name": "aixbt",
+      "score": 40
+    },
+    {
       "id": "dogs-2",
       "name": "Dogs",
-      "score": 43
+      "score": 39
+    },
+    {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "score": 37
+    },
+    {
+      "id": "the-innovation-game",
+      "name": "The Innovation Game",
+      "score": 36
+    },
+    {
+      "id": "anvil",
+      "name": "Anvil",
+      "score": 34
+    },
+    {
+      "id": "fartboy",
+      "name": "Fartboy",
+      "score": 34
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "score": 30
+    },
+    {
+      "id": "chromaway",
+      "name": "Chromia",
+      "score": 30
     },
     {
       "id": "akedo",
       "name": "Akedo",
-      "score": 31
+      "score": 25
+    },
+    {
+      "id": "adshares",
+      "name": "Adshares",
+      "score": 24
     },
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "score": 28
-    },
-    {
-      "id": "arcblock",
-      "name": "Arcblock",
       "score": 24
     },
     {
       "id": "zcoin",
       "name": "Firo",
-      "score": 15
+      "score": 13
     }
   ],
   "left": [
@@ -64,6 +114,26 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "bora",
+      "name": "BORA",
+      "reason": "low volume"
+    },
+    {
+      "id": "btse-token",
+      "name": "BTSE Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "coco-2",
+      "name": "coco",
+      "reason": "low volume"
+    },
+    {
+      "id": "concordium",
+      "name": "Concordium",
+      "reason": "low volume"
+    },
+    {
       "id": "dmt-nat",
       "name": "DMT-NAT",
       "reason": "low volume"
@@ -79,9 +149,24 @@
       "reason": "low volume"
     },
     {
+      "id": "gno-land",
+      "name": "Gno.land",
+      "reason": "low volume"
+    },
+    {
+      "id": "idlemine",
+      "name": "IdleMine",
+      "reason": "low volume"
+    },
+    {
       "id": "iota-2",
       "name": "iota",
       "reason": "low volume"
+    },
+    {
+      "id": "mango-network",
+      "name": "mango-network",
+      "reason": "dropped out of top N"
     },
     {
       "id": "marcopolo",
@@ -89,8 +174,23 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "reason": "low volume"
+    },
+    {
       "id": "mass-vehicle-ledger",
       "name": "MVL",
+      "reason": "low volume"
+    },
+    {
+      "id": "meme-horse",
+      "name": "MEME HORSE",
+      "reason": "low volume"
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
       "reason": "low volume"
     },
     {
@@ -104,16 +204,6 @@
       "reason": "low volume"
     },
     {
-      "id": "quark-chain",
-      "name": "QuarkChain",
-      "reason": "low volume"
-    },
-    {
-      "id": "spacecoin-2",
-      "name": "spacecoin-2",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "targon",
       "name": "Targon",
       "reason": "low volume"
@@ -124,8 +214,28 @@
       "reason": "price too high"
     },
     {
-      "id": "zano",
-      "name": "Zano",
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "reason": "low volume"
+    },
+    {
+      "id": "tree-capital",
+      "name": "Tree",
+      "reason": "low volume"
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "reason": "low volume"
+    },
+    {
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
       "reason": "low volume"
     }
   ]
