@@ -1,172 +1,132 @@
 {
-  "compared_to": "2026-12-04",
+  "compared_to": "2026-12-05",
   "entered": [
     {
-      "id": "flying-tulip",
-      "name": "Flying Tulip",
-      "score": 52
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
+      "score": 53
     },
     {
-      "id": "usdu",
-      "name": "USDu",
-      "score": 48
+      "id": "wojak-5",
+      "name": "wojak",
+      "score": 46
     },
     {
-      "id": "tellor",
-      "name": "Tellor Tributes",
-      "score": 47
+      "id": "public-meme-token",
+      "name": "Public Masterpiece Technology",
+      "score": 45
     },
     {
-      "id": "tree-capital",
-      "name": "Tree",
+      "id": "dogs-2",
+      "name": "Dogs",
       "score": 43
     },
     {
-      "id": "pact-2",
-      "name": "PACT",
-      "score": 42
-    },
-    {
-      "id": "auki-labs",
-      "name": "Auki",
-      "score": 42
-    },
-    {
-      "id": "marcopolo",
-      "name": "MAP Protocol",
-      "score": 39
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 39
-    },
-    {
-      "id": "bonfida",
-      "name": "Bonfida",
-      "score": 37
-    },
-    {
-      "id": "kled-ai",
-      "name": "Kled AI",
-      "score": 37
-    },
-    {
-      "id": "nova-3",
-      "name": "NOVA",
-      "score": 35
-    },
-    {
-      "id": "ekubo-protocol",
-      "name": "Ekubo Protocol",
-      "score": 35
-    },
-    {
-      "id": "power-protocol",
-      "name": "Power Protocol",
-      "score": 34
-    },
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 32
-    },
-    {
-      "id": "tx",
-      "name": "tx",
+      "id": "akedo",
+      "name": "Akedo",
       "score": 31
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "score": 29
-    },
-    {
-      "id": "orbio-so",
-      "name": "Orbio.so",
-      "score": 29
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "score": 20
-    },
-    {
-      "id": "ergo",
-      "name": "Ergo",
-      "score": 19
-    },
-    {
-      "id": "verified-emeralds",
-      "name": "Verified Emeralds",
-      "score": 13
-    }
-  ],
-  "left": [
-    {
-      "id": "adshares",
-      "name": "adshares",
-      "reason": "dropped out of top N"
     },
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "reason": "low volume"
+      "score": 28
     },
     {
-      "id": "bulla-3",
-      "name": "bulla-3",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "credible-finance",
-      "name": "Credible Finance",
-      "reason": "low volume"
-    },
-    {
-      "id": "fartboy",
-      "name": "fartboy",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "gama-token",
-      "name": "Gama Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "hyperlane",
-      "name": "hyperlane",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "janction",
-      "name": "janction",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "kaio",
-      "name": "kaio",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "lagrange",
-      "name": "lagrange",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "manadia",
-      "name": "Manadia",
-      "reason": "low volume"
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "reason": "low volume"
+      "id": "arcblock",
+      "name": "Arcblock",
+      "score": 24
     },
     {
       "id": "zcoin",
-      "name": "zcoin",
+      "name": "Firo",
+      "score": 15
+    }
+  ],
+  "left": [
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "reason": "low volume"
+    },
+    {
+      "id": "auki-labs",
+      "name": "Auki",
+      "reason": "low volume"
+    },
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
+      "id": "bonfida",
+      "name": "bonfida",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "dmt-nat",
+      "name": "DMT-NAT",
+      "reason": "low volume"
+    },
+    {
+      "id": "ergo",
+      "name": "Ergo",
+      "reason": "low volume"
+    },
+    {
+      "id": "flying-tulip",
+      "name": "Flying Tulip",
+      "reason": "low volume"
+    },
+    {
+      "id": "iota-2",
+      "name": "iota",
+      "reason": "low volume"
+    },
+    {
+      "id": "marcopolo",
+      "name": "marcopolo",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "reason": "low volume"
+    },
+    {
+      "id": "pact-2",
+      "name": "PACT",
+      "reason": "low volume"
+    },
+    {
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "quark-chain",
+      "name": "QuarkChain",
+      "reason": "low volume"
+    },
+    {
+      "id": "spacecoin-2",
+      "name": "spacecoin-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
+    },
+    {
+      "id": "tellor",
+      "name": "Tellor Tributes",
+      "reason": "price too high"
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
+      "reason": "low volume"
     }
   ]
 }
