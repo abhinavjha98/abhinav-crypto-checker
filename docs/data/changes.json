@@ -1,271 +1,91 @@
 {
-  "compared_to": "2026-12-05",
+  "compared_to": "2026-12-06",
   "entered": [
     {
-      "id": "ava-ai",
-      "name": "Ava AI",
-      "score": 66
+      "id": "fx-usd-saving",
+      "name": "f(x) USD Saving",
+      "score": 55
     },
     {
-      "id": "moonwell-artemis",
-      "name": "Moonwell",
-      "score": 56
+      "id": "orochi-network",
+      "name": "Orochi Network",
+      "score": 52
     },
     {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
-      "score": 50
+      "id": "hyperlane",
+      "name": "Hyperlane",
+      "score": 49
     },
     {
-      "id": "gama-token",
-      "name": "Gama Token",
-      "score": 48
-    },
-    {
-      "id": "lagrange",
-      "name": "Lagrange",
+      "id": "czs-dog",
+      "name": "CZ's Dog",
       "score": 46
     },
     {
-      "id": "wojak-5",
-      "name": "wojak",
-      "score": 45
-    },
-    {
-      "id": "anime",
-      "name": "Animecoin",
-      "score": 45
-    },
-    {
-      "id": "hemi",
-      "name": "Hemi",
-      "score": 43
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
       "score": 40
     },
     {
-      "id": "dogs-2",
-      "name": "Dogs",
+      "id": "kaio",
+      "name": "KAIO",
       "score": 40
     },
     {
-      "id": "the-innovation-game",
-      "name": "The Innovation Game",
+      "id": "fartboy",
+      "name": "Fartboy",
       "score": 39
     },
     {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
+      "id": "marcopolo",
+      "name": "MAP Protocol",
       "score": 38
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 36
-    },
-    {
-      "id": "anvil",
-      "name": "Anvil",
-      "score": 34
-    },
-    {
-      "id": "chromaway",
-      "name": "Chromia",
-      "score": 30
-    },
-    {
-      "id": "akedo",
-      "name": "Akedo",
-      "score": 26
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 26
-    },
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "score": 24
-    },
-    {
-      "id": "zcoin",
-      "name": "Firo",
-      "score": 14
     }
   ],
   "left": [
     {
-      "id": "affine",
-      "name": "affine",
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
       "reason": "low volume"
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
-    },
-    {
-      "id": "auki-labs",
-      "name": "Auki",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "reason": "low volume"
-    },
-    {
-      "id": "bonfida",
-      "name": "bonfida",
+      "id": "ava-ai",
+      "name": "ava-ai",
       "reason": "dropped out of top N"
     },
     {
-      "id": "bora",
-      "name": "BORA",
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
       "reason": "low volume"
     },
     {
-      "id": "btse-token",
-      "name": "BTSE Token",
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
       "reason": "low volume"
     },
     {
-      "id": "chutes",
-      "name": "Chutes",
-      "reason": "low volume"
-    },
-    {
-      "id": "coco-2",
-      "name": "coco",
-      "reason": "low volume"
-    },
-    {
-      "id": "dmt-nat",
-      "name": "DMT-NAT",
-      "reason": "low volume"
-    },
-    {
-      "id": "ergo",
-      "name": "Ergo",
-      "reason": "low volume"
-    },
-    {
-      "id": "figure-heloc",
-      "name": "Figure Heloc",
-      "reason": "low volume"
-    },
-    {
-      "id": "flying-tulip",
-      "name": "Flying Tulip",
-      "reason": "low volume"
-    },
-    {
-      "id": "gno-land",
-      "name": "Gno.land",
-      "reason": "low volume"
-    },
-    {
-      "id": "hermez-network-token",
-      "name": "Hermez Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "idlemine",
-      "name": "idlemine",
+      "id": "kled-ai",
+      "name": "kled-ai",
       "reason": "dropped out of top N"
     },
     {
-      "id": "iota-2",
-      "name": "iota",
-      "reason": "low volume"
-    },
-    {
-      "id": "mango-network",
-      "name": "mango-network",
+      "id": "moonwell-artemis",
+      "name": "moonwell-artemis",
       "reason": "dropped out of top N"
     },
     {
-      "id": "marcopolo",
-      "name": "marcopolo",
+      "id": "nano",
+      "name": "Nano",
+      "reason": "low volume"
+    },
+    {
+      "id": "wojak-5",
+      "name": "wojak-5",
       "reason": "dropped out of top N"
     },
     {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "reason": "low volume"
-    },
-    {
-      "id": "meme-horse",
-      "name": "MEME HORSE",
-      "reason": "low volume"
-    },
-    {
-      "id": "nova-3",
-      "name": "NOVA",
-      "reason": "low volume"
-    },
-    {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
-      "reason": "low volume"
-    },
-    {
-      "id": "pact-2",
-      "name": "PACT",
-      "reason": "low volume"
-    },
-    {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "targon",
-      "name": "Targon",
-      "reason": "low volume"
-    },
-    {
-      "id": "tellor",
-      "name": "Tellor Tributes",
-      "reason": "price too high"
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "reason": "low volume"
-    },
-    {
-      "id": "tree-capital",
-      "name": "Tree",
-      "reason": "low volume"
-    },
-    {
-      "id": "tx",
-      "name": "tx",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "reason": "low volume"
-    },
-    {
-      "id": "vvs-finance",
-      "name": "VVS Finance",
-      "reason": "low volume"
-    },
-    {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "zano",
-      "name": "Zano",
+      "id": "zcoin",
+      "name": "Firo",
       "reason": "low volume"
     }
   ]
