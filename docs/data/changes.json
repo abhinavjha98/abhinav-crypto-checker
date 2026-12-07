@@ -2,33 +2,48 @@
   "compared_to": "2026-12-06",
   "entered": [
     {
-      "id": "fx-usd-saving",
-      "name": "f(x) USD Saving",
-      "score": 55
+      "id": "claudia-2",
+      "name": "Claudia",
+      "score": 56
     },
     {
       "id": "orochi-network",
       "name": "Orochi Network",
-      "score": 52
+      "score": 56
     },
     {
       "id": "hyperlane",
       "name": "Hyperlane",
-      "score": 49
+      "score": 54
     },
     {
-      "id": "czs-dog",
-      "name": "CZ's Dog",
+      "id": "figure-heloc",
+      "name": "Figure Heloc",
+      "score": 52
+    },
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 47
+    },
+    {
+      "id": "asset",
+      "name": "REAL",
       "score": 46
+    },
+    {
+      "id": "aixbt",
+      "name": "aixbt",
+      "score": 45
     },
     {
       "id": "nkyc-token",
       "name": "NKYC Token",
-      "score": 40
+      "score": 44
     },
     {
-      "id": "kaio",
-      "name": "KAIO",
+      "id": "targon",
+      "name": "Targon",
       "score": 40
     },
     {
@@ -37,15 +52,55 @@
       "score": 39
     },
     {
-      "id": "marcopolo",
-      "name": "MAP Protocol",
-      "score": 38
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
+      "score": 39
+    },
+    {
+      "id": "antseed",
+      "name": "AntSeed",
+      "score": 37
+    },
+    {
+      "id": "affine",
+      "name": "affine",
+      "score": 36
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "score": 36
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
+      "score": 35
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "score": 32
+    },
+    {
+      "id": "humanity",
+      "name": "Humanity",
+      "score": 28
+    },
+    {
+      "id": "manadia",
+      "name": "Manadia",
+      "score": 28
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 23
     }
   ],
   "left": [
     {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
+      "id": "anvil",
+      "name": "Anvil",
       "reason": "low volume"
     },
     {
@@ -54,9 +109,24 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
+      "id": "concordium",
+      "name": "Concordium",
       "reason": "low volume"
+    },
+    {
+      "id": "ekubo-protocol",
+      "name": "ekubo-protocol",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "reason": "low volume"
+    },
+    {
+      "id": "hakimi",
+      "name": "hakimi",
+      "reason": "dropped out of top N"
     },
     {
       "id": "hastra-auto",
@@ -64,9 +134,24 @@
       "reason": "low volume"
     },
     {
-      "id": "kled-ai",
-      "name": "kled-ai",
+      "id": "hemi",
+      "name": "hemi",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "hunt-token",
+      "name": "Hunt",
+      "reason": "low volume"
+    },
+    {
+      "id": "lagrange",
+      "name": "lagrange",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "reason": "low volume"
     },
     {
       "id": "moonwell-artemis",
@@ -74,8 +159,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "nano",
-      "name": "Nano",
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
       "reason": "low volume"
     },
     {
