@@ -1,181 +1,106 @@
 {
-  "compared_to": "2026-12-06",
+  "compared_to": "2026-12-07",
   "entered": [
     {
-      "id": "claudia-2",
-      "name": "Claudia",
-      "score": 56
+      "id": "mango-network",
+      "name": "Mango Network",
+      "score": 66
     },
     {
-      "id": "orochi-network",
-      "name": "Orochi Network",
-      "score": 56
+      "id": "czs-dog",
+      "name": "CZ's Dog",
+      "score": 50
     },
     {
-      "id": "hyperlane",
-      "name": "Hyperlane",
-      "score": 54
+      "id": "starpower",
+      "name": "Starpower",
+      "score": 49
     },
     {
-      "id": "figure-heloc",
-      "name": "Figure Heloc",
-      "score": 52
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 47
-    },
-    {
-      "id": "asset",
-      "name": "REAL",
+      "id": "cyberconnect",
+      "name": "CYBER",
       "score": 46
     },
     {
-      "id": "aixbt",
-      "name": "aixbt",
-      "score": 45
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "score": 44
     },
     {
-      "id": "targon",
-      "name": "Targon",
-      "score": 40
+      "id": "pact-2",
+      "name": "PACT",
+      "score": 44
     },
     {
-      "id": "fartboy",
-      "name": "Fartboy",
-      "score": 39
+      "id": "forevers",
+      "name": "FOREVERS",
+      "score": 43
     },
     {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "score": 39
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 42
     },
     {
-      "id": "antseed",
-      "name": "AntSeed",
-      "score": 37
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 36
-    },
-    {
-      "id": "chutes",
-      "name": "Chutes",
-      "score": 36
-    },
-    {
-      "id": "zano",
-      "name": "Zano",
-      "score": 35
-    },
-    {
-      "id": "nova-3",
-      "name": "NOVA",
-      "score": 32
-    },
-    {
-      "id": "humanity",
-      "name": "Humanity",
-      "score": 28
-    },
-    {
-      "id": "manadia",
-      "name": "Manadia",
-      "score": 28
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "score": 23
-    }
-  ],
-  "left": [
-    {
-      "id": "anvil",
-      "name": "Anvil",
-      "reason": "low volume"
-    },
-    {
-      "id": "ava-ai",
-      "name": "ava-ai",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "concordium",
-      "name": "Concordium",
-      "reason": "low volume"
-    },
-    {
-      "id": "ekubo-protocol",
-      "name": "ekubo-protocol",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "reason": "low volume"
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 41
     },
     {
       "id": "hakimi",
-      "name": "hakimi",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "reason": "low volume"
-    },
-    {
-      "id": "hemi",
-      "name": "hemi",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "reason": "low volume"
-    },
-    {
-      "id": "lagrange",
-      "name": "lagrange",
-      "reason": "dropped out of top N"
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 37
     },
     {
       "id": "milk-alliance",
       "name": "MiL.k",
-      "reason": "low volume"
+      "score": 35
     },
     {
-      "id": "moonwell-artemis",
-      "name": "moonwell-artemis",
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 23
+    },
+    {
+      "id": "palladium-network",
+      "name": "Palladium Network",
+      "score": 12
+    }
+  ],
+  "left": [
+    {
+      "id": "aixbt",
+      "name": "aixbt",
       "reason": "dropped out of top N"
     },
     {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
       "reason": "low volume"
     },
     {
-      "id": "rekt-4",
-      "name": "Rekt",
+      "id": "ardor",
+      "name": "Ardor",
       "reason": "low volume"
     },
     {
-      "id": "wojak-5",
-      "name": "wojak-5",
+      "id": "fartboy",
+      "name": "fartboy",
       "reason": "dropped out of top N"
     },
     {
-      "id": "zcoin",
-      "name": "Firo",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "rhea-2",
+      "name": "rhea-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "vin-2",
+      "name": "VulgarTycoon",
       "reason": "low volume"
     }
   ]
