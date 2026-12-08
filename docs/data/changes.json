@@ -4,22 +4,57 @@
     {
       "id": "mango-network",
       "name": "Mango Network",
-      "score": 66
+      "score": 69
     },
     {
-      "id": "czs-dog",
-      "name": "CZ's Dog",
-      "score": 50
+      "id": "intuition",
+      "name": "Intuition",
+      "score": 63
     },
     {
       "id": "starpower",
       "name": "Starpower",
+      "score": 60
+    },
+    {
+      "id": "portal-2",
+      "name": "Portal",
+      "score": 56
+    },
+    {
+      "id": "kernel-2",
+      "name": "KernelDAO",
+      "score": 53
+    },
+    {
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
+      "score": 53
+    },
+    {
+      "id": "bim-2",
+      "name": "BIM",
       "score": 49
     },
     {
-      "id": "cyberconnect",
-      "name": "CYBER",
-      "score": 46
+      "id": "lagrange",
+      "name": "Lagrange",
+      "score": 48
+    },
+    {
+      "id": "czs-dog",
+      "name": "CZ's Dog",
+      "score": 48
+    },
+    {
+      "id": "act-i-the-ai-prophecy",
+      "name": "Act I The AI Prophecy",
+      "score": 47
+    },
+    {
+      "id": "pact-2",
+      "name": "PACT",
+      "score": 45
     },
     {
       "id": "deapcoin",
@@ -27,9 +62,9 @@
       "score": 44
     },
     {
-      "id": "pact-2",
-      "name": "PACT",
-      "score": 44
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 43
     },
     {
       "id": "forevers",
@@ -37,24 +72,34 @@
       "score": 43
     },
     {
-      "id": "dappos",
-      "name": "DAPPOS",
-      "score": 42
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 41
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "id": "iota-2",
+      "name": "iota",
       "score": 37
     },
     {
       "id": "milk-alliance",
       "name": "MiL.k",
-      "score": 35
+      "score": 36
+    },
+    {
+      "id": "gradients",
+      "name": "Gradients",
+      "score": 33
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 33
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "score": 31
+    },
+    {
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 30
     },
     {
       "id": "mass-vehicle-ledger",
@@ -62,12 +107,17 @@
       "score": 23
     },
     {
-      "id": "palladium-network",
-      "name": "Palladium Network",
-      "score": 12
+      "id": "burnedfi",
+      "name": "BurnedFi",
+      "score": 19
     }
   ],
   "left": [
+    {
+      "id": "adshares",
+      "name": "Adshares",
+      "reason": "low volume"
+    },
     {
       "id": "aixbt",
       "name": "aixbt",
@@ -84,13 +134,43 @@
       "reason": "low volume"
     },
     {
+      "id": "asset",
+      "name": "REAL",
+      "reason": "low volume"
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "reason": "low volume"
+    },
+    {
       "id": "fartboy",
       "name": "fartboy",
       "reason": "dropped out of top N"
     },
     {
+      "id": "humanity",
+      "name": "humanity",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "manadia",
+      "name": "Manadia",
+      "reason": "low volume"
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "reason": "low volume"
+    },
+    {
       "id": "nkyc-token",
       "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
       "reason": "low volume"
     },
     {
@@ -99,8 +179,18 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "the-innovation-game",
+      "name": "the-innovation-game",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "vin-2",
       "name": "VulgarTycoon",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
