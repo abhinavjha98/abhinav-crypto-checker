@@ -1,196 +1,96 @@
 {
-  "compared_to": "2026-12-07",
+  "compared_to": "2026-12-08",
   "entered": [
     {
-      "id": "mango-network",
-      "name": "Mango Network",
-      "score": 69
-    },
-    {
-      "id": "intuition",
-      "name": "Intuition",
-      "score": 63
-    },
-    {
-      "id": "starpower",
-      "name": "Starpower",
-      "score": 60
-    },
-    {
-      "id": "portal-2",
-      "name": "Portal",
-      "score": 56
-    },
-    {
-      "id": "kernel-2",
-      "name": "KernelDAO",
-      "score": 53
-    },
-    {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
-      "score": 53
-    },
-    {
-      "id": "bim-2",
-      "name": "BIM",
-      "score": 49
-    },
-    {
-      "id": "lagrange",
-      "name": "Lagrange",
-      "score": 48
-    },
-    {
-      "id": "czs-dog",
-      "name": "CZ's Dog",
-      "score": 48
-    },
-    {
-      "id": "act-i-the-ai-prophecy",
-      "name": "Act I The AI Prophecy",
-      "score": 47
-    },
-    {
-      "id": "pact-2",
-      "name": "PACT",
-      "score": 45
-    },
-    {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "score": 44
-    },
-    {
-      "id": "dappos",
-      "name": "DAPPOS",
+      "id": "bubblemaps",
+      "name": "Bubblemaps",
       "score": 43
     },
     {
-      "id": "forevers",
-      "name": "FOREVERS",
+      "id": "gamebuild",
+      "name": "GameBuild",
       "score": 43
     },
     {
-      "id": "iota-2",
-      "name": "iota",
-      "score": 37
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 36
-    },
-    {
-      "id": "gradients",
-      "name": "Gradients",
-      "score": 33
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 33
-    },
-    {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
-      "score": 31
-    },
-    {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 30
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "score": 23
-    },
-    {
-      "id": "burnedfi",
-      "name": "BurnedFi",
-      "score": 19
-    }
-  ],
-  "left": [
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "reason": "low volume"
-    },
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
-      "reason": "low volume"
-    },
-    {
-      "id": "ardor",
-      "name": "Ardor",
-      "reason": "low volume"
-    },
-    {
-      "id": "asset",
-      "name": "REAL",
-      "reason": "low volume"
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 38
     },
     {
       "id": "chutes",
       "name": "Chutes",
-      "reason": "low volume"
+      "score": 36
     },
     {
-      "id": "fartboy",
-      "name": "fartboy",
-      "reason": "dropped out of top N"
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
+      "score": 34
     },
     {
-      "id": "humanity",
-      "name": "humanity",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "manadia",
-      "name": "Manadia",
-      "reason": "low volume"
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "reason": "low volume"
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "reason": "low volume"
-    },
-    {
-      "id": "rhea-2",
-      "name": "rhea-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "the-innovation-game",
-      "name": "the-innovation-game",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "vin-2",
-      "name": "VulgarTycoon",
-      "reason": "low volume"
+      "id": "concordium",
+      "name": "Concordium",
+      "score": 32
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
+      "score": 31
+    },
+    {
+      "id": "playdapp",
+      "name": "PlayDapp",
+      "score": 30
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "score": 24
+    },
+    {
+      "id": "ergo",
+      "name": "Ergo",
+      "score": 21
+    }
+  ],
+  "left": [
+    {
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "reason": "low volume"
+    },
+    {
+      "id": "czs-dog",
+      "name": "czs-dog",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "dkargo",
+      "name": "dkargo",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "kernel-2",
+      "name": "kernel-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "reason": "low volume"
+    },
+    {
+      "id": "pact-2",
+      "name": "PACT",
+      "reason": "low volume"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
       "reason": "low volume"
     }
   ]
