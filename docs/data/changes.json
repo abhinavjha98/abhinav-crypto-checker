@@ -2,19 +2,64 @@
   "compared_to": "2026-12-08",
   "entered": [
     {
+      "id": "saturn",
+      "name": "Saturn",
+      "score": 63
+    },
+    {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "score": 61
+    },
+    {
+      "id": "axis-robotics",
+      "name": "Axis Robotics",
+      "score": 54
+    },
+    {
+      "id": "lil-shrub",
+      "name": "Lil' Shrub",
+      "score": 50
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
+      "score": 48
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "score": 45
+    },
+    {
       "id": "bubblemaps",
       "name": "Bubblemaps",
+      "score": 44
+    },
+    {
+      "id": "asset",
+      "name": "REAL",
       "score": 43
     },
     {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 43
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
+      "score": 42
+    },
+    {
+      "id": "vin-2",
+      "name": "VulgarTycoon",
+      "score": 39
+    },
+    {
+      "id": "concordium",
+      "name": "Concordium",
+      "score": 38
     },
     {
       "id": "bonfida",
       "name": "Bonfida",
-      "score": 38
+      "score": 37
     },
     {
       "id": "chutes",
@@ -24,38 +69,48 @@
     {
       "id": "world-mobile-token",
       "name": "World Mobile Token",
-      "score": 34
+      "score": 36
     },
     {
-      "id": "concordium",
-      "name": "Concordium",
-      "score": 32
+      "id": "rekt-4",
+      "name": "Rekt",
+      "score": 28
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 31
-    },
-    {
-      "id": "playdapp",
-      "name": "PlayDapp",
-      "score": 30
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "score": 27
     },
     {
       "id": "nano",
       "name": "Nano",
-      "score": 24
+      "score": 27
     },
     {
       "id": "ergo",
       "name": "Ergo",
-      "score": 21
+      "score": 24
     }
   ],
   "left": [
     {
+      "id": "ai-powered-finance",
+      "name": "AI Powered Finance",
+      "reason": "low volume"
+    },
+    {
       "id": "bc-token",
       "name": "BCGame Coin",
+      "reason": "low volume"
+    },
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
       "reason": "low volume"
     },
     {
@@ -69,8 +124,23 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "gradients",
+      "name": "Gradients",
+      "reason": "low volume"
+    },
+    {
       "id": "kernel-2",
       "name": "kernel-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "reason": "low volume"
+    },
+    {
+      "id": "nexst",
+      "name": "nexst",
       "reason": "dropped out of top N"
     },
     {
@@ -79,9 +149,34 @@
       "reason": "low volume"
     },
     {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "orochi-network",
+      "name": "orochi-network",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "pact-2",
       "name": "PACT",
       "reason": "low volume"
+    },
+    {
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "reason": "low volume"
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "taiko",
+      "name": "taiko",
+      "reason": "dropped out of top N"
     },
     {
       "id": "targon",
@@ -89,9 +184,24 @@
       "reason": "low volume"
     },
     {
+      "id": "tensor",
+      "name": "tensor",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "reason": "low volume"
+    },
+    {
       "id": "tornado-cash",
       "name": "Tornado Cash",
       "reason": "low volume"
+    },
+    {
+      "id": "verified-emeralds",
+      "name": "verified-emeralds",
+      "reason": "dropped out of top N"
     }
   ]
 }
