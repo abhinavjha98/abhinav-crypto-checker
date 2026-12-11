@@ -2,68 +2,68 @@
   "compared_to": "2026-12-10",
   "entered": [
     {
-      "id": "yzy",
-      "name": "YZY",
-      "score": 60
-    },
-    {
-      "id": "super-cat",
-      "name": "Super Cat",
-      "score": 60
-    },
-    {
-      "id": "compound-governance-token",
-      "name": "Compound",
-      "score": 58
-    },
-    {
       "id": "apro",
       "name": "Apro",
-      "score": 56
+      "score": 79
     },
     {
-      "id": "flying-tulip",
-      "name": "Flying Tulip",
-      "score": 52
+      "id": "predict-fun",
+      "name": "Predict.fun",
+      "score": 63
     },
     {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "score": 51
+      "id": "ondo-ai-leaders-portfolio",
+      "name": "Ondo AI Leaders Portfolio",
+      "score": 63
     },
     {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 44
-    },
-    {
-      "id": "forta",
-      "name": "Forta",
-      "score": 43
-    },
-    {
-      "id": "cat-wif-sword-3",
-      "name": "cat wif sword",
-      "score": 42
+      "id": "yzy",
+      "name": "YZY",
+      "score": 59
     },
     {
       "id": "gno-land",
       "name": "Gno.land",
-      "score": 42
+      "score": 55
     },
     {
-      "id": "the-innovation-game",
-      "name": "The Innovation Game",
-      "score": 41
+      "id": "kernel-2",
+      "name": "KernelDAO",
+      "score": 52
     },
     {
-      "id": "hemi",
-      "name": "Hemi",
-      "score": 40
+      "id": "temo",
+      "name": "Temo",
+      "score": 50
+    },
+    {
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 47
+    },
+    {
+      "id": "no-crying-in-the-casino",
+      "name": "no crying in the casino",
+      "score": 47
+    },
+    {
+      "id": "forta",
+      "name": "Forta",
+      "score": 45
     },
     {
       "id": "targon",
       "name": "Targon",
+      "score": 44
+    },
+    {
+      "id": "cypherpunk-technologies-bstocks-tokenized-stock",
+      "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
+      "score": 40
+    },
+    {
+      "id": "ponke",
+      "name": "PONKE",
       "score": 40
     },
     {
@@ -72,14 +72,29 @@
       "score": 37
     },
     {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 31
+      "id": "anvil",
+      "name": "Anvil",
+      "score": 33
     },
     {
-      "id": "ergo",
-      "name": "Ergo",
-      "score": 20
+      "id": "nova-3",
+      "name": "NOVA",
+      "score": 32
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 29
+    },
+    {
+      "id": "evaa-protocol",
+      "name": "EVAA Protocol",
+      "score": 27
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 26
     }
   ],
   "left": [
@@ -99,13 +114,23 @@
       "reason": "low volume"
     },
     {
-      "id": "dappos",
-      "name": "dappos",
+      "id": "claudia-2",
+      "name": "claudia-2",
       "reason": "dropped out of top N"
     },
     {
-      "id": "dogs-2",
-      "name": "dogs-2",
+      "id": "concordium",
+      "name": "Concordium",
+      "reason": "low volume"
+    },
+    {
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
+      "reason": "low volume"
+    },
+    {
+      "id": "dogelon-mars",
+      "name": "dogelon-mars",
       "reason": "dropped out of top N"
     },
     {
@@ -114,18 +139,13 @@
       "reason": "low volume"
     },
     {
-      "id": "hakimi",
-      "name": "hakimi",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
+      "id": "infinity-gaming",
+      "name": "Infinity Gaming",
       "reason": "low volume"
     },
     {
-      "id": "infinity-gaming",
-      "name": "Infinity Gaming",
+      "id": "okzoo",
+      "name": "OKZOO",
       "reason": "low volume"
     },
     {
@@ -149,8 +169,8 @@
       "reason": "low volume"
     },
     {
-      "id": "silencio",
-      "name": "Silencio",
+      "id": "sailout-royalty",
+      "name": "SailOut Royalty",
       "reason": "low volume"
     },
     {
@@ -164,8 +184,13 @@
       "reason": "low volume"
     },
     {
-      "id": "tensor",
-      "name": "tensor",
+      "id": "verified-emeralds",
+      "name": "verified-emeralds",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "waves",
+      "name": "waves",
       "reason": "dropped out of top N"
     },
     {
