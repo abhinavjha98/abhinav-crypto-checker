@@ -1,156 +1,151 @@
 {
-  "compared_to": "2026-12-11",
+  "compared_to": "2026-12-12",
   "entered": [
     {
-      "id": "bugscoin",
-      "name": "BugsCoin",
-      "score": 61
-    },
-    {
-      "id": "claudia-2",
-      "name": "Claudia",
-      "score": 58
-    },
-    {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
-      "score": 53
-    },
-    {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "score": 51
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "score": 51
-    },
-    {
-      "id": "czs-dog",
-      "name": "CZ's Dog",
-      "score": 48
-    },
-    {
-      "id": "infinity-gaming",
-      "name": "Infinity Gaming",
-      "score": 48
-    },
-    {
-      "id": "taiko",
-      "name": "Taiko",
-      "score": 48
-    },
-    {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "score": 42
-    },
-    {
-      "id": "the-innovation-game",
-      "name": "The Innovation Game",
-      "score": 42
-    },
-    {
-      "id": "ardor",
-      "name": "Ardor",
-      "score": 37
-    },
-    {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "score": 36
-    },
-    {
-      "id": "chainflip",
-      "name": "Chainflip",
-      "score": 31
-    },
-    {
-      "id": "okzoo",
-      "name": "OKZOO",
-      "score": 29
-    },
-    {
-      "id": "burnedfi",
-      "name": "BurnedFi",
-      "score": 15
-    }
-  ],
-  "left": [
-    {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
-    },
-    {
-      "id": "ai-powered-finance",
-      "name": "AI Powered Finance",
-      "reason": "low volume"
-    },
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "reason": "low volume"
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "score": 47
     },
     {
       "id": "bc-token",
       "name": "BCGame Coin",
-      "reason": "low volume"
+      "score": 44
     },
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "reason": "low volume"
-    },
-    {
-      "id": "chutes",
-      "name": "Chutes",
-      "reason": "low volume"
-    },
-    {
-      "id": "dkargo",
-      "name": "dkargo",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "doppler-finance",
-      "name": "doppler-finance",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "forta",
-      "name": "forta",
-      "reason": "dropped out of top N"
+      "id": "medibloc",
+      "name": "Medibloc",
+      "score": 39
     },
     {
       "id": "milk-alliance",
       "name": "MiL.k",
-      "reason": "low volume"
+      "score": 38
     },
     {
-      "id": "no-crying-in-the-casino",
-      "name": "no-crying-in-the-casino",
-      "reason": "dropped out of top N"
+      "id": "nexst",
+      "name": "NEXST",
+      "score": 36
     },
     {
-      "id": "ponke",
-      "name": "ponke",
-      "reason": "dropped out of top N"
+      "id": "tensor",
+      "name": "Tensor",
+      "score": 35
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 31
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 29
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 28
     },
     {
       "id": "tacit-token",
       "name": "Tacit Token",
+      "score": 28
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
+      "score": 27
+    }
+  ],
+  "left": [
+    {
+      "id": "anvil",
+      "name": "Anvil",
       "reason": "low volume"
     },
     {
-      "id": "tensor",
-      "name": "tensor",
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "reason": "low volume"
+    },
+    {
+      "id": "burnedfi",
+      "name": "BurnedFi",
+      "reason": "low volume"
+    },
+    {
+      "id": "cypherpunk-technologies-bstocks-tokenized-stock",
+      "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
+      "reason": "low volume"
+    },
+    {
+      "id": "czs-dog",
+      "name": "czs-dog",
       "reason": "dropped out of top N"
     },
     {
-      "id": "yzy",
-      "name": "YZY",
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "infinity-gaming",
+      "name": "Infinity Gaming",
+      "reason": "low volume"
+    },
+    {
+      "id": "mantra",
+      "name": "mantra",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "reason": "low volume"
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-ai-leaders-portfolio",
+      "name": "Ondo AI Leaders Portfolio",
+      "reason": "low volume"
+    },
+    {
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "reason": "low volume"
+    },
+    {
+      "id": "request-network",
+      "name": "Request",
+      "reason": "low volume"
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "reason": "low volume"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
+    },
+    {
+      "id": "temo",
+      "name": "temo",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
       "reason": "low volume"
     }
   ]
