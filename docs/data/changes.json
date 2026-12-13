@@ -2,62 +2,92 @@
   "compared_to": "2026-12-12",
   "entered": [
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 47
+      "id": "axycoin",
+      "name": "AxyCoin",
+      "score": 62
     },
     {
-      "id": "bc-token",
-      "name": "BCGame Coin",
+      "id": "joe",
+      "name": "JOE",
       "score": 44
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "score": 39
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 38
     },
     {
       "id": "nexst",
       "name": "NEXST",
-      "score": 36
+      "score": 39
     },
     {
       "id": "tensor",
       "name": "Tensor",
+      "score": 39
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "score": 38
+    },
+    {
+      "id": "iota-2",
+      "name": "iota",
+      "score": 38
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
+      "score": 36
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "score": 36
+    },
+    {
+      "id": "concordium",
+      "name": "Concordium",
       "score": 35
     },
     {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "score": 31
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 29
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 28
+      "id": "forta",
+      "name": "Forta",
+      "score": 34
     },
     {
       "id": "tacit-token",
       "name": "Tacit Token",
-      "score": 28
+      "score": 33
     },
     {
-      "id": "zano",
-      "name": "Zano",
-      "score": 27
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 32
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 30
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 26
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 19
     }
   ],
   "left": [
+    {
+      "id": "act-i-the-ai-prophecy",
+      "name": "act-i-the-ai-prophecy",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "antseed",
+      "name": "antseed",
+      "reason": "dropped out of top N"
+    },
     {
       "id": "anvil",
       "name": "Anvil",
@@ -65,8 +95,8 @@
     },
     {
       "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
+      "name": "ao-computer",
+      "reason": "dropped out of top N"
     },
     {
       "id": "burnedfi",
@@ -79,24 +109,34 @@
       "reason": "low volume"
     },
     {
-      "id": "czs-dog",
-      "name": "czs-dog",
+      "id": "dogs-2",
+      "name": "dogs-2",
       "reason": "dropped out of top N"
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
       "reason": "low volume"
     },
     {
-      "id": "infinity-gaming",
-      "name": "Infinity Gaming",
+      "id": "gama-token",
+      "name": "Gama Token",
       "reason": "low volume"
     },
     {
-      "id": "mantra",
-      "name": "mantra",
-      "reason": "dropped out of top N"
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
+      "reason": "low volume"
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "reason": "low volume"
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "reason": "low volume"
     },
     {
       "id": "nano",
@@ -114,18 +154,18 @@
       "reason": "low volume"
     },
     {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "reason": "low volume"
-    },
-    {
       "id": "quantum-resistant-ledger",
       "name": "Quantum Resistant Ledger",
       "reason": "low volume"
     },
     {
-      "id": "request-network",
-      "name": "Request",
+      "id": "quark-chain",
+      "name": "QuarkChain",
+      "reason": "low volume"
+    },
+    {
+      "id": "sogni-ai",
+      "name": "Sogni AI",
       "reason": "low volume"
     },
     {
@@ -142,6 +182,11 @@
       "id": "temo",
       "name": "temo",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "reason": "low volume"
     },
     {
       "id": "world-mobile-token",
