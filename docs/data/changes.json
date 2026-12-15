@@ -1,116 +1,161 @@
 {
-  "compared_to": "2026-12-13",
+  "compared_to": "2026-12-14",
   "entered": [
     {
-      "id": "sapien-2",
-      "name": "Sapien",
-      "score": 60
-    },
-    {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
+      "id": "gama-token",
+      "name": "Gama Token",
       "score": 53
     },
     {
-      "id": "yellow",
-      "name": "Yellow",
+      "id": "compound-governance-token",
+      "name": "Compound",
       "score": 52
     },
     {
-      "id": "hemi",
-      "name": "Hemi",
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 51
+    },
+    {
+      "id": "xeffy",
+      "name": "Xeffy",
+      "score": 51
+    },
+    {
+      "id": "natix-network",
+      "name": "NATIX Network",
+      "score": 50
+    },
+    {
+      "id": "sogni-ai",
+      "name": "Sogni AI",
+      "score": 49
+    },
+    {
+      "id": "mantra",
+      "name": "MANTRA",
+      "score": 49
+    },
+    {
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "score": 46
     },
     {
-      "id": "mira-3",
-      "name": "Mira",
-      "score": 46
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 45
     },
     {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
+      "id": "affine",
+      "name": "affine",
+      "score": 44
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
       "score": 42
     },
     {
-      "id": "ai-powered-finance",
-      "name": "AI Powered Finance",
-      "score": 41
+      "id": "vvs-finance",
+      "name": "VVS Finance",
+      "score": 40
     },
     {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
-      "score": 38
+      "id": "targon",
+      "name": "Targon",
+      "score": 40
     },
     {
-      "id": "ergo",
-      "name": "Ergo",
-      "score": 22
-    }
-  ],
-  "left": [
-    {
-      "id": "axis-robotics",
-      "name": "axis-robotics",
-      "reason": "dropped out of top N"
+      "id": "cypherpunk-technologies-bstocks-tokenized-stock",
+      "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
+      "score": 39
     },
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "reason": "low volume"
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "score": 39
     },
     {
       "id": "chutes",
       "name": "Chutes",
+      "score": 36
+    },
+    {
+      "id": "quark-chain",
+      "name": "QuarkChain",
+      "score": 35
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "score": 33
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "score": 30
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 28
+    }
+  ],
+  "left": [
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
       "reason": "low volume"
     },
     {
-      "id": "concordium",
-      "name": "Concordium",
+      "id": "bonfida",
+      "name": "bonfida",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
       "reason": "low volume"
     },
     {
-      "id": "czs-dog",
-      "name": "czs-dog",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "dappos",
-      "name": "dappos",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "evaa-protocol",
-      "name": "evaa-protocol",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "infinity-gaming",
-      "name": "Infinity Gaming",
+      "id": "chainflip",
+      "name": "Chainflip",
       "reason": "low volume"
     },
     {
-      "id": "mantra",
-      "name": "mantra",
+      "id": "chromaway",
+      "name": "chromaway",
       "reason": "dropped out of top N"
     },
     {
-      "id": "montra",
-      "name": "montra",
+      "id": "claudia-2",
+      "name": "claudia-2",
       "reason": "dropped out of top N"
     },
     {
-      "id": "nexst",
-      "name": "nexst",
+      "id": "hemi",
+      "name": "hemi",
       "reason": "dropped out of top N"
     },
     {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
       "reason": "low volume"
     },
     {
-      "id": "usdu",
-      "name": "USDu",
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "reason": "low volume"
+    },
+    {
+      "id": "saturn",
+      "name": "saturn",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
