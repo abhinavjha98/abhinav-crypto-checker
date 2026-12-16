@@ -1,162 +1,142 @@
 {
-  "compared_to": "2026-12-14",
+  "compared_to": "2026-12-15",
   "entered": [
     {
-      "id": "gama-token",
-      "name": "Gama Token",
-      "score": 53
-    },
-    {
-      "id": "compound-governance-token",
-      "name": "Compound",
-      "score": 52
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 51
-    },
-    {
-      "id": "xeffy",
-      "name": "Xeffy",
-      "score": 51
-    },
-    {
-      "id": "natix-network",
-      "name": "NATIX Network",
-      "score": 50
-    },
-    {
-      "id": "sogni-ai",
-      "name": "Sogni AI",
-      "score": 49
-    },
-    {
-      "id": "mantra",
-      "name": "MANTRA",
-      "score": 49
-    },
-    {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "score": 46
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 45
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 44
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 42
-    },
-    {
-      "id": "vvs-finance",
-      "name": "VVS Finance",
-      "score": 40
-    },
-    {
-      "id": "targon",
-      "name": "Targon",
-      "score": 40
-    },
-    {
-      "id": "cypherpunk-technologies-bstocks-tokenized-stock",
-      "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
-      "score": 39
-    },
-    {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "score": 39
-    },
-    {
-      "id": "chutes",
-      "name": "Chutes",
-      "score": 36
-    },
-    {
-      "id": "quark-chain",
-      "name": "QuarkChain",
-      "score": 35
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "score": 33
-    },
-    {
-      "id": "lcx",
-      "name": "LCX",
-      "score": 30
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 28
-    }
-  ],
-  "left": [
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "reason": "low volume"
-    },
-    {
-      "id": "bonfida",
-      "name": "bonfida",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
-    },
-    {
-      "id": "chainflip",
-      "name": "Chainflip",
-      "reason": "low volume"
-    },
-    {
-      "id": "chromaway",
-      "name": "chromaway",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "claudia-2",
-      "name": "claudia-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hemi",
-      "name": "hemi",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "reason": "low volume"
+      "id": "based-one",
+      "name": "Based",
+      "score": 62
     },
     {
       "id": "quantum-resistant-ledger",
       "name": "Quantum Resistant Ledger",
-      "reason": "low volume"
+      "score": 59
     },
     {
-      "id": "saturn",
-      "name": "saturn",
-      "reason": "dropped out of top N"
+      "id": "yzy",
+      "name": "YZY",
+      "score": 59
+    },
+    {
+      "id": "montra",
+      "name": "Montra",
+      "score": 53
+    },
+    {
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
+      "score": 52
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
+      "score": 50
+    },
+    {
+      "id": "yei-finance",
+      "name": "Clovis Network",
+      "score": 48
+    },
+    {
+      "id": "vin-2",
+      "name": "VulgarTycoon",
+      "score": 42
+    },
+    {
+      "id": "laqira-protocol",
+      "name": "Laqira Protocol",
+      "score": 40
+    },
+    {
+      "id": "lumia",
+      "name": "Lumia",
+      "score": 39
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
+      "score": 36
+    },
+    {
+      "id": "chromaway",
+      "name": "Chromia",
+      "score": 34
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 33
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
+      "score": 30
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "score": 28
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "score": 26
+    }
+  ],
+  "left": [
+    {
+      "id": "forta",
+      "name": "forta",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "gamebuild",
+      "name": "GameBuild",
       "reason": "low volume"
+    },
+    {
+      "id": "hakimi",
+      "name": "hakimi",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "reason": "low volume"
+    },
+    {
+      "id": "mantra",
+      "name": "mantra",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "sapien-2",
+      "name": "sapien-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
+    },
+    {
+      "id": "vvs-finance",
+      "name": "VVS Finance",
+      "reason": "low volume"
+    },
+    {
+      "id": "wojak-8",
+      "name": "wojak-8",
+      "reason": "dropped out of top N"
     }
   ]
 }
