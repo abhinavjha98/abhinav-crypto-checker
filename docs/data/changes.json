@@ -2,29 +2,39 @@
   "compared_to": "2026-12-15",
   "entered": [
     {
-      "id": "based-one",
-      "name": "Based",
-      "score": 62
+      "id": "yei-finance",
+      "name": "Clovis Network",
+      "score": 68
     },
     {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "score": 59
+      "id": "based-one",
+      "name": "Based",
+      "score": 66
     },
     {
       "id": "yzy",
       "name": "YZY",
-      "score": 59
+      "score": 60
     },
     {
-      "id": "montra",
-      "name": "Montra",
-      "score": 53
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "score": 60
+    },
+    {
+      "id": "doppler-finance",
+      "name": "Doppler Finance",
+      "score": 58
     },
     {
       "id": "prize-protocol",
       "name": "Prize Protocol",
-      "score": 52
+      "score": 53
+    },
+    {
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
+      "score": 51
     },
     {
       "id": "usdu",
@@ -32,9 +42,9 @@
       "score": 50
     },
     {
-      "id": "yei-finance",
-      "name": "Clovis Network",
-      "score": 48
+      "id": "lumia",
+      "name": "Lumia",
+      "score": 46
     },
     {
       "id": "vin-2",
@@ -42,14 +52,19 @@
       "score": 42
     },
     {
-      "id": "laqira-protocol",
-      "name": "Laqira Protocol",
+      "id": "antseed",
+      "name": "AntSeed",
       "score": 40
     },
     {
-      "id": "lumia",
-      "name": "Lumia",
+      "id": "laqira-protocol",
+      "name": "Laqira Protocol",
       "score": 39
+    },
+    {
+      "id": "chromaway",
+      "name": "Chromia",
+      "score": 37
     },
     {
       "id": "apyusd",
@@ -57,14 +72,9 @@
       "score": 36
     },
     {
-      "id": "chromaway",
-      "name": "Chromia",
-      "score": 34
-    },
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 33
+      "id": "jobcoin-2",
+      "name": "JOBCOIN",
+      "score": 35
     },
     {
       "id": "wiki-cat",
@@ -72,21 +82,56 @@
       "score": 30
     },
     {
-      "id": "tx",
-      "name": "tx",
-      "score": 28
-    },
-    {
       "id": "nano",
       "name": "Nano",
+      "score": 27
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
       "score": 26
     }
   ],
   "left": [
     {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "reason": "low volume"
+    },
+    {
+      "id": "bugscoin",
+      "name": "BugsCoin",
+      "reason": "low volume"
+    },
+    {
+      "id": "cobak-token",
+      "name": "Cobak",
+      "reason": "low volume"
+    },
+    {
+      "id": "cypherpunk-technologies-bstocks-tokenized-stock",
+      "name": "Cypherpunk Technologies (bStocks Tokenized Stock)",
+      "reason": "low volume"
+    },
+    {
+      "id": "ergo",
+      "name": "Ergo",
+      "reason": "low volume"
+    },
+    {
       "id": "forta",
       "name": "forta",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "reason": "low volume"
     },
     {
       "id": "gamebuild",
@@ -114,6 +159,16 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "orbio-so",
+      "name": "orbio-so",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "peanut-the-squirrel",
+      "name": "peanut-the-squirrel",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "proprietary-trading-network",
       "name": "Vanta Network",
       "reason": "low volume"
@@ -124,11 +179,6 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "targon",
-      "name": "Targon",
-      "reason": "low volume"
-    },
-    {
       "id": "vvs-finance",
       "name": "VVS Finance",
       "reason": "low volume"
@@ -137,6 +187,11 @@
       "id": "wojak-8",
       "name": "wojak-8",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
+      "reason": "low volume"
     }
   ]
 }
