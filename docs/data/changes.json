@@ -2,34 +2,19 @@
   "compared_to": "2026-12-15",
   "entered": [
     {
-      "id": "yei-finance",
-      "name": "Clovis Network",
-      "score": 68
-    },
-    {
       "id": "based-one",
       "name": "Based",
-      "score": 66
+      "score": 70
     },
     {
-      "id": "yzy",
-      "name": "YZY",
-      "score": 60
-    },
-    {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "score": 60
+      "id": "yei-finance",
+      "name": "Clovis Network",
+      "score": 69
     },
     {
       "id": "doppler-finance",
       "name": "Doppler Finance",
-      "score": 58
-    },
-    {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
-      "score": 53
+      "score": 61
     },
     {
       "id": "hastra-auto",
@@ -42,24 +27,29 @@
       "score": 50
     },
     {
-      "id": "lumia",
-      "name": "Lumia",
-      "score": 46
+      "id": "tcy",
+      "name": "THORChain Yield",
+      "score": 47
     },
     {
-      "id": "vin-2",
-      "name": "VulgarTycoon",
-      "score": 42
-    },
-    {
-      "id": "antseed",
-      "name": "AntSeed",
-      "score": 40
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 44
     },
     {
       "id": "laqira-protocol",
       "name": "Laqira Protocol",
-      "score": 39
+      "score": 44
+    },
+    {
+      "id": "antseed",
+      "name": "AntSeed",
+      "score": 43
+    },
+    {
+      "id": "jobcoin-2",
+      "name": "JOBCOIN",
+      "score": 37
     },
     {
       "id": "chromaway",
@@ -67,29 +57,39 @@
       "score": 37
     },
     {
-      "id": "apyusd",
-      "name": "apyUSD",
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 37
+    },
+    {
+      "id": "dkargo",
+      "name": "dKargo",
       "score": 36
     },
     {
-      "id": "jobcoin-2",
-      "name": "JOBCOIN",
-      "score": 35
+      "id": "apyusd",
+      "name": "apyUSD",
+      "score": 34
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 30
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "score": 27
+      "id": "auki-labs",
+      "name": "Auki",
+      "score": 34
     },
     {
       "id": "bora",
       "name": "BORA",
       "score": 26
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "score": 24
+    },
+    {
+      "id": "zcoin",
+      "name": "Firo",
+      "score": 14
     }
   ],
   "left": [
@@ -109,8 +109,8 @@
       "reason": "low volume"
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
+      "id": "chutes",
+      "name": "Chutes",
       "reason": "low volume"
     },
     {
@@ -159,6 +159,11 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "mira-3",
+      "name": "mira-3",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "orbio-so",
       "name": "orbio-so",
       "reason": "dropped out of top N"
@@ -169,13 +174,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
+      "id": "railgun",
+      "name": "Railgun",
       "reason": "low volume"
     },
     {
-      "id": "sapien-2",
-      "name": "sapien-2",
+      "id": "tensor",
+      "name": "tensor",
       "reason": "dropped out of top N"
     },
     {
@@ -187,11 +192,6 @@
       "id": "wojak-8",
       "name": "wojak-8",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
-      "reason": "low volume"
     }
   ]
 }
