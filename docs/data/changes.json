@@ -2,49 +2,54 @@
   "compared_to": "2026-12-16",
   "entered": [
     {
+      "id": "genlayer",
+      "name": "GenLayer",
+      "score": 55
+    },
+    {
       "id": "montra",
       "name": "Montra",
       "score": 55
     },
     {
-      "id": "genlayer",
-      "name": "GenLayer",
+      "id": "bugscoin",
+      "name": "BugsCoin",
+      "score": 55
+    },
+    {
+      "id": "claudia-2",
+      "name": "Claudia",
+      "score": 54
+    },
+    {
+      "id": "asset",
+      "name": "REAL",
       "score": 52
     },
     {
       "id": "prize-protocol",
       "name": "Prize Protocol",
-      "score": 52
+      "score": 50
     },
     {
-      "id": "mira-3",
-      "name": "Mira",
-      "score": 51
-    },
-    {
-      "id": "bugscoin",
-      "name": "BugsCoin",
-      "score": 49
+      "id": "wojak-5",
+      "name": "wojak",
+      "score": 50
     },
     {
       "id": "bitdca",
       "name": "BitDCA",
-      "score": 47
+      "score": 50
     },
     {
       "id": "bubblemaps",
       "name": "Bubblemaps",
-      "score": 46
+      "score": 45
     },
     {
       "id": "fractal-bitcoin",
       "name": "Fractal Bitcoin",
-      "score": 43
-    },
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "score": 43
+      "score": 45
     },
     {
       "id": "vin-2",
@@ -52,24 +57,24 @@
       "score": 42
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "score": 40
-    },
-    {
       "id": "dogs-2",
       "name": "Dogs",
-      "score": 40
+      "score": 39
+    },
+    {
+      "id": "orbio-so",
+      "name": "Orbio.so",
+      "score": 38
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "score": 37
     },
     {
       "id": "chutes",
       "name": "Chutes",
-      "score": 37
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 36
+      "score": 35
     },
     {
       "id": "nova-3",
@@ -82,18 +87,28 @@
       "score": 33
     },
     {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "score": 33
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 32
     },
     {
-      "id": "arcblock",
-      "name": "Arcblock",
-      "score": 24
+      "id": "chainflip",
+      "name": "Chainflip",
+      "score": 31
     },
     {
       "id": "lcx",
       "name": "LCX",
+      "score": 25
+    },
+    {
+      "id": "adshares",
+      "name": "Adshares",
+      "score": 23
+    },
+    {
+      "id": "arcblock",
+      "name": "Arcblock",
       "score": 22
     }
   ],
@@ -104,8 +119,18 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "apyusd",
+      "name": "apyUSD",
+      "reason": "low volume"
+    },
+    {
       "id": "auki-labs",
       "name": "Auki",
+      "reason": "low volume"
+    },
+    {
+      "id": "bc-token",
+      "name": "BCGame Coin",
       "reason": "low volume"
     },
     {
@@ -124,24 +149,14 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "gm-3",
-      "name": "gm-3",
+      "id": "gama-token",
+      "name": "gama-token",
       "reason": "dropped out of top N"
     },
     {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "okzoo",
-      "name": "OKZOO",
-      "reason": "low volume"
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "reason": "low volume"
+      "id": "laqira-protocol",
+      "name": "laqira-protocol",
+      "reason": "dropped out of top N"
     },
     {
       "id": "siren-2",
