@@ -4,27 +4,32 @@
     {
       "id": "montra",
       "name": "Montra",
-      "score": 58
+      "score": 55
     },
     {
-      "id": "mira-3",
-      "name": "Mira",
-      "score": 54
+      "id": "genlayer",
+      "name": "GenLayer",
+      "score": 52
     },
     {
       "id": "prize-protocol",
       "name": "Prize Protocol",
-      "score": 53
+      "score": 52
+    },
+    {
+      "id": "mira-3",
+      "name": "Mira",
+      "score": 51
     },
     {
       "id": "bugscoin",
       "name": "BugsCoin",
-      "score": 50
+      "score": 49
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 48
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 47
     },
     {
       "id": "bubblemaps",
@@ -32,34 +37,64 @@
       "score": 46
     },
     {
-      "id": "railgun",
-      "name": "Railgun",
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "score": 43
+    },
+    {
+      "id": "aixbt",
+      "name": "aixbt",
+      "score": 43
+    },
+    {
+      "id": "vin-2",
+      "name": "VulgarTycoon",
       "score": 42
     },
     {
-      "id": "peanut-the-squirrel",
-      "name": "Peanut the Squirrel",
-      "score": 38
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "score": 40
+    },
+    {
+      "id": "dogs-2",
+      "name": "Dogs",
+      "score": 40
     },
     {
       "id": "chutes",
       "name": "Chutes",
-      "score": 35
+      "score": 37
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 32
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 36
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 30
+      "id": "nova-3",
+      "name": "NOVA",
+      "score": 34
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 33
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "score": 33
     },
     {
       "id": "arcblock",
       "name": "Arcblock",
-      "score": 23
+      "score": 24
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "score": 22
     }
   ],
   "left": [
@@ -69,8 +104,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
+      "id": "auki-labs",
+      "name": "Auki",
+      "reason": "low volume"
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
       "reason": "low volume"
     },
     {
@@ -79,9 +119,34 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "hippius",
-      "name": "Hippius",
+      "id": "doppler-finance",
+      "name": "doppler-finance",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "gm-3",
+      "name": "gm-3",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
       "reason": "low volume"
+    },
+    {
+      "id": "okzoo",
+      "name": "OKZOO",
+      "reason": "low volume"
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "reason": "low volume"
+    },
+    {
+      "id": "siren-2",
+      "name": "siren-2",
+      "reason": "dropped out of top N"
     },
     {
       "id": "tcy",
@@ -89,9 +154,9 @@
       "reason": "low volume"
     },
     {
-      "id": "the-innovation-game",
-      "name": "The Innovation Game",
-      "reason": "low volume"
+      "id": "xeffy",
+      "name": "xeffy",
+      "reason": "dropped out of top N"
     }
   ]
 }
