@@ -2,19 +2,24 @@
   "compared_to": "2026-12-17",
   "entered": [
     {
+      "id": "ondo-magnificent-7-and-crypto-portfolio",
+      "name": "Ondo Magnificent 7 and Crypto Portfolio",
+      "score": 67
+    },
+    {
       "id": "qanplatform",
       "name": "QANplatform",
-      "score": 61
+      "score": 62
     },
     {
       "id": "compound-governance-token",
       "name": "Compound",
-      "score": 57
+      "score": 58
     },
     {
       "id": "axis-robotics",
       "name": "Axis Robotics",
-      "score": 55
+      "score": 56
     },
     {
       "id": "cobak-token",
@@ -22,9 +27,9 @@
       "score": 54
     },
     {
-      "id": "verona",
-      "name": "Verona",
-      "score": 52
+      "id": "rollbit-coin",
+      "name": "Rollbit Coin",
+      "score": 51
     },
     {
       "id": "marscat-token",
@@ -32,19 +37,9 @@
       "score": 51
     },
     {
-      "id": "rollbit-coin",
-      "name": "Rollbit Coin",
-      "score": 50
-    },
-    {
       "id": "gamebuild",
       "name": "GameBuild",
       "score": 47
-    },
-    {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
-      "score": 46
     },
     {
       "id": "meme-horse",
@@ -52,14 +47,19 @@
       "score": 46
     },
     {
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "score": 46
+    },
+    {
       "id": "antseed",
       "name": "AntSeed",
-      "score": 38
+      "score": 42
     },
     {
       "id": "tornado-cash",
       "name": "Tornado Cash",
-      "score": 37
+      "score": 40
     },
     {
       "id": "wiki-cat",
@@ -69,20 +69,20 @@
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "score": 30
+      "score": 29
     },
     {
       "id": "nano",
       "name": "Nano",
       "score": 28
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
+      "score": 24
     }
   ],
   "left": [
-    {
-      "id": "adshares",
-      "name": "adshares",
-      "reason": "dropped out of top N"
-    },
     {
       "id": "ai-companions",
       "name": "ai-companions",
@@ -99,19 +99,24 @@
       "reason": "low volume"
     },
     {
-      "id": "civic",
-      "name": "civic",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "deapcoin",
       "name": "DEAPCOIN",
       "reason": "low volume"
     },
     {
-      "id": "incentiv",
-      "name": "Incentiv",
+      "id": "elephant-money",
+      "name": "Elephant Money",
       "reason": "low volume"
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "incentiv",
+      "name": "incentiv",
+      "reason": "dropped out of top N"
     },
     {
       "id": "jobcoin-2",
@@ -134,8 +139,8 @@
       "reason": "low volume"
     },
     {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
       "reason": "low volume"
     },
     {
@@ -149,9 +154,9 @@
       "reason": "low volume"
     },
     {
-      "id": "wojak-5",
-      "name": "wojak-5",
-      "reason": "dropped out of top N"
+      "id": "vvs-finance",
+      "name": "VVS Finance",
+      "reason": "low volume"
     }
   ]
 }
