@@ -2,39 +2,49 @@
   "compared_to": "2026-12-17",
   "entered": [
     {
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "score": 62
+    },
+    {
       "id": "compound-governance-token",
       "name": "Compound",
       "score": 59
     },
     {
-      "id": "verona",
-      "name": "Verona",
-      "score": 53
-    },
-    {
       "id": "cobak-token",
       "name": "Cobak",
-      "score": 51
+      "score": 54
+    },
+    {
+      "id": "axis-robotics",
+      "name": "Axis Robotics",
+      "score": 52
+    },
+    {
+      "id": "verona",
+      "name": "Verona",
+      "score": 52
     },
     {
       "id": "marscat-token",
       "name": "Marscat Token",
-      "score": 50
+      "score": 52
     },
     {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 47
+      "id": "rollbit-coin",
+      "name": "Rollbit Coin",
+      "score": 49
+    },
+    {
+      "id": "meme-horse",
+      "name": "MEME HORSE",
+      "score": 45
     },
     {
       "id": "fractal-bitcoin",
       "name": "Fractal Bitcoin",
-      "score": 46
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 35
+      "score": 45
     },
     {
       "id": "wiki-cat",
@@ -42,9 +52,19 @@
       "score": 30
     },
     {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 30
+    },
+    {
       "id": "nano",
       "name": "Nano",
-      "score": 25
+      "score": 28
+    },
+    {
+      "id": "permacast",
+      "name": "Permacast",
+      "score": 18
     }
   ],
   "left": [
@@ -64,9 +84,49 @@
       "reason": "low volume"
     },
     {
+      "id": "bugscoin",
+      "name": "BugsCoin",
+      "reason": "low volume"
+    },
+    {
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
+      "reason": "low volume"
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "reason": "low volume"
+    },
+    {
+      "id": "incentiv",
+      "name": "Incentiv",
+      "reason": "low volume"
+    },
+    {
+      "id": "jobcoin-2",
+      "name": "jobcoin-2",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "nkyc-token",
       "name": "NKYC Token",
       "reason": "low volume"
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "reason": "low volume"
+    },
+    {
+      "id": "vin-2",
+      "name": "VulgarTycoon",
+      "reason": "low volume"
+    },
+    {
+      "id": "wojak-5",
+      "name": "wojak-5",
+      "reason": "dropped out of top N"
     }
   ]
 }
