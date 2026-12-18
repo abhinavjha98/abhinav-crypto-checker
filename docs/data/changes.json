@@ -4,7 +4,7 @@
     {
       "id": "ondo-magnificent-7-and-crypto-portfolio",
       "name": "Ondo Magnificent 7 and Crypto Portfolio",
-      "score": 67
+      "score": 71
     },
     {
       "id": "qanplatform",
@@ -14,7 +14,7 @@
     {
       "id": "compound-governance-token",
       "name": "Compound",
-      "score": 58
+      "score": 59
     },
     {
       "id": "axis-robotics",
@@ -22,24 +22,24 @@
       "score": 56
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
+      "id": "ondo-ai-leaders-portfolio",
+      "name": "Ondo AI Leaders Portfolio",
       "score": 54
     },
     {
       "id": "rollbit-coin",
       "name": "Rollbit Coin",
-      "score": 51
+      "score": 52
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "score": 52
     },
     {
       "id": "marscat-token",
       "name": "Marscat Token",
-      "score": 51
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 47
+      "score": 50
     },
     {
       "id": "meme-horse",
@@ -49,22 +49,27 @@
     {
       "id": "fractal-bitcoin",
       "name": "Fractal Bitcoin",
-      "score": 46
+      "score": 45
+    },
+    {
+      "id": "laqira-protocol",
+      "name": "Laqira Protocol",
+      "score": 44
     },
     {
       "id": "antseed",
       "name": "AntSeed",
-      "score": 42
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 40
+      "score": 43
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
       "score": 31
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "score": 30
     },
     {
       "id": "bitkub-coin",
@@ -74,12 +79,17 @@
     {
       "id": "nano",
       "name": "Nano",
-      "score": 28
+      "score": 27
     },
     {
       "id": "rekt-4",
       "name": "Rekt",
       "score": 24
+    },
+    {
+      "id": "ergo",
+      "name": "Ergo",
+      "score": 18
     }
   ],
   "left": [
@@ -114,14 +124,14 @@
       "reason": "low volume"
     },
     {
-      "id": "incentiv",
-      "name": "incentiv",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "jobcoin-2",
       "name": "jobcoin-2",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "moolah",
+      "name": "Moolah",
+      "reason": "low volume"
     },
     {
       "id": "naoris",
@@ -134,18 +144,8 @@
       "reason": "low volume"
     },
     {
-      "id": "nova-3",
-      "name": "NOVA",
-      "reason": "low volume"
-    },
-    {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
+      "id": "railgun",
+      "name": "Railgun",
       "reason": "low volume"
     },
     {
@@ -156,6 +156,11 @@
     {
       "id": "vvs-finance",
       "name": "VVS Finance",
+      "reason": "low volume"
+    },
+    {
+      "id": "zcoin",
+      "name": "Firo",
       "reason": "low volume"
     }
   ]
