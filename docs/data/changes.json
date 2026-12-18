@@ -4,22 +4,22 @@
     {
       "id": "qanplatform",
       "name": "QANplatform",
-      "score": 62
+      "score": 61
     },
     {
       "id": "compound-governance-token",
       "name": "Compound",
-      "score": 59
+      "score": 57
+    },
+    {
+      "id": "axis-robotics",
+      "name": "Axis Robotics",
+      "score": 55
     },
     {
       "id": "cobak-token",
       "name": "Cobak",
       "score": 54
-    },
-    {
-      "id": "axis-robotics",
-      "name": "Axis Robotics",
-      "score": 52
     },
     {
       "id": "verona",
@@ -29,27 +29,42 @@
     {
       "id": "marscat-token",
       "name": "Marscat Token",
-      "score": 52
+      "score": 51
     },
     {
       "id": "rollbit-coin",
       "name": "Rollbit Coin",
-      "score": 49
+      "score": 50
     },
     {
-      "id": "meme-horse",
-      "name": "MEME HORSE",
-      "score": 45
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 47
     },
     {
       "id": "fractal-bitcoin",
       "name": "Fractal Bitcoin",
-      "score": 45
+      "score": 46
+    },
+    {
+      "id": "meme-horse",
+      "name": "MEME HORSE",
+      "score": 46
+    },
+    {
+      "id": "antseed",
+      "name": "AntSeed",
+      "score": 38
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "score": 37
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
-      "score": 30
+      "score": 31
     },
     {
       "id": "bitkub-coin",
@@ -60,11 +75,6 @@
       "id": "nano",
       "name": "Nano",
       "score": 28
-    },
-    {
-      "id": "permacast",
-      "name": "Permacast",
-      "score": 18
     }
   ],
   "left": [
@@ -84,18 +94,18 @@
       "reason": "low volume"
     },
     {
-      "id": "bugscoin",
-      "name": "BugsCoin",
+      "id": "bitdca",
+      "name": "BitDCA",
       "reason": "low volume"
+    },
+    {
+      "id": "civic",
+      "name": "civic",
+      "reason": "dropped out of top N"
     },
     {
       "id": "deapcoin",
       "name": "DEAPCOIN",
-      "reason": "low volume"
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
       "reason": "low volume"
     },
     {
@@ -109,6 +119,11 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "naoris",
+      "name": "naoris",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "nkyc-token",
       "name": "NKYC Token",
       "reason": "low volume"
@@ -116,6 +131,16 @@
     {
       "id": "nova-3",
       "name": "NOVA",
+      "reason": "low volume"
+    },
+    {
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
       "reason": "low volume"
     },
     {
