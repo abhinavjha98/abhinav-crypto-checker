@@ -4,12 +4,17 @@
     {
       "id": "cobak-token",
       "name": "Cobak",
-      "score": 53
+      "score": 52
     },
     {
       "id": "gamebuild",
       "name": "GameBuild",
-      "score": 51
+      "score": 49
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 44
     },
     {
       "id": "dogelon-mars",
@@ -22,9 +27,9 @@
       "score": 41
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "score": 38
+      "id": "railgun",
+      "name": "Railgun",
+      "score": 41
     },
     {
       "id": "apyusd",
@@ -34,13 +39,18 @@
   ],
   "left": [
     {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "reason": "low volume"
+    },
+    {
       "id": "civic",
       "name": "civic",
       "reason": "dropped out of top N"
     },
     {
-      "id": "laqira-protocol",
-      "name": "laqira-protocol",
+      "id": "mira-3",
+      "name": "mira-3",
       "reason": "dropped out of top N"
     },
     {
@@ -54,13 +64,13 @@
       "reason": "low volume"
     },
     {
-      "id": "usdu",
-      "name": "USDu",
+      "id": "swissborg",
+      "name": "SwissBorg",
       "reason": "low volume"
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "usdu",
+      "name": "USDu",
       "reason": "low volume"
     }
   ]
