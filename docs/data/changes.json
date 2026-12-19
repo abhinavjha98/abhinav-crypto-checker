@@ -4,17 +4,22 @@
     {
       "id": "cobak-token",
       "name": "Cobak",
-      "score": 54
+      "score": 53
     },
     {
-      "id": "dkargo",
-      "name": "dKargo",
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 51
+    },
+    {
+      "id": "dogelon-mars",
+      "name": "Dogelon Mars",
       "score": 42
     },
     {
-      "id": "moolah",
-      "name": "Moolah",
-      "score": 38
+      "id": "medibloc",
+      "name": "Medibloc",
+      "score": 41
     },
     {
       "id": "hashkey-ecopoints",
@@ -22,16 +27,26 @@
       "score": 38
     },
     {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 34
+      "id": "apyusd",
+      "name": "apyUSD",
+      "score": 36
     }
   ],
   "left": [
     {
-      "id": "incentiv",
-      "name": "incentiv",
+      "id": "civic",
+      "name": "civic",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "laqira-protocol",
+      "name": "laqira-protocol",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "reason": "low volume"
     },
     {
       "id": "researchcoin",
@@ -39,8 +54,13 @@
       "reason": "low volume"
     },
     {
-      "id": "sogni-ai",
-      "name": "Sogni AI",
+      "id": "usdu",
+      "name": "USDu",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
