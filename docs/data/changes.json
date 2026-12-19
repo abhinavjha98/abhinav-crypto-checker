@@ -7,18 +7,18 @@
       "score": 50
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
-      "score": 49
-    },
-    {
-      "id": "temo",
-      "name": "Temo",
-      "score": 49
-    },
-    {
       "id": "aria-chain",
       "name": "ARIA NETWORK",
+      "score": 49
+    },
+    {
+      "id": "cobak-token",
+      "name": "Cobak",
+      "score": 48
+    },
+    {
+      "id": "dogelon-mars",
+      "name": "Dogelon Mars",
       "score": 48
     },
     {
@@ -34,15 +34,25 @@
     {
       "id": "tornado-cash",
       "name": "Tornado Cash",
-      "score": 40
+      "score": 41
     },
     {
       "id": "apyusd",
       "name": "apyUSD",
-      "score": 37
+      "score": 38
+    },
+    {
+      "id": "metya",
+      "name": "MetYa",
+      "score": 34
     }
   ],
   "left": [
+    {
+      "id": "axycoin",
+      "name": "AxyCoin",
+      "reason": "low volume"
+    },
     {
       "id": "bubblemaps",
       "name": "bubblemaps",
@@ -54,8 +64,18 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
+      "id": "ergo",
+      "name": "Ergo",
+      "reason": "low volume"
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "reason": "low volume"
+    },
+    {
+      "id": "incentiv",
+      "name": "Incentiv",
       "reason": "low volume"
     },
     {
@@ -64,13 +84,43 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "ondo-ai-leaders-portfolio",
+      "name": "Ondo AI Leaders Portfolio",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-magnificent-7-and-crypto-portfolio",
+      "name": "Ondo Magnificent 7 and Crypto Portfolio",
+      "reason": "low volume"
+    },
+    {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
       "reason": "low volume"
     },
     {
+      "id": "rekt-4",
+      "name": "Rekt",
+      "reason": "low volume"
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "reason": "low volume"
+    },
+    {
       "id": "tacit-token",
       "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
       "reason": "low volume"
     },
     {
