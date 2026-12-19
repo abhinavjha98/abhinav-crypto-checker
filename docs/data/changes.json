@@ -1,166 +1,46 @@
 {
-  "compared_to": "2026-12-17",
+  "compared_to": "2026-12-18",
   "entered": [
     {
-      "id": "ondo-magnificent-7-and-crypto-portfolio",
-      "name": "Ondo Magnificent 7 and Crypto Portfolio",
-      "score": 71
-    },
-    {
-      "id": "qanplatform",
-      "name": "QANplatform",
-      "score": 62
-    },
-    {
-      "id": "compound-governance-token",
-      "name": "Compound",
-      "score": 59
-    },
-    {
-      "id": "axis-robotics",
-      "name": "Axis Robotics",
-      "score": 56
-    },
-    {
-      "id": "ondo-ai-leaders-portfolio",
-      "name": "Ondo AI Leaders Portfolio",
+      "id": "cobak-token",
+      "name": "Cobak",
       "score": 54
     },
     {
-      "id": "rollbit-coin",
-      "name": "Rollbit Coin",
-      "score": 52
-    },
-    {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
-      "score": 52
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 50
-    },
-    {
-      "id": "meme-horse",
-      "name": "MEME HORSE",
-      "score": 46
-    },
-    {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
-      "score": 45
-    },
-    {
-      "id": "laqira-protocol",
-      "name": "Laqira Protocol",
-      "score": 44
-    },
-    {
-      "id": "antseed",
-      "name": "AntSeed",
-      "score": 43
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 31
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "score": 30
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 29
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "score": 27
-    },
-    {
-      "id": "rekt-4",
-      "name": "Rekt",
-      "score": 24
-    },
-    {
-      "id": "ergo",
-      "name": "Ergo",
-      "score": 18
-    }
-  ],
-  "left": [
-    {
-      "id": "ai-companions",
-      "name": "ai-companions",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "arcblock",
-      "name": "Arcblock",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "reason": "low volume"
-    },
-    {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "reason": "low volume"
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "reason": "low volume"
-    },
-    {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "jobcoin-2",
-      "name": "jobcoin-2",
-      "reason": "dropped out of top N"
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 42
     },
     {
       "id": "moolah",
       "name": "Moolah",
-      "reason": "low volume"
+      "score": 38
     },
     {
-      "id": "naoris",
-      "name": "naoris",
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "score": 38
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 34
+    }
+  ],
+  "left": [
+    {
+      "id": "incentiv",
+      "name": "incentiv",
       "reason": "dropped out of top N"
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
+      "id": "researchcoin",
+      "name": "ResearchCoin",
       "reason": "low volume"
     },
     {
-      "id": "railgun",
-      "name": "Railgun",
-      "reason": "low volume"
-    },
-    {
-      "id": "vin-2",
-      "name": "VulgarTycoon",
-      "reason": "low volume"
-    },
-    {
-      "id": "vvs-finance",
-      "name": "VVS Finance",
-      "reason": "low volume"
-    },
-    {
-      "id": "zcoin",
-      "name": "Firo",
+      "id": "sogni-ai",
+      "name": "Sogni AI",
       "reason": "low volume"
     }
   ]
