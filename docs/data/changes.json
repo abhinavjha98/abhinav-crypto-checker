@@ -2,46 +2,51 @@
   "compared_to": "2026-12-18",
   "entered": [
     {
-      "id": "cobak-token",
-      "name": "Cobak",
-      "score": 52
-    },
-    {
       "id": "gamebuild",
       "name": "GameBuild",
+      "score": 50
+    },
+    {
+      "id": "cobak-token",
+      "name": "Cobak",
       "score": 49
+    },
+    {
+      "id": "temo",
+      "name": "Temo",
+      "score": 49
+    },
+    {
+      "id": "aria-chain",
+      "name": "ARIA NETWORK",
+      "score": 48
     },
     {
       "id": "elephant-money",
       "name": "Elephant Money",
-      "score": 44
-    },
-    {
-      "id": "dogelon-mars",
-      "name": "Dogelon Mars",
-      "score": 42
+      "score": 46
     },
     {
       "id": "medibloc",
       "name": "Medibloc",
-      "score": 41
+      "score": 42
     },
     {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 41
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "score": 40
     },
     {
       "id": "apyusd",
       "name": "apyUSD",
-      "score": 36
+      "score": 37
     }
   ],
   "left": [
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
+      "id": "bubblemaps",
+      "name": "bubblemaps",
+      "reason": "dropped out of top N"
     },
     {
       "id": "civic",
@@ -49,28 +54,33 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "reason": "low volume"
+    },
+    {
       "id": "mira-3",
       "name": "mira-3",
       "reason": "dropped out of top N"
     },
     {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
       "reason": "low volume"
     },
     {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "reason": "low volume"
-    },
-    {
-      "id": "swissborg",
-      "name": "SwissBorg",
+      "id": "tacit-token",
+      "name": "Tacit Token",
       "reason": "low volume"
     },
     {
       "id": "usdu",
       "name": "USDu",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
