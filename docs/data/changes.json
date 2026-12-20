@@ -2,15 +2,65 @@
   "compared_to": "2026-12-19",
   "entered": [
     {
+      "id": "doppler-finance",
+      "name": "Doppler Finance",
+      "score": 59
+    },
+    {
+      "id": "verona",
+      "name": "Verona",
+      "score": 51
+    },
+    {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "score": 48
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "score": 46
+    },
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 45
+    },
+    {
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 44
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "score": 38
+    },
+    {
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 34
+    },
+    {
       "id": "permacast",
       "name": "Permacast",
-      "score": 10
+      "score": 19
     }
   ],
   "left": [
     {
       "id": "adshares",
       "name": "Adshares",
+      "reason": "low volume"
+    },
+    {
+      "id": "akedo",
+      "name": "akedo",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
       "reason": "low volume"
     },
     {
@@ -29,9 +79,14 @@
       "reason": "low volume"
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
+      "id": "chutes",
+      "name": "Chutes",
       "reason": "low volume"
+    },
+    {
+      "id": "claudia-2",
+      "name": "claudia-2",
+      "reason": "dropped out of top N"
     },
     {
       "id": "elephant-money",
@@ -54,13 +109,38 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "iota-2",
+      "name": "iota",
+      "reason": "low volume"
+    },
+    {
+      "id": "joe",
+      "name": "joe",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "reason": "low volume"
+    },
+    {
       "id": "medibloc",
       "name": "Medibloc",
       "reason": "low volume"
     },
     {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "reason": "low volume"
+    },
+    {
       "id": "nano",
       "name": "Nano",
+      "reason": "low volume"
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
       "reason": "low volume"
     },
     {
@@ -96,6 +176,11 @@
     {
       "id": "tornado-cash",
       "name": "Tornado Cash",
+      "reason": "low volume"
+    },
+    {
+      "id": "usdai",
+      "name": "USDai",
       "reason": "low volume"
     }
   ]
