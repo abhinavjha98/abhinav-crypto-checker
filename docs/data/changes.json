@@ -4,12 +4,17 @@
     {
       "id": "bitlight",
       "name": "Bitlight",
-      "score": 66
+      "score": 65
     },
     {
       "id": "doppler-finance",
       "name": "Doppler Finance",
-      "score": 60
+      "score": 58
+    },
+    {
+      "id": "pulsechain-peacock",
+      "name": "PulseChain Peacock",
+      "score": 54
     },
     {
       "id": "verona",
@@ -17,9 +22,9 @@
       "score": 52
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 49
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "score": 52
     },
     {
       "id": "bitdca",
@@ -27,49 +32,44 @@
       "score": 49
     },
     {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "score": 49
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 48
+    },
+    {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
       "score": 47
     },
     {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 46
-    },
-    {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "score": 46
-    },
-    {
       "id": "alethea-artificial-liquid-intelligence-token",
       "name": "Artificial Liquid Intelligence",
-      "score": 41
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "score": 39
+      "score": 42
     },
     {
       "id": "hakimi",
       "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 39
-    },
-    {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "score": 38
+      "score": 41
     },
     {
       "id": "tokamak-network",
       "name": "Tokamak Network",
+      "score": 37
+    },
+    {
+      "id": "temo",
+      "name": "Temo",
       "score": 36
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 30
+      "id": "permacast",
+      "name": "Permacast",
+      "score": 20
     }
   ],
   "left": [
@@ -86,6 +86,11 @@
     {
       "id": "akedo",
       "name": "akedo",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "anime",
+      "name": "anime",
       "reason": "dropped out of top N"
     },
     {
@@ -107,6 +112,11 @@
       "id": "bitkub-coin",
       "name": "KUB Coin",
       "reason": "low volume"
+    },
+    {
+      "id": "bonfida",
+      "name": "bonfida",
+      "reason": "dropped out of top N"
     },
     {
       "id": "chainflip",
@@ -144,11 +154,6 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "iota-2",
-      "name": "iota",
-      "reason": "low volume"
-    },
-    {
       "id": "medibloc",
       "name": "Medibloc",
       "reason": "low volume"
@@ -174,11 +179,6 @@
       "reason": "low volume"
     },
     {
-      "id": "quark-chain",
-      "name": "QuarkChain",
-      "reason": "low volume"
-    },
-    {
       "id": "researchcoin",
       "name": "ResearchCoin",
       "reason": "low volume"
@@ -189,11 +189,6 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "targon",
-      "name": "Targon",
-      "reason": "low volume"
-    },
-    {
       "id": "tensor",
       "name": "tensor",
       "reason": "dropped out of top N"
@@ -202,11 +197,6 @@
       "id": "tornado-cash",
       "name": "Tornado Cash",
       "reason": "low volume"
-    },
-    {
-      "id": "unitas",
-      "name": "unitas",
-      "reason": "dropped out of top N"
     },
     {
       "id": "usdai",
