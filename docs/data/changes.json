@@ -2,34 +2,59 @@
   "compared_to": "2026-12-19",
   "entered": [
     {
+      "id": "bitlight",
+      "name": "Bitlight",
+      "score": 66
+    },
+    {
       "id": "doppler-finance",
       "name": "Doppler Finance",
-      "score": 59
+      "score": 60
     },
     {
       "id": "verona",
       "name": "Verona",
-      "score": 51
+      "score": 52
     },
     {
       "id": "nkyc-token",
       "name": "NKYC Token",
-      "score": 48
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "score": 46
+      "score": 49
     },
     {
       "id": "bitdca",
       "name": "BitDCA",
-      "score": 45
+      "score": 49
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "score": 47
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 46
     },
     {
       "id": "bc-token",
       "name": "BCGame Coin",
-      "score": 44
+      "score": 46
+    },
+    {
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
+      "score": 41
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "score": 39
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 39
     },
     {
       "id": "hashkey-ecopoints",
@@ -37,14 +62,14 @@
       "score": 38
     },
     {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 34
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "score": 36
     },
     {
-      "id": "permacast",
-      "name": "Permacast",
-      "score": 19
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 30
     }
   ],
   "left": [
@@ -54,6 +79,11 @@
       "reason": "low volume"
     },
     {
+      "id": "aixbt",
+      "name": "aixbt",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "akedo",
       "name": "akedo",
       "reason": "dropped out of top N"
@@ -61,6 +91,11 @@
     {
       "id": "ao-computer",
       "name": "ao Computer",
+      "reason": "low volume"
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
       "reason": "low volume"
     },
     {
@@ -74,13 +109,13 @@
       "reason": "low volume"
     },
     {
-      "id": "cheems-token",
-      "name": "Cheems Token",
+      "id": "chainflip",
+      "name": "Chainflip",
       "reason": "low volume"
     },
     {
-      "id": "chutes",
-      "name": "Chutes",
+      "id": "cheems-token",
+      "name": "Cheems Token",
       "reason": "low volume"
     },
     {
@@ -89,13 +124,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "reason": "low volume"
+      "id": "dogelon-mars",
+      "name": "dogelon-mars",
+      "reason": "dropped out of top N"
     },
     {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
+      "id": "elephant-money",
+      "name": "Elephant Money",
       "reason": "low volume"
     },
     {
@@ -111,16 +146,6 @@
     {
       "id": "iota-2",
       "name": "iota",
-      "reason": "low volume"
-    },
-    {
-      "id": "joe",
-      "name": "joe",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
       "reason": "low volume"
     },
     {
@@ -177,6 +202,11 @@
       "id": "tornado-cash",
       "name": "Tornado Cash",
       "reason": "low volume"
+    },
+    {
+      "id": "unitas",
+      "name": "unitas",
+      "reason": "dropped out of top N"
     },
     {
       "id": "usdai",
