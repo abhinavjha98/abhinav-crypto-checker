@@ -2,14 +2,9 @@
   "compared_to": "2026-12-19",
   "entered": [
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 46
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 29
+      "id": "permacast",
+      "name": "Permacast",
+      "score": 10
     }
   ],
   "left": [
@@ -19,8 +14,28 @@
       "reason": "low volume"
     },
     {
+      "id": "ardor",
+      "name": "Ardor",
+      "reason": "low volume"
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "reason": "low volume"
+    },
+    {
+      "id": "cheems-token",
+      "name": "Cheems Token",
+      "reason": "low volume"
+    },
+    {
       "id": "cobak-token",
       "name": "Cobak",
+      "reason": "low volume"
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
       "reason": "low volume"
     },
     {
@@ -34,6 +49,11 @@
       "reason": "low volume"
     },
     {
+      "id": "hyperlane",
+      "name": "hyperlane",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "medibloc",
       "name": "Medibloc",
       "reason": "low volume"
@@ -41,6 +61,11 @@
     {
       "id": "nano",
       "name": "Nano",
+      "reason": "low volume"
+    },
+    {
+      "id": "polyswarm",
+      "name": "PolySwarm",
       "reason": "low volume"
     },
     {
@@ -57,6 +82,21 @@
       "id": "surplus-intelligence",
       "name": "surplus-intelligence",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
+    },
+    {
+      "id": "tensor",
+      "name": "tensor",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "reason": "low volume"
     }
   ]
 }
