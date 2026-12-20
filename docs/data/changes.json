@@ -1,137 +1,62 @@
 {
-  "compared_to": "2026-12-18",
+  "compared_to": "2026-12-19",
   "entered": [
     {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 50
-    },
-    {
-      "id": "aria-chain",
-      "name": "ARIA NETWORK",
-      "score": 49
-    },
-    {
-      "id": "cobak-token",
-      "name": "Cobak",
-      "score": 48
-    },
-    {
-      "id": "dogelon-mars",
-      "name": "Dogelon Mars",
-      "score": 48
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
       "score": 46
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "score": 42
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 41
-    },
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "score": 38
-    },
-    {
-      "id": "metya",
-      "name": "MetYa",
-      "score": 34
-    }
-  ],
-  "left": [
-    {
-      "id": "axycoin",
-      "name": "AxyCoin",
-      "reason": "low volume"
-    },
-    {
-      "id": "bubblemaps",
-      "name": "bubblemaps",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "civic",
-      "name": "civic",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "ergo",
-      "name": "Ergo",
-      "reason": "low volume"
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "reason": "low volume"
-    },
-    {
-      "id": "incentiv",
-      "name": "Incentiv",
-      "reason": "low volume"
-    },
-    {
-      "id": "mira-3",
-      "name": "mira-3",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "ondo-ai-leaders-portfolio",
-      "name": "Ondo AI Leaders Portfolio",
-      "reason": "low volume"
-    },
-    {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
-      "reason": "low volume"
-    },
-    {
-      "id": "ondo-magnificent-7-and-crypto-portfolio",
-      "name": "Ondo Magnificent 7 and Crypto Portfolio",
-      "reason": "low volume"
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "reason": "low volume"
-    },
-    {
-      "id": "rekt-4",
-      "name": "Rekt",
-      "reason": "low volume"
-    },
-    {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "reason": "low volume"
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "reason": "low volume"
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "reason": "low volume"
     },
     {
       "id": "wiki-cat",
       "name": "Wiki Cat",
+      "score": 29
+    }
+  ],
+  "left": [
+    {
+      "id": "adshares",
+      "name": "Adshares",
       "reason": "low volume"
+    },
+    {
+      "id": "cobak-token",
+      "name": "Cobak",
+      "reason": "low volume"
+    },
+    {
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "reason": "low volume"
+    },
+    {
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "reason": "low volume"
+    },
+    {
+      "id": "medibloc",
+      "name": "Medibloc",
+      "reason": "low volume"
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "reason": "low volume"
+    },
+    {
+      "id": "quark-chain",
+      "name": "QuarkChain",
+      "reason": "low volume"
+    },
+    {
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "reason": "low volume"
+    },
+    {
+      "id": "surplus-intelligence",
+      "name": "surplus-intelligence",
+      "reason": "dropped out of top N"
     }
   ]
 }
