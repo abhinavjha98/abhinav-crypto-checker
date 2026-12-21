@@ -1,207 +1,102 @@
 {
-  "compared_to": "2026-12-19",
+  "compared_to": "2026-12-20",
   "entered": [
     {
-      "id": "bitlight",
-      "name": "Bitlight",
-      "score": 65
-    },
-    {
-      "id": "doppler-finance",
-      "name": "Doppler Finance",
-      "score": 58
-    },
-    {
-      "id": "pulsechain-peacock",
-      "name": "PulseChain Peacock",
-      "score": 54
-    },
-    {
-      "id": "verona",
-      "name": "Verona",
-      "score": 52
-    },
-    {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "score": 52
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 49
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 49
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 48
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "score": 47
-    },
-    {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
-      "score": 42
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 41
-    },
-    {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "score": 37
-    },
-    {
-      "id": "temo",
-      "name": "Temo",
-      "score": 36
-    },
-    {
-      "id": "permacast",
-      "name": "Permacast",
-      "score": 20
-    }
-  ],
-  "left": [
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "reason": "low volume"
-    },
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "akedo",
-      "name": "akedo",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "anime",
-      "name": "anime",
-      "reason": "dropped out of top N"
+      "name": "Animecoin",
+      "score": 50
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 45
     },
     {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "reason": "low volume"
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "score": 39
     },
     {
-      "id": "ardor",
-      "name": "Ardor",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "reason": "low volume"
-    },
-    {
-      "id": "bonfida",
-      "name": "bonfida",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "chainflip",
-      "name": "Chainflip",
-      "reason": "low volume"
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "score": 39
     },
     {
       "id": "cheems-token",
       "name": "Cheems Token",
-      "reason": "low volume"
+      "score": 38
     },
     {
-      "id": "claudia-2",
-      "name": "claudia-2",
-      "reason": "dropped out of top N"
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 33
     },
     {
-      "id": "dogelon-mars",
-      "name": "dogelon-mars",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "reason": "low volume"
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "reason": "low volume"
-    },
-    {
-      "id": "hyperlane",
-      "name": "hyperlane",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "reason": "low volume"
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "reason": "low volume"
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "reason": "low volume"
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 32
     },
     {
       "id": "nova-3",
       "name": "NOVA",
-      "reason": "low volume"
-    },
+      "score": 32
+    }
+  ],
+  "left": [
     {
-      "id": "polyswarm",
-      "name": "PolySwarm",
-      "reason": "low volume"
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "reason": "low volume"
-    },
-    {
-      "id": "surplus-intelligence",
-      "name": "surplus-intelligence",
+      "id": "axis-robotics",
+      "name": "axis-robotics",
       "reason": "dropped out of top N"
     },
     {
-      "id": "tensor",
-      "name": "tensor",
+      "id": "hakimi",
+      "name": "hakimi",
       "reason": "dropped out of top N"
     },
     {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
+      "id": "metya",
+      "name": "MetYa",
       "reason": "low volume"
     },
     {
-      "id": "usdai",
-      "name": "USDai",
+      "id": "natix-network",
+      "name": "natix-network",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "pulsechain-peacock",
+      "name": "pulsechain-peacock",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "qanplatform",
+      "name": "QANplatform",
       "reason": "low volume"
+    },
+    {
+      "id": "sapien-2",
+      "name": "sapien-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "super-inu-2",
+      "name": "super-inu-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "temo",
+      "name": "temo",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "unitas",
+      "name": "unitas",
+      "reason": "dropped out of top N"
     }
   ]
 }
