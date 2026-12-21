@@ -2,9 +2,29 @@
   "compared_to": "2026-12-20",
   "entered": [
     {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "score": 61
+    },
+    {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "score": 60
+    },
+    {
+      "id": "usdai",
+      "name": "USDai",
+      "score": 55
+    },
+    {
       "id": "anime",
       "name": "Animecoin",
-      "score": 51
+      "score": 49
+    },
+    {
+      "id": "bubblemaps",
+      "name": "Bubblemaps",
+      "score": 49
     },
     {
       "id": "deapcoin",
@@ -12,14 +32,34 @@
       "score": 45
     },
     {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "score": 40
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 44
+    },
+    {
+      "id": "vow",
+      "name": "Vow",
+      "score": 42
     },
     {
       "id": "cheems-token",
       "name": "Cheems Token",
+      "score": 40
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "score": 39
+    },
+    {
+      "id": "moolah",
+      "name": "Moolah",
       "score": 38
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "score": 37
     },
     {
       "id": "hashkey-ecopoints",
@@ -27,24 +67,44 @@
       "score": 36
     },
     {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 35
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 35
+    },
+    {
       "id": "nova-3",
       "name": "NOVA",
-      "score": 34
+      "score": 33
     },
     {
-      "id": "hippius",
-      "name": "Hippius",
+      "id": "nexst",
+      "name": "NEXST",
       "score": 32
-    },
-    {
-      "id": "polyswarm",
-      "name": "PolySwarm",
-      "score": 20
     },
     {
       "id": "surplus-intelligence",
       "name": "Surplus intelligence",
-      "score": 17
+      "score": 32
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "score": 31
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 26
+    },
+    {
+      "id": "polyswarm",
+      "name": "PolySwarm",
+      "score": 22
     }
   ],
   "left": [
@@ -69,6 +129,11 @@
       "reason": "low volume"
     },
     {
+      "id": "chromaway",
+      "name": "chromaway",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "hakimi",
       "name": "hakimi",
       "reason": "dropped out of top N"
@@ -84,14 +149,14 @@
       "reason": "low volume"
     },
     {
-      "id": "metya",
-      "name": "MetYa",
+      "id": "meme-horse",
+      "name": "MEME HORSE",
       "reason": "low volume"
     },
     {
-      "id": "natix-network",
-      "name": "natix-network",
-      "reason": "dropped out of top N"
+      "id": "metya",
+      "name": "MetYa",
+      "reason": "low volume"
     },
     {
       "id": "pulsechain-peacock",
@@ -104,9 +169,24 @@
       "reason": "low volume"
     },
     {
+      "id": "silencio",
+      "name": "Silencio",
+      "reason": "low volume"
+    },
+    {
       "id": "super-inu-2",
       "name": "super-inu-2",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "reason": "low volume"
     },
     {
       "id": "temo",
