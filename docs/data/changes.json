@@ -4,22 +4,17 @@
     {
       "id": "anime",
       "name": "Animecoin",
-      "score": 50
+      "score": 51
     },
     {
-      "id": "bc-token",
-      "name": "BCGame Coin",
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "score": 45
     },
     {
       "id": "swissborg",
       "name": "SwissBorg",
-      "score": 39
-    },
-    {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "score": 39
+      "score": 40
     },
     {
       "id": "cheems-token",
@@ -27,31 +22,66 @@
       "score": 38
     },
     {
-      "id": "bonfida",
-      "name": "Bonfida",
-      "score": 33
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 32
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "score": 36
     },
     {
       "id": "nova-3",
       "name": "NOVA",
+      "score": 34
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
       "score": 32
+    },
+    {
+      "id": "polyswarm",
+      "name": "PolySwarm",
+      "score": 20
+    },
+    {
+      "id": "surplus-intelligence",
+      "name": "Surplus intelligence",
+      "score": 17
     }
   ],
   "left": [
+    {
+      "id": "ai-powered-finance",
+      "name": "AI Powered Finance",
+      "reason": "low volume"
+    },
+    {
+      "id": "asset",
+      "name": "REAL",
+      "reason": "low volume"
+    },
     {
       "id": "axis-robotics",
       "name": "axis-robotics",
       "reason": "dropped out of top N"
     },
     {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
       "id": "hakimi",
       "name": "hakimi",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "joe",
+      "name": "joe",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "reason": "low volume"
     },
     {
       "id": "metya",
@@ -74,19 +104,9 @@
       "reason": "low volume"
     },
     {
-      "id": "sapien-2",
-      "name": "sapien-2",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "super-inu-2",
       "name": "super-inu-2",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "reason": "low volume"
     },
     {
       "id": "temo",
@@ -94,8 +114,8 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "unitas",
-      "name": "unitas",
+      "id": "wojak-5",
+      "name": "wojak-5",
       "reason": "dropped out of top N"
     }
   ]
