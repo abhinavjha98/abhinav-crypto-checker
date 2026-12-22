@@ -7,14 +7,9 @@
       "score": 64
     },
     {
-      "id": "interfold",
-      "name": "The Interfold",
-      "score": 62
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 52
+      "id": "asset",
+      "name": "REAL",
+      "score": 53
     },
     {
       "id": "usdu",
@@ -22,13 +17,18 @@
       "score": 52
     },
     {
-      "id": "asset",
-      "name": "REAL",
-      "score": 50
+      "id": "czs-dog",
+      "name": "CZ's Dog",
+      "score": 47
     },
     {
-      "id": "tacit-token",
-      "name": "Tacit Token",
+      "id": "mira-3",
+      "name": "Mira",
+      "score": 46
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
       "score": 45
     },
     {
@@ -37,19 +37,9 @@
       "score": 42
     },
     {
-      "id": "dappos",
-      "name": "DAPPOS",
+      "id": "tacit-token",
+      "name": "Tacit Token",
       "score": 40
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 40
-    },
-    {
-      "id": "silencio",
-      "name": "Silencio",
-      "score": 38
     },
     {
       "id": "apyusd",
@@ -57,9 +47,34 @@
       "score": 38
     },
     {
+      "id": "silencio",
+      "name": "Silencio",
+      "score": 38
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 37
+    },
+    {
+      "id": "chromaway",
+      "name": "Chromia",
+      "score": 35
+    },
+    {
       "id": "gradients",
       "name": "Gradients",
       "score": 32
+    },
+    {
+      "id": "lobster-2",
+      "name": "\u9f99\u867e (Lobster)",
+      "score": 29
+    },
+    {
+      "id": "lorenzo-protocol",
+      "name": "Lorenzo Protocol",
+      "score": 27
     },
     {
       "id": "rekt-4",
@@ -69,24 +84,39 @@
     {
       "id": "researchcoin",
       "name": "ResearchCoin",
-      "score": 19
+      "score": 20
     }
   ],
   "left": [
     {
       "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
+      "name": "alethea-artificial-liquid-intelligence-token",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "anime",
+      "name": "anime",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "bc-token",
+      "name": "BCGame Coin",
       "reason": "low volume"
     },
     {
-      "id": "energy-web-token",
-      "name": "Energy Web Token",
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
       "reason": "low volume"
     },
     {
       "id": "kled-ai",
       "name": "kled-ai",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "reason": "low volume"
     },
     {
       "id": "milk-alliance",
@@ -99,14 +129,14 @@
       "reason": "low volume"
     },
     {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
-      "reason": "low volume"
+      "id": "pons",
+      "name": "pons",
+      "reason": "dropped out of top N"
     },
     {
-      "id": "unitas",
-      "name": "unitas",
-      "reason": "dropped out of top N"
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "reason": "low volume"
     },
     {
       "id": "xphere",
