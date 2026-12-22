@@ -4,12 +4,22 @@
     {
       "id": "qanplatform",
       "name": "QANplatform",
-      "score": 63
+      "score": 64
     },
     {
       "id": "interfold",
       "name": "The Interfold",
-      "score": 57
+      "score": 62
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "score": 52
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
+      "score": 52
     },
     {
       "id": "asset",
@@ -19,17 +29,22 @@
     {
       "id": "tacit-token",
       "name": "Tacit Token",
-      "score": 49
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 49
+      "score": 45
     },
     {
       "id": "targon",
       "name": "Targon",
-      "score": 43
+      "score": 42
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 40
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 40
     },
     {
       "id": "silencio",
@@ -37,36 +52,36 @@
       "score": 38
     },
     {
-      "id": "dappos",
-      "name": "DAPPOS",
+      "id": "apyusd",
+      "name": "apyUSD",
       "score": 38
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 33
     },
     {
       "id": "gradients",
       "name": "Gradients",
-      "score": 29
+      "score": 32
     },
     {
       "id": "rekt-4",
       "name": "Rekt",
       "score": 24
+    },
+    {
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "score": 19
     }
   ],
   "left": [
     {
-      "id": "aelf",
-      "name": "aelf",
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
       "reason": "low volume"
     },
     {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "alethea-artificial-liquid-intelligence-token",
-      "reason": "dropped out of top N"
+      "id": "energy-web-token",
+      "name": "Energy Web Token",
+      "reason": "low volume"
     },
     {
       "id": "kled-ai",
@@ -82,6 +97,16 @@
       "id": "nkyc-token",
       "name": "NKYC Token",
       "reason": "low volume"
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "reason": "low volume"
+    },
+    {
+      "id": "unitas",
+      "name": "unitas",
+      "reason": "dropped out of top N"
     },
     {
       "id": "xphere",
