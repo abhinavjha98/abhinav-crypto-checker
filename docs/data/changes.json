@@ -1,202 +1,92 @@
 {
-  "compared_to": "2026-12-20",
+  "compared_to": "2026-12-21",
   "entered": [
     {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
-      "score": 61
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "score": 63
     },
     {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "score": 60
-    },
-    {
-      "id": "usdai",
-      "name": "USDai",
-      "score": 55
-    },
-    {
-      "id": "anime",
-      "name": "Animecoin",
-      "score": 49
-    },
-    {
-      "id": "bubblemaps",
-      "name": "Bubblemaps",
-      "score": 49
-    },
-    {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "score": 45
-    },
-    {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "score": 44
-    },
-    {
-      "id": "vow",
-      "name": "Vow",
-      "score": 42
-    },
-    {
-      "id": "cheems-token",
-      "name": "Cheems Token",
-      "score": 40
-    },
-    {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "score": 39
-    },
-    {
-      "id": "moolah",
-      "name": "Moolah",
-      "score": 38
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 37
-    },
-    {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "score": 36
-    },
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 35
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "score": 35
-    },
-    {
-      "id": "nova-3",
-      "name": "NOVA",
-      "score": 33
-    },
-    {
-      "id": "nexst",
-      "name": "NEXST",
-      "score": 32
-    },
-    {
-      "id": "surplus-intelligence",
-      "name": "Surplus intelligence",
-      "score": 32
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "score": 31
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "score": 26
-    },
-    {
-      "id": "polyswarm",
-      "name": "PolySwarm",
-      "score": 22
-    }
-  ],
-  "left": [
-    {
-      "id": "ai-powered-finance",
-      "name": "AI Powered Finance",
-      "reason": "low volume"
+      "id": "interfold",
+      "name": "The Interfold",
+      "score": 57
     },
     {
       "id": "asset",
       "name": "REAL",
-      "reason": "low volume"
-    },
-    {
-      "id": "axis-robotics",
-      "name": "axis-robotics",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "reason": "low volume"
-    },
-    {
-      "id": "chromaway",
-      "name": "chromaway",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hakimi",
-      "name": "hakimi",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "joe",
-      "name": "joe",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "meme-horse",
-      "name": "MEME HORSE",
-      "reason": "low volume"
-    },
-    {
-      "id": "metya",
-      "name": "MetYa",
-      "reason": "low volume"
-    },
-    {
-      "id": "pulsechain-peacock",
-      "name": "pulsechain-peacock",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "qanplatform",
-      "name": "QANplatform",
-      "reason": "low volume"
-    },
-    {
-      "id": "silencio",
-      "name": "Silencio",
-      "reason": "low volume"
-    },
-    {
-      "id": "super-inu-2",
-      "name": "super-inu-2",
-      "reason": "dropped out of top N"
+      "score": 50
     },
     {
       "id": "tacit-token",
       "name": "Tacit Token",
-      "reason": "low volume"
+      "score": 49
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "score": 49
     },
     {
       "id": "targon",
       "name": "Targon",
+      "score": 43
+    },
+    {
+      "id": "silencio",
+      "name": "Silencio",
+      "score": 38
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 38
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 33
+    },
+    {
+      "id": "gradients",
+      "name": "Gradients",
+      "score": 29
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
+      "score": 24
+    }
+  ],
+  "left": [
+    {
+      "id": "aelf",
+      "name": "aelf",
       "reason": "low volume"
     },
     {
-      "id": "temo",
-      "name": "temo",
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "alethea-artificial-liquid-intelligence-token",
       "reason": "dropped out of top N"
     },
     {
-      "id": "wojak-5",
-      "name": "wojak-5",
+      "id": "kled-ai",
+      "name": "kled-ai",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "reason": "low volume"
+    },
+    {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "xphere",
+      "name": "Xphere",
+      "reason": "low volume"
     }
   ]
 }
