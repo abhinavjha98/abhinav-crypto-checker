@@ -9,60 +9,60 @@
     {
       "id": "ekubo-protocol",
       "name": "Ekubo Protocol",
-      "score": 53
+      "score": 55
     },
     {
       "id": "gamebuild",
       "name": "GameBuild",
-      "score": 50
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "score": 46
+      "score": 53
     },
     {
       "id": "aixbt",
       "name": "aixbt",
+      "score": 49
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "score": 47
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 47
+    },
+    {
+      "id": "public-meme-token",
+      "name": "Public Masterpiece Technology",
       "score": 45
     },
     {
       "id": "railgun",
       "name": "Railgun",
-      "score": 43
+      "score": 42
     },
     {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
-      "score": 43
-    },
-    {
-      "id": "dmt-nat",
-      "name": "DMT-NAT",
-      "score": 34
+      "id": "everything",
+      "name": "Everything",
+      "score": 39
     },
     {
       "id": "mass-vehicle-ledger",
       "name": "MVL",
+      "score": 31
+    },
+    {
+      "id": "dmt-nat",
+      "name": "DMT-NAT",
       "score": 30
+    },
+    {
+      "id": "palladium-network",
+      "name": "Palladium Network",
+      "score": 19
     }
   ],
   "left": [
-    {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
-    },
-    {
-      "id": "bifrost",
-      "name": "bifrost",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
-    },
     {
       "id": "bugscoin",
       "name": "bugscoin",
@@ -84,14 +84,9 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "iota-2",
-      "name": "iota",
+      "id": "hunt-token",
+      "name": "Hunt",
       "reason": "low volume"
-    },
-    {
-      "id": "kled-ai",
-      "name": "kled-ai",
-      "reason": "dropped out of top N"
     },
     {
       "id": "lorenzo-protocol",
@@ -119,6 +114,16 @@
       "reason": "low volume"
     },
     {
+      "id": "ondo-diversified-growrth-powered-by-blackrock",
+      "name": "Ondo Diversified Growth Powered by BlackRock",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-magnificent-7-and-crypto-portfolio",
+      "name": "Ondo Magnificent 7 and Crypto Portfolio",
+      "reason": "low volume"
+    },
+    {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
       "reason": "low volume"
@@ -129,8 +134,13 @@
       "reason": "low volume"
     },
     {
-      "id": "silencio",
-      "name": "Silencio",
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "reason": "low volume"
+    },
+    {
+      "id": "tread-fi",
+      "name": "Tread.fi",
       "reason": "low volume"
     },
     {
@@ -146,16 +156,6 @@
     {
       "id": "vow",
       "name": "vow",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "reason": "low volume"
-    },
-    {
-      "id": "wojak-5",
-      "name": "wojak-5",
       "reason": "dropped out of top N"
     }
   ]
