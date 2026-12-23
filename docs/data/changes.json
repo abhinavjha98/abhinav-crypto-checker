@@ -4,7 +4,7 @@
     {
       "id": "btse-token",
       "name": "BTSE Token",
-      "score": 62
+      "score": 61
     },
     {
       "id": "ekubo-protocol",
@@ -12,34 +12,39 @@
       "score": 53
     },
     {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "score": 47
-    },
-    {
-      "id": "tensorcash",
-      "name": "TensorCash",
-      "score": 47
-    },
-    {
       "id": "gamebuild",
       "name": "GameBuild",
-      "score": 47
+      "score": 50
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 46
+    },
+    {
+      "id": "aixbt",
+      "name": "aixbt",
+      "score": 45
     },
     {
       "id": "railgun",
       "name": "Railgun",
-      "score": 44
+      "score": 43
     },
     {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "score": 43
+    },
+    {
+      "id": "dmt-nat",
+      "name": "DMT-NAT",
       "score": 34
     },
     {
-      "id": "ardor",
-      "name": "Ardor",
-      "score": 28
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 30
     }
   ],
   "left": [
@@ -50,8 +55,8 @@
     },
     {
       "id": "bifrost",
-      "name": "Bifrost",
-      "reason": "low volume"
+      "name": "bifrost",
+      "reason": "dropped out of top N"
     },
     {
       "id": "bora",
@@ -79,6 +84,11 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "iota-2",
+      "name": "iota",
+      "reason": "low volume"
+    },
+    {
       "id": "kled-ai",
       "name": "kled-ai",
       "reason": "dropped out of top N"
@@ -99,28 +109,13 @@
       "reason": "low volume"
     },
     {
-      "id": "nova-3",
-      "name": "NOVA",
+      "id": "nexst",
+      "name": "NEXST",
       "reason": "low volume"
     },
     {
       "id": "numa-x",
       "name": "NUMA-X",
-      "reason": "low volume"
-    },
-    {
-      "id": "ondo-diversified-growrth-powered-by-blackrock",
-      "name": "Ondo Diversified Growth Powered by BlackRock",
-      "reason": "low volume"
-    },
-    {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
-      "reason": "low volume"
-    },
-    {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
       "reason": "low volume"
     },
     {
@@ -134,9 +129,34 @@
       "reason": "low volume"
     },
     {
+      "id": "silencio",
+      "name": "Silencio",
+      "reason": "low volume"
+    },
+    {
+      "id": "unitas",
+      "name": "unitas",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "usdu",
       "name": "USDu",
       "reason": "low volume"
+    },
+    {
+      "id": "vow",
+      "name": "vow",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "reason": "low volume"
+    },
+    {
+      "id": "wojak-5",
+      "name": "wojak-5",
+      "reason": "dropped out of top N"
     }
   ]
 }
