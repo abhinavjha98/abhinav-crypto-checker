@@ -2,25 +2,75 @@
   "compared_to": "2026-12-22",
   "entered": [
     {
+      "id": "btse-token",
+      "name": "BTSE Token",
+      "score": 62
+    },
+    {
       "id": "ekubo-protocol",
       "name": "Ekubo Protocol",
-      "score": 54
+      "score": 53
+    },
+    {
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 47
+    },
+    {
+      "id": "tensorcash",
+      "name": "TensorCash",
+      "score": 47
+    },
+    {
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 47
     },
     {
       "id": "railgun",
       "name": "Railgun",
-      "score": 43
+      "score": 44
     },
     {
       "id": "fractal-bitcoin",
       "name": "Fractal Bitcoin",
-      "score": 36
+      "score": 34
+    },
+    {
+      "id": "ardor",
+      "name": "Ardor",
+      "score": 28
     }
   ],
   "left": [
     {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
+      "id": "affine",
+      "name": "affine",
+      "reason": "low volume"
+    },
+    {
+      "id": "bifrost",
+      "name": "Bifrost",
+      "reason": "low volume"
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "reason": "low volume"
+    },
+    {
+      "id": "bugscoin",
+      "name": "bugscoin",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "dappos",
+      "name": "dappos",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "gradients",
+      "name": "Gradients",
       "reason": "low volume"
     },
     {
@@ -34,23 +84,43 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "lorenzo-protocol",
+      "name": "lorenzo-protocol",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "mira-3",
       "name": "mira-3",
       "reason": "dropped out of top N"
     },
     {
-      "id": "nexst",
-      "name": "NEXST",
+      "id": "natix-network",
+      "name": "NATIX Network",
       "reason": "low volume"
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
+      "id": "nova-3",
+      "name": "NOVA",
       "reason": "low volume"
     },
     {
       "id": "numa-x",
       "name": "NUMA-X",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-diversified-growrth-powered-by-blackrock",
+      "name": "Ondo Diversified Growth Powered by BlackRock",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "reason": "low volume"
+    },
+    {
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
       "reason": "low volume"
     },
     {
@@ -64,13 +134,8 @@
       "reason": "low volume"
     },
     {
-      "id": "silencio",
-      "name": "Silencio",
-      "reason": "low volume"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "usdu",
+      "name": "USDu",
       "reason": "low volume"
     }
   ]
