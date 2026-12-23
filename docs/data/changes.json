@@ -1,161 +1,76 @@
 {
-  "compared_to": "2026-12-21",
+  "compared_to": "2026-12-22",
   "entered": [
     {
-      "id": "qanplatform",
-      "name": "QANplatform",
-      "score": 63
-    },
-    {
-      "id": "super-inu-2",
-      "name": "Super Inu",
-      "score": 63
-    },
-    {
-      "id": "ondo-diversified-growrth-powered-by-blackrock",
-      "name": "Ondo Diversified Growth Powered by BlackRock",
-      "score": 60
-    },
-    {
-      "id": "wojak-5",
-      "name": "wojak",
-      "score": 58
-    },
-    {
-      "id": "ondo-magnificent-7-and-crypto-portfolio",
-      "name": "Ondo Magnificent 7 and Crypto Portfolio",
-      "score": 56
-    },
-    {
-      "id": "griffain",
-      "name": "GRIFFAIN",
+      "id": "ekubo-protocol",
+      "name": "Ekubo Protocol",
       "score": 54
     },
     {
-      "id": "pulsechain-peacock",
-      "name": "PulseChain Peacock",
-      "score": 53
-    },
-    {
-      "id": "asset",
-      "name": "REAL",
-      "score": 53
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "score": 52
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 48
-    },
-    {
-      "id": "czs-dog",
-      "name": "CZ's Dog",
-      "score": 46
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 45
-    },
-    {
-      "id": "mira-3",
-      "name": "Mira",
-      "score": 45
-    },
-    {
-      "id": "targon",
-      "name": "Targon",
-      "score": 44
-    },
-    {
-      "id": "dappos",
-      "name": "DAPPOS",
+      "id": "railgun",
+      "name": "Railgun",
       "score": 43
-    },
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "score": 38
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 38
-    },
-    {
-      "id": "silencio",
-      "name": "Silencio",
-      "score": 37
-    },
-    {
-      "id": "chromaway",
-      "name": "Chromia",
-      "score": 36
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 33
-    },
-    {
-      "id": "lobster-2",
-      "name": "\u9f99\u867e (Lobster)",
-      "score": 32
-    },
-    {
-      "id": "gradients",
-      "name": "Gradients",
-      "score": 29
-    },
-    {
-      "id": "lorenzo-protocol",
-      "name": "Lorenzo Protocol",
-      "score": 28
-    },
-    {
-      "id": "rekt-4",
-      "name": "Rekt",
-      "score": 23
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "score": 20
-    }
-  ],
-  "left": [
-    {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "alethea-artificial-liquid-intelligence-token",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "reason": "low volume"
     },
     {
       "id": "fractal-bitcoin",
       "name": "Fractal Bitcoin",
+      "score": 36
+    }
+  ],
+  "left": [
+    {
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "reason": "low volume"
     },
     {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
+      "id": "griffain",
+      "name": "griffain",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "kled-ai",
+      "name": "kled-ai",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "mira-3",
+      "name": "mira-3",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "nexst",
+      "name": "NEXST",
       "reason": "low volume"
     },
     {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
       "reason": "low volume"
     },
     {
-      "id": "xphere",
-      "name": "Xphere",
+      "id": "numa-x",
+      "name": "NUMA-X",
+      "reason": "low volume"
+    },
+    {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "reason": "low volume"
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
+      "reason": "low volume"
+    },
+    {
+      "id": "silencio",
+      "name": "Silencio",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
