@@ -4,47 +4,42 @@
     {
       "id": "axycoin",
       "name": "AxyCoin",
-      "score": 63
-    },
-    {
-      "id": "axis-robotics",
-      "name": "Axis Robotics",
-      "score": 59
+      "score": 62
     },
     {
       "id": "hash-2",
       "name": "Provenance Blockchain",
-      "score": 55
+      "score": 62
     },
     {
-      "id": "fonq",
-      "name": "FONQ",
-      "score": 54
-    },
-    {
-      "id": "bugscoin",
-      "name": "BugsCoin",
-      "score": 52
-    },
-    {
-      "id": "natix-network",
-      "name": "NATIX Network",
-      "score": 50
-    },
-    {
-      "id": "dogelon-mars",
-      "name": "Dogelon Mars",
-      "score": 49
+      "id": "axis-robotics",
+      "name": "Axis Robotics",
+      "score": 61
     },
     {
       "id": "tdccp",
       "name": "TDCCP",
-      "score": 49
+      "score": 55
     },
     {
-      "id": "unitas",
-      "name": "Unitas",
-      "score": 46
+      "id": "hyperlane",
+      "name": "Hyperlane",
+      "score": 51
+    },
+    {
+      "id": "bugscoin",
+      "name": "BugsCoin",
+      "score": 51
+    },
+    {
+      "id": "dogelon-mars",
+      "name": "Dogelon Mars",
+      "score": 50
+    },
+    {
+      "id": "natix-network",
+      "name": "NATIX Network",
+      "score": 49
     },
     {
       "id": "tornado-cash",
@@ -52,9 +47,9 @@
       "score": 46
     },
     {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "score": 44
+      "id": "unitas",
+      "name": "Unitas",
+      "score": 45
     },
     {
       "id": "dappos",
@@ -62,29 +57,34 @@
       "score": 44
     },
     {
+      "id": "hunt-token",
+      "name": "Hunt",
+      "score": 43
+    },
+    {
       "id": "medibloc",
       "name": "Medibloc",
-      "score": 43
+      "score": 42
     },
     {
       "id": "nexst",
       "name": "NEXST",
-      "score": 37
+      "score": 38
     },
     {
       "id": "dkargo",
       "name": "dKargo",
-      "score": 36
+      "score": 38
     },
     {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
-      "score": 35
+      "id": "adshares",
+      "name": "Adshares",
+      "score": 27
     },
     {
-      "id": "rekt-4",
-      "name": "Rekt",
-      "score": 23
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "score": 18
     }
   ],
   "left": [
@@ -92,6 +92,11 @@
       "id": "aixbt",
       "name": "aixbt",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "reason": "low volume"
     },
     {
       "id": "btse-token",
@@ -114,6 +119,21 @@
       "reason": "low volume"
     },
     {
+      "id": "everything",
+      "name": "Everything",
+      "reason": "low volume"
+    },
+    {
+      "id": "fastx-network-token",
+      "name": "FastX Network Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "reason": "low volume"
+    },
+    {
       "id": "gno-land",
       "name": "gno-land",
       "reason": "dropped out of top N"
@@ -126,6 +146,11 @@
     {
       "id": "iota-2",
       "name": "iota",
+      "reason": "low volume"
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
       "reason": "low volume"
     },
     {
@@ -149,6 +174,11 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "public-meme-token",
+      "name": "Public Masterpiece Technology",
+      "reason": "low volume"
+    },
+    {
       "id": "pulsechain-peacock",
       "name": "pulsechain-peacock",
       "reason": "dropped out of top N"
@@ -169,18 +199,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "verona",
-      "name": "verona",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "targon",
+      "name": "Targon",
       "reason": "low volume"
     },
     {
-      "id": "yei-finance",
-      "name": "yei-finance",
+      "id": "verona",
+      "name": "verona",
       "reason": "dropped out of top N"
     }
   ]
