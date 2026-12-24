@@ -4,26 +4,31 @@
     {
       "id": "axycoin",
       "name": "AxyCoin",
-      "score": 64
-    },
-    {
-      "id": "bugscoin",
-      "name": "BugsCoin",
-      "score": 57
+      "score": 63
     },
     {
       "id": "axis-robotics",
       "name": "Axis Robotics",
-      "score": 56
+      "score": 59
+    },
+    {
+      "id": "hash-2",
+      "name": "Provenance Blockchain",
+      "score": 55
+    },
+    {
+      "id": "fonq",
+      "name": "FONQ",
+      "score": 54
+    },
+    {
+      "id": "bugscoin",
+      "name": "BugsCoin",
+      "score": 52
     },
     {
       "id": "natix-network",
       "name": "NATIX Network",
-      "score": 53
-    },
-    {
-      "id": "tdccp",
-      "name": "TDCCP",
       "score": 50
     },
     {
@@ -32,9 +37,29 @@
       "score": 49
     },
     {
+      "id": "tdccp",
+      "name": "TDCCP",
+      "score": 49
+    },
+    {
       "id": "unitas",
       "name": "Unitas",
       "score": 46
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "score": 46
+    },
+    {
+      "id": "hunt-token",
+      "name": "Hunt",
+      "score": 44
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 44
     },
     {
       "id": "medibloc",
@@ -42,19 +67,24 @@
       "score": 43
     },
     {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 42
+      "id": "nexst",
+      "name": "NEXST",
+      "score": 37
     },
     {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "score": 42
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 36
     },
     {
-      "id": "dappos",
-      "name": "DAPPOS",
-      "score": 42
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "score": 35
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
+      "score": 23
     }
   ],
   "left": [
@@ -66,6 +96,11 @@
     {
       "id": "btse-token",
       "name": "BTSE Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "dmt-nat",
+      "name": "DMT-NAT",
       "reason": "low volume"
     },
     {
@@ -84,23 +119,18 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "reason": "low volume"
-    },
-    {
       "id": "hippius",
       "name": "Hippius",
       "reason": "low volume"
     },
     {
-      "id": "hive",
-      "name": "Hive",
+      "id": "iota-2",
+      "name": "iota",
+      "reason": "low volume"
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
       "reason": "low volume"
     },
     {
@@ -109,8 +139,8 @@
       "reason": "low volume"
     },
     {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
+      "id": "nova-3",
+      "name": "NOVA",
       "reason": "low volume"
     },
     {
@@ -129,13 +159,28 @@
       "reason": "low volume"
     },
     {
-      "id": "templar",
-      "name": "\u03c4emplar",
+      "id": "shuffle-2",
+      "name": "shuffle-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "super-inu-2",
+      "name": "super-inu-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "verona",
+      "name": "verona",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     },
     {
-      "id": "wojak-5",
-      "name": "wojak-5",
+      "id": "yei-finance",
+      "name": "yei-finance",
       "reason": "dropped out of top N"
     }
   ]
