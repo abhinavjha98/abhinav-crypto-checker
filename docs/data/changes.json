@@ -2,25 +2,75 @@
   "compared_to": "2026-12-23",
   "entered": [
     {
+      "id": "axycoin",
+      "name": "AxyCoin",
+      "score": 64
+    },
+    {
+      "id": "bugscoin",
+      "name": "BugsCoin",
+      "score": 57
+    },
+    {
       "id": "axis-robotics",
       "name": "Axis Robotics",
-      "score": 60
+      "score": 56
+    },
+    {
+      "id": "natix-network",
+      "name": "NATIX Network",
+      "score": 53
+    },
+    {
+      "id": "tdccp",
+      "name": "TDCCP",
+      "score": 50
     },
     {
       "id": "dogelon-mars",
       "name": "Dogelon Mars",
-      "score": 50
+      "score": 49
+    },
+    {
+      "id": "unitas",
+      "name": "Unitas",
+      "score": 46
+    },
+    {
+      "id": "medibloc",
+      "name": "Medibloc",
+      "score": 43
+    },
+    {
+      "id": "tornado-cash",
+      "name": "Tornado Cash",
+      "score": 42
     },
     {
       "id": "hunt-token",
       "name": "Hunt",
-      "score": 48
+      "score": 42
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 42
     }
   ],
   "left": [
     {
-      "id": "chutes",
-      "name": "Chutes",
+      "id": "aixbt",
+      "name": "aixbt",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "btse-token",
+      "name": "BTSE Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "ekubo-protocol",
+      "name": "Ekubo Protocol",
       "reason": "low volume"
     },
     {
@@ -29,13 +79,48 @@
       "reason": "low volume"
     },
     {
+      "id": "gno-land",
+      "name": "gno-land",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "reason": "low volume"
+    },
+    {
       "id": "hastra-auto",
       "name": "Hastra AUTO",
       "reason": "low volume"
     },
     {
-      "id": "kled-ai",
-      "name": "kled-ai",
+      "id": "hippius",
+      "name": "Hippius",
+      "reason": "low volume"
+    },
+    {
+      "id": "hive",
+      "name": "Hive",
+      "reason": "low volume"
+    },
+    {
+      "id": "moolah",
+      "name": "Moolah",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "reason": "low volume"
+    },
+    {
+      "id": "permacast",
+      "name": "permacast",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "pulsechain-peacock",
+      "name": "pulsechain-peacock",
       "reason": "dropped out of top N"
     },
     {
@@ -44,19 +129,14 @@
       "reason": "low volume"
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "templar",
+      "name": "\u03c4emplar",
       "reason": "low volume"
     },
     {
       "id": "wojak-5",
       "name": "wojak-5",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
-      "reason": "low volume"
     }
   ]
 }
