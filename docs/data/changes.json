@@ -4,7 +4,7 @@
     {
       "id": "superform",
       "name": "Superform",
-      "score": 63
+      "score": 62
     },
     {
       "id": "quantum-resistant-ledger",
@@ -14,12 +14,12 @@
     {
       "id": "milk-alliance",
       "name": "MiL.k",
-      "score": 57
+      "score": 55
     },
     {
       "id": "fonq",
       "name": "FONQ",
-      "score": 53
+      "score": 54
     },
     {
       "id": "gamebuild",
@@ -27,8 +27,8 @@
       "score": 50
     },
     {
-      "id": "tensorcash",
-      "name": "TensorCash",
+      "id": "general-impressions",
+      "name": "General Impressions",
       "score": 49
     },
     {
@@ -37,19 +37,19 @@
       "score": 48
     },
     {
-      "id": "general-impressions",
-      "name": "General Impressions",
+      "id": "aixbt",
+      "name": "aixbt",
       "score": 48
     },
     {
       "id": "moolah",
       "name": "Moolah",
-      "score": 45
+      "score": 46
     },
     {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 42
+      "id": "railgun",
+      "name": "Railgun",
+      "score": 44
     },
     {
       "id": "coredaoorg",
@@ -57,9 +57,9 @@
       "score": 42
     },
     {
-      "id": "peanut-the-squirrel",
-      "name": "Peanut the Squirrel",
-      "score": 40
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 42
     },
     {
       "id": "infinity-gaming",
@@ -67,9 +67,9 @@
       "score": 40
     },
     {
-      "id": "inku-the-cat",
-      "name": "Inku the Cat",
-      "score": 30
+      "id": "peanut-the-squirrel",
+      "name": "Peanut the Squirrel",
+      "score": 39
     },
     {
       "id": "ardor",
@@ -79,7 +79,7 @@
     {
       "id": "bora",
       "name": "BORA",
-      "score": 26
+      "score": 27
     }
   ],
   "left": [
@@ -94,14 +94,14 @@
       "reason": "low volume"
     },
     {
-      "id": "apyusd",
-      "name": "apyUSD",
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
       "reason": "low volume"
     },
     {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
-      "reason": "low volume"
+      "id": "dkargo",
+      "name": "dkargo",
+      "reason": "dropped out of top N"
     },
     {
       "id": "hash-2",
@@ -112,11 +112,6 @@
       "id": "hyperlane",
       "name": "hyperlane",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "reason": "low volume"
     },
     {
       "id": "mass-vehicle-ledger",
@@ -149,18 +144,13 @@
       "reason": "low volume"
     },
     {
-      "id": "request-network",
-      "name": "Request",
+      "id": "researchcoin",
+      "name": "ResearchCoin",
       "reason": "low volume"
     },
     {
-      "id": "rich-kids-of-tao",
-      "name": "Green Compute",
-      "reason": "low volume"
-    },
-    {
-      "id": "swissborg",
-      "name": "SwissBorg",
+      "id": "tdccp",
+      "name": "TDCCP",
       "reason": "low volume"
     },
     {
@@ -176,11 +166,6 @@
     {
       "id": "unitas",
       "name": "unitas",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "wojak-5",
-      "name": "wojak-5",
       "reason": "dropped out of top N"
     }
   ]
