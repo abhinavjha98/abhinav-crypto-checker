@@ -7,9 +7,29 @@
       "score": 63
     },
     {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "score": 58
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "score": 57
+    },
+    {
+      "id": "fonq",
+      "name": "FONQ",
+      "score": 53
+    },
+    {
       "id": "gamebuild",
       "name": "GameBuild",
       "score": 50
+    },
+    {
+      "id": "tensorcash",
+      "name": "TensorCash",
+      "score": 49
     },
     {
       "id": "fastx-network-token",
@@ -17,13 +37,8 @@
       "score": 48
     },
     {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "score": 48
-    },
-    {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
+      "id": "general-impressions",
+      "name": "General Impressions",
       "score": 48
     },
     {
@@ -32,19 +47,14 @@
       "score": 45
     },
     {
-      "id": "targon",
-      "name": "Targon",
-      "score": 45
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 42
     },
     {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 44
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 41
+      "id": "coredaoorg",
+      "name": "Core",
+      "score": 42
     },
     {
       "id": "peanut-the-squirrel",
@@ -52,15 +62,40 @@
       "score": 40
     },
     {
+      "id": "infinity-gaming",
+      "name": "Infinity Gaming",
+      "score": 40
+    },
+    {
+      "id": "inku-the-cat",
+      "name": "Inku the Cat",
+      "score": 30
+    },
+    {
       "id": "ardor",
       "name": "Ardor",
       "score": 29
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 26
     }
   ],
   "left": [
     {
-      "id": "chutes",
-      "name": "Chutes",
+      "id": "adshares",
+      "name": "Adshares",
+      "reason": "low volume"
+    },
+    {
+      "id": "affine",
+      "name": "affine",
+      "reason": "low volume"
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
       "reason": "low volume"
     },
     {
@@ -72,6 +107,11 @@
       "id": "hash-2",
       "name": "Provenance Blockchain",
       "reason": "low volume"
+    },
+    {
+      "id": "hyperlane",
+      "name": "hyperlane",
+      "reason": "dropped out of top N"
     },
     {
       "id": "marscat-token",
@@ -94,6 +134,11 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "reason": "low volume"
+    },
+    {
       "id": "ondo-high-growth-powered-by-blackrock",
       "name": "Ondo High Growth Powered by BlackRock",
       "reason": "low volume"
@@ -104,14 +149,39 @@
       "reason": "low volume"
     },
     {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
+      "id": "request-network",
+      "name": "Request",
+      "reason": "low volume"
+    },
+    {
+      "id": "rich-kids-of-tao",
+      "name": "Green Compute",
+      "reason": "low volume"
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "reason": "low volume"
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
       "reason": "low volume"
     },
     {
       "id": "tornado-cash",
       "name": "Tornado Cash",
       "reason": "low volume"
+    },
+    {
+      "id": "unitas",
+      "name": "unitas",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "wojak-5",
+      "name": "wojak-5",
+      "reason": "dropped out of top N"
     }
   ]
 }
