@@ -1,212 +1,92 @@
 {
-  "compared_to": "2026-12-23",
+  "compared_to": "2026-12-24",
   "entered": [
     {
-      "id": "axycoin",
-      "name": "AxyCoin",
-      "score": 62
+      "id": "super-inu-2",
+      "name": "Super Inu",
+      "score": 72
     },
     {
-      "id": "hash-2",
-      "name": "Provenance Blockchain",
-      "score": 62
-    },
-    {
-      "id": "axis-robotics",
-      "name": "Axis Robotics",
-      "score": 61
-    },
-    {
-      "id": "tdccp",
-      "name": "TDCCP",
-      "score": 55
-    },
-    {
-      "id": "hyperlane",
-      "name": "Hyperlane",
-      "score": 51
-    },
-    {
-      "id": "bugscoin",
-      "name": "BugsCoin",
-      "score": 51
-    },
-    {
-      "id": "dogelon-mars",
-      "name": "Dogelon Mars",
-      "score": 50
-    },
-    {
-      "id": "natix-network",
-      "name": "NATIX Network",
-      "score": 49
-    },
-    {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "score": 46
-    },
-    {
-      "id": "unitas",
-      "name": "Unitas",
-      "score": 45
-    },
-    {
-      "id": "dappos",
-      "name": "DAPPOS",
-      "score": 44
-    },
-    {
-      "id": "hunt-token",
-      "name": "Hunt",
-      "score": 43
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "score": 42
-    },
-    {
-      "id": "nexst",
-      "name": "NEXST",
-      "score": 38
-    },
-    {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 38
-    },
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "score": 27
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "score": 18
-    }
-  ],
-  "left": [
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
-    },
-    {
-      "id": "btse-token",
-      "name": "BTSE Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "dmt-nat",
-      "name": "DMT-NAT",
-      "reason": "low volume"
-    },
-    {
-      "id": "ekubo-protocol",
-      "name": "Ekubo Protocol",
-      "reason": "low volume"
-    },
-    {
-      "id": "elephant-money",
-      "name": "Elephant Money",
-      "reason": "low volume"
-    },
-    {
-      "id": "everything",
-      "name": "Everything",
-      "reason": "low volume"
-    },
-    {
-      "id": "fastx-network-token",
-      "name": "FastX Network Token",
-      "reason": "low volume"
+      "id": "superform",
+      "name": "Superform",
+      "score": 60
     },
     {
       "id": "gamebuild",
       "name": "GameBuild",
-      "reason": "low volume"
+      "score": 50
     },
     {
-      "id": "gno-land",
-      "name": "gno-land",
-      "reason": "dropped out of top N"
+      "id": "fastx-network-token",
+      "name": "FastX Network Token",
+      "score": 48
     },
     {
-      "id": "hippius",
-      "name": "Hippius",
-      "reason": "low volume"
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 42
     },
     {
-      "id": "iota-2",
-      "name": "iota",
-      "reason": "low volume"
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "score": 42
     },
     {
-      "id": "lcx",
-      "name": "LCX",
-      "reason": "low volume"
+      "id": "kekius-maximus",
+      "name": "Kekius Maximus",
+      "score": 42
     },
     {
       "id": "milk-alliance",
       "name": "MiL.k",
-      "reason": "low volume"
+      "score": 40
     },
     {
       "id": "moolah",
       "name": "Moolah",
-      "reason": "low volume"
+      "score": 35
     },
     {
-      "id": "nova-3",
-      "name": "NOVA",
-      "reason": "low volume"
-    },
+      "id": "ardor",
+      "name": "Ardor",
+      "score": 30
+    }
+  ],
+  "left": [
     {
-      "id": "permacast",
-      "name": "permacast",
+      "id": "bugscoin",
+      "name": "bugscoin",
       "reason": "dropped out of top N"
     },
     {
-      "id": "public-meme-token",
-      "name": "Public Masterpiece Technology",
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "reason": "low volume"
     },
     {
-      "id": "pulsechain-peacock",
-      "name": "pulsechain-peacock",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
+      "id": "hash-2",
+      "name": "Provenance Blockchain",
       "reason": "low volume"
     },
     {
-      "id": "shuffle-2",
-      "name": "shuffle-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "super-inu-2",
-      "name": "super-inu-2",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "targon",
-      "name": "Targon",
+      "id": "marscat-token",
+      "name": "Marscat Token",
       "reason": "low volume"
     },
     {
-      "id": "verona",
-      "name": "verona",
-      "reason": "dropped out of top N"
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "reason": "low volume"
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-high-growth-powered-by-blackrock",
+      "name": "Ondo High Growth Powered by BlackRock",
+      "reason": "low volume"
     }
   ]
 }
