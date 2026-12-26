@@ -2,14 +2,44 @@
   "compared_to": "2026-12-25",
   "entered": [
     {
-      "id": "synfutures",
-      "name": "SynFutures",
-      "score": 49
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "score": 63
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "score": 58
+    },
+    {
+      "id": "pulsechain-peacock",
+      "name": "PulseChain Peacock",
+      "score": 54
+    },
+    {
+      "id": "hyperlane",
+      "name": "Hyperlane",
+      "score": 54
+    },
+    {
+      "id": "tau-fa",
+      "name": "TAU FA",
+      "score": 50
+    },
+    {
+      "id": "autonomi",
+      "name": "Autonomi",
+      "score": 48
     },
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "score": 44
+      "score": 46
+    },
+    {
+      "id": "public-meme-token",
+      "name": "Public Masterpiece Technology",
+      "score": 45
     },
     {
       "id": "affine",
@@ -17,9 +47,14 @@
       "score": 44
     },
     {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 37
+      "id": "dmt-nat",
+      "name": "DMT-NAT",
+      "score": 44
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "score": 43
     },
     {
       "id": "nova-3",
@@ -27,15 +62,25 @@
       "score": 35
     },
     {
-      "id": "zano",
-      "name": "Zano",
-      "score": 34
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "score": 20
     }
   ],
   "left": [
     {
+      "id": "aixbt",
+      "name": "aixbt",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "ao-computer",
       "name": "ao Computer",
+      "reason": "low volume"
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
       "reason": "low volume"
     },
     {
@@ -49,23 +94,13 @@
       "reason": "low volume"
     },
     {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
-    },
-    {
-      "id": "cheems-token",
-      "name": "Cheems Token",
-      "reason": "low volume"
-    },
-    {
       "id": "deapcoin",
       "name": "DEAPCOIN",
       "reason": "low volume"
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
+      "id": "gamebuild",
+      "name": "GameBuild",
       "reason": "low volume"
     },
     {
@@ -74,14 +109,29 @@
       "reason": "low volume"
     },
     {
-      "id": "natix-network",
-      "name": "NATIX Network",
+      "id": "mey-network",
+      "name": "mey-network",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
       "reason": "low volume"
     },
     {
-      "id": "wojak-5",
-      "name": "wojak-5",
-      "reason": "dropped out of top N"
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
+      "reason": "low volume"
     }
   ]
 }
