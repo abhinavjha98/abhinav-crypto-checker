@@ -1,171 +1,86 @@
 {
-  "compared_to": "2026-12-24",
+  "compared_to": "2026-12-25",
   "entered": [
     {
-      "id": "superform",
-      "name": "Superform",
-      "score": 62
-    },
-    {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "score": 58
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 55
-    },
-    {
-      "id": "fonq",
-      "name": "FONQ",
-      "score": 54
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "score": 50
-    },
-    {
-      "id": "general-impressions",
-      "name": "General Impressions",
+      "id": "synfutures",
+      "name": "SynFutures",
       "score": 49
-    },
-    {
-      "id": "fastx-network-token",
-      "name": "FastX Network Token",
-      "score": 48
-    },
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "score": 48
-    },
-    {
-      "id": "moolah",
-      "name": "Moolah",
-      "score": 46
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 44
-    },
-    {
-      "id": "coredaoorg",
-      "name": "Core",
-      "score": 42
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 42
-    },
-    {
-      "id": "infinity-gaming",
-      "name": "Infinity Gaming",
-      "score": 40
-    },
-    {
-      "id": "peanut-the-squirrel",
-      "name": "Peanut the Squirrel",
-      "score": 39
-    },
-    {
-      "id": "ardor",
-      "name": "Ardor",
-      "score": 29
-    },
-    {
-      "id": "bora",
-      "name": "BORA",
-      "score": 27
-    }
-  ],
-  "left": [
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "reason": "low volume"
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
     },
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "reason": "low volume"
+      "score": 44
+    },
+    {
+      "id": "affine",
+      "name": "affine",
+      "score": 44
     },
     {
       "id": "dkargo",
-      "name": "dkargo",
-      "reason": "dropped out of top N"
+      "name": "dKargo",
+      "score": 37
     },
     {
-      "id": "hash-2",
-      "name": "Provenance Blockchain",
+      "id": "nova-3",
+      "name": "NOVA",
+      "score": 35
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
+      "score": 34
+    }
+  ],
+  "left": [
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
       "reason": "low volume"
     },
     {
-      "id": "hyperlane",
-      "name": "hyperlane",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
+      "id": "ardor",
+      "name": "Ardor",
       "reason": "low volume"
     },
     {
-      "id": "medibloc",
-      "name": "Medibloc",
+      "id": "asset",
+      "name": "REAL",
       "reason": "low volume"
     },
     {
-      "id": "nexst",
-      "name": "nexst",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
+      "id": "bora",
+      "name": "BORA",
       "reason": "low volume"
     },
     {
-      "id": "ondo-high-growth-powered-by-blackrock",
-      "name": "Ondo High Growth Powered by BlackRock",
+      "id": "cheems-token",
+      "name": "Cheems Token",
       "reason": "low volume"
     },
     {
-      "id": "qanplatform",
-      "name": "QANplatform",
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "reason": "low volume"
     },
     {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
       "reason": "low volume"
     },
     {
-      "id": "tdccp",
-      "name": "TDCCP",
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
       "reason": "low volume"
     },
     {
-      "id": "templar",
-      "name": "\u03c4emplar",
+      "id": "natix-network",
+      "name": "NATIX Network",
       "reason": "low volume"
     },
     {
-      "id": "tornado-cash",
-      "name": "Tornado Cash",
-      "reason": "low volume"
-    },
-    {
-      "id": "unitas",
-      "name": "unitas",
+      "id": "wojak-5",
+      "name": "wojak-5",
       "reason": "dropped out of top N"
     }
   ]
