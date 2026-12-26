@@ -4,7 +4,7 @@
     {
       "id": "qanplatform",
       "name": "QANplatform",
-      "score": 62
+      "score": 64
     },
     {
       "id": "templar",
@@ -12,49 +12,59 @@
       "score": 58
     },
     {
-      "id": "tau-fa",
-      "name": "TAU FA",
-      "score": 55
-    },
-    {
       "id": "pulsechain-peacock",
       "name": "PulseChain Peacock",
-      "score": 52
+      "score": 54
     },
     {
-      "id": "temo",
-      "name": "Temo",
-      "score": 46
+      "id": "tau-fa",
+      "name": "TAU FA",
+      "score": 53
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
+      "score": 50
     },
     {
       "id": "affine",
       "name": "affine",
-      "score": 45
+      "score": 49
     },
     {
-      "id": "dmt-nat",
-      "name": "DMT-NAT",
-      "score": 44
+      "id": "tread-fi",
+      "name": "Tread.fi",
+      "score": 46
     },
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "score": 44
+      "score": 45
     },
     {
-      "id": "targon",
-      "name": "Targon",
-      "score": 42
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
+      "score": 43
     },
     {
       "id": "iota-2",
       "name": "iota",
-      "score": 40
+      "score": 43
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
+      "score": 41
+    },
+    {
+      "id": "arcs",
+      "name": "ARCS",
+      "score": 39
     },
     {
       "id": "nova-3",
       "name": "NOVA",
-      "score": 36
+      "score": 35
     },
     {
       "id": "researchcoin",
@@ -69,11 +79,6 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
-    },
-    {
       "id": "apyusd",
       "name": "apyUSD",
       "reason": "low volume"
@@ -84,13 +89,13 @@
       "reason": "low volume"
     },
     {
-      "id": "asset",
-      "name": "REAL",
+      "id": "bitdca",
+      "name": "BitDCA",
       "reason": "low volume"
     },
     {
-      "id": "bitdca",
-      "name": "BitDCA",
+      "id": "bora",
+      "name": "BORA",
       "reason": "low volume"
     },
     {
@@ -124,6 +129,11 @@
       "reason": "low volume"
     },
     {
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
+      "reason": "low volume"
+    },
+    {
       "id": "mag7-ssi",
       "name": "MAG7.ssi",
       "reason": "low volume"
@@ -149,13 +159,8 @@
       "reason": "low volume"
     },
     {
-      "id": "rich-kids-of-tao",
-      "name": "Green Compute",
-      "reason": "low volume"
-    },
-    {
-      "id": "status",
-      "name": "Status",
+      "id": "request-network",
+      "name": "Request",
       "reason": "low volume"
     },
     {
