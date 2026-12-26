@@ -4,7 +4,7 @@
     {
       "id": "qanplatform",
       "name": "QANplatform",
-      "score": 63
+      "score": 62
     },
     {
       "id": "templar",
@@ -12,39 +12,24 @@
       "score": 58
     },
     {
-      "id": "pulsechain-peacock",
-      "name": "PulseChain Peacock",
-      "score": 54
-    },
-    {
-      "id": "hyperlane",
-      "name": "Hyperlane",
-      "score": 54
-    },
-    {
       "id": "tau-fa",
       "name": "TAU FA",
-      "score": 50
+      "score": 55
     },
     {
-      "id": "autonomi",
-      "name": "Autonomi",
-      "score": 48
+      "id": "pulsechain-peacock",
+      "name": "PulseChain Peacock",
+      "score": 52
     },
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
+      "id": "temo",
+      "name": "Temo",
       "score": 46
-    },
-    {
-      "id": "public-meme-token",
-      "name": "Public Masterpiece Technology",
-      "score": 45
     },
     {
       "id": "affine",
       "name": "affine",
-      "score": 44
+      "score": 45
     },
     {
       "id": "dmt-nat",
@@ -52,14 +37,24 @@
       "score": 44
     },
     {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 44
+    },
+    {
       "id": "targon",
       "name": "Targon",
-      "score": 43
+      "score": 42
+    },
+    {
+      "id": "iota-2",
+      "name": "iota",
+      "score": 40
     },
     {
       "id": "nova-3",
       "name": "NOVA",
-      "score": 35
+      "score": 36
     },
     {
       "id": "researchcoin",
@@ -94,8 +89,33 @@
       "reason": "low volume"
     },
     {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
+      "id": "cheems-token",
+      "name": "Cheems Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "coredaoorg",
+      "name": "coredaoorg",
+      "reason": "dropped out of top N"
+    },
+    {
       "id": "deapcoin",
       "name": "DEAPCOIN",
+      "reason": "low volume"
+    },
+    {
+      "id": "doppler-finance",
+      "name": "doppler-finance",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "figure-heloc",
+      "name": "Figure Heloc",
       "reason": "low volume"
     },
     {
@@ -104,8 +124,8 @@
       "reason": "low volume"
     },
     {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
+      "id": "mag7-ssi",
+      "name": "MAG7.ssi",
       "reason": "low volume"
     },
     {
@@ -114,9 +134,34 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "quantum-resistant-ledger",
+      "name": "Quantum Resistant Ledger",
+      "reason": "low volume"
+    },
+    {
       "id": "railgun",
       "name": "Railgun",
       "reason": "low volume"
+    },
+    {
+      "id": "rich-kids-of-tao",
+      "name": "Green Compute",
+      "reason": "low volume"
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "reason": "low volume"
+    },
+    {
+      "id": "swarm-network",
+      "name": "swarm-network",
+      "reason": "dropped out of top N"
     },
     {
       "id": "tacit-token",
@@ -126,11 +171,6 @@
     {
       "id": "tokamak-network",
       "name": "Tokamak Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
       "reason": "low volume"
     }
   ]
