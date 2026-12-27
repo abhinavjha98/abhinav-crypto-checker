@@ -2,29 +2,34 @@
   "compared_to": "2026-12-26",
   "entered": [
     {
-      "id": "le-chonk",
-      "name": "Le Chonk",
-      "score": 64
+      "id": "doppler-finance",
+      "name": "Doppler Finance",
+      "score": 61
     },
     {
       "id": "nkyc-token",
       "name": "NKYC Token",
-      "score": 53
+      "score": 54
+    },
+    {
+      "id": "le-chonk",
+      "name": "Le Chonk",
+      "score": 54
     },
     {
       "id": "hyperlane",
       "name": "Hyperlane",
-      "score": 52
+      "score": 53
+    },
+    {
+      "id": "mira-3",
+      "name": "Mira",
+      "score": 50
     },
     {
       "id": "pocket-network",
       "name": "Pocket Network",
       "score": 50
-    },
-    {
-      "id": "mira-3",
-      "name": "Mira",
-      "score": 49
     },
     {
       "id": "ocean-protocol",
@@ -34,7 +39,7 @@
     {
       "id": "coredaoorg",
       "name": "Core",
-      "score": 48
+      "score": 44
     },
     {
       "id": "bitdca",
@@ -47,24 +52,24 @@
       "score": 39
     },
     {
+      "id": "hippius",
+      "name": "Hippius",
+      "score": 36
+    },
+    {
       "id": "bitcast",
       "name": "Bitcast",
-      "score": 33
+      "score": 35
     },
     {
       "id": "lcx",
       "name": "LCX",
-      "score": 32
-    },
-    {
-      "id": "pippin",
-      "name": "pippin",
-      "score": 28
+      "score": 31
     },
     {
       "id": "request-network",
       "name": "Request",
-      "score": 27
+      "score": 28
     }
   ],
   "left": [
@@ -74,23 +79,23 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
-    },
-    {
       "id": "arcs",
       "name": "ARCS",
       "reason": "low volume"
     },
     {
-      "id": "bitlight",
-      "name": "bitlight",
-      "reason": "dropped out of top N"
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "reason": "low volume"
     },
     {
-      "id": "general-impressions",
-      "name": "General Impressions",
+      "id": "chutes",
+      "name": "Chutes",
+      "reason": "price too high"
+    },
+    {
+      "id": "cobak-token",
+      "name": "Cobak",
       "reason": "low volume"
     },
     {
@@ -101,11 +106,6 @@
     {
       "id": "prize-protocol",
       "name": "Prize Protocol",
-      "reason": "low volume"
-    },
-    {
-      "id": "qanplatform",
-      "name": "QANplatform",
       "reason": "low volume"
     },
     {
@@ -121,6 +121,11 @@
     {
       "id": "swissborg",
       "name": "SwissBorg",
+      "reason": "low volume"
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
       "reason": "low volume"
     },
     {
