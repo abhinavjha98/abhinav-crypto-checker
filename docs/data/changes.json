@@ -4,12 +4,22 @@
     {
       "id": "doppler-finance",
       "name": "Doppler Finance",
-      "score": 57
+      "score": 60
     },
     {
       "id": "mira-3",
       "name": "Mira",
-      "score": 51
+      "score": 50
+    },
+    {
+      "id": "pocket-network",
+      "name": "Pocket Network",
+      "score": 48
+    },
+    {
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 43
     },
     {
       "id": "bitdca",
@@ -17,19 +27,19 @@
       "score": 42
     },
     {
-      "id": "dkargo",
-      "name": "dKargo",
-      "score": 40
-    },
-    {
-      "id": "fractal-bitcoin",
-      "name": "Fractal Bitcoin",
-      "score": 35
+      "id": "cheems-token",
+      "name": "Cheems Token",
+      "score": 39
     },
     {
       "id": "bitcast",
       "name": "Bitcast",
-      "score": 32
+      "score": 30
+    },
+    {
+      "id": "request-network",
+      "name": "Request",
+      "score": 26
     }
   ],
   "left": [
@@ -39,13 +49,28 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "reason": "low volume"
+    },
+    {
       "id": "arcs",
       "name": "ARCS",
       "reason": "low volume"
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
+      "id": "chia",
+      "name": "Chia",
+      "reason": "low volume"
+    },
+    {
+      "id": "general-impressions",
+      "name": "General Impressions",
+      "reason": "low volume"
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
       "reason": "low volume"
     },
     {
@@ -54,13 +79,13 @@
       "reason": "low volume"
     },
     {
-      "id": "silencio",
-      "name": "Silencio",
+      "id": "polyswarm",
+      "name": "PolySwarm",
       "reason": "low volume"
     },
     {
-      "id": "status",
-      "name": "Status",
+      "id": "prize-protocol",
+      "name": "Prize Protocol",
       "reason": "low volume"
     },
     {
@@ -71,6 +96,11 @@
     {
       "id": "swissborg",
       "name": "SwissBorg",
+      "reason": "low volume"
+    },
+    {
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
       "reason": "low volume"
     }
   ]
