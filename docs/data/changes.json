@@ -1,181 +1,76 @@
 {
-  "compared_to": "2026-12-25",
+  "compared_to": "2026-12-26",
   "entered": [
     {
-      "id": "qanplatform",
-      "name": "QANplatform",
-      "score": 64
+      "id": "doppler-finance",
+      "name": "Doppler Finance",
+      "score": 57
     },
     {
-      "id": "templar",
-      "name": "\u03c4emplar",
-      "score": 58
-    },
-    {
-      "id": "pulsechain-peacock",
-      "name": "PulseChain Peacock",
-      "score": 54
-    },
-    {
-      "id": "tau-fa",
-      "name": "TAU FA",
-      "score": 53
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "score": 50
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "score": 49
-    },
-    {
-      "id": "tread-fi",
-      "name": "Tread.fi",
-      "score": 46
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 45
-    },
-    {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "Artificial Liquid Intelligence",
-      "score": 43
-    },
-    {
-      "id": "iota-2",
-      "name": "iota",
-      "score": 43
-    },
-    {
-      "id": "targon",
-      "name": "Targon",
-      "score": 41
-    },
-    {
-      "id": "arcs",
-      "name": "ARCS",
-      "score": 39
-    },
-    {
-      "id": "nova-3",
-      "name": "NOVA",
-      "score": 35
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "score": 20
-    }
-  ],
-  "left": [
-    {
-      "id": "aixbt",
-      "name": "aixbt",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "reason": "low volume"
-    },
-    {
-      "id": "ardor",
-      "name": "Ardor",
-      "reason": "low volume"
+      "id": "mira-3",
+      "name": "Mira",
+      "score": 51
     },
     {
       "id": "bitdca",
       "name": "BitDCA",
-      "reason": "low volume"
+      "score": 42
     },
     {
-      "id": "bora",
-      "name": "BORA",
-      "reason": "low volume"
+      "id": "dkargo",
+      "name": "dKargo",
+      "score": 40
     },
     {
-      "id": "cheems-token",
-      "name": "Cheems Token",
-      "reason": "low volume"
+      "id": "fractal-bitcoin",
+      "name": "Fractal Bitcoin",
+      "score": 35
     },
     {
-      "id": "coredaoorg",
-      "name": "coredaoorg",
+      "id": "bitcast",
+      "name": "Bitcast",
+      "score": 32
+    }
+  ],
+  "left": [
+    {
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "alethea-artificial-liquid-intelligence-token",
       "reason": "dropped out of top N"
     },
     {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
+      "id": "arcs",
+      "name": "ARCS",
       "reason": "low volume"
     },
     {
-      "id": "doppler-finance",
-      "name": "doppler-finance",
+      "id": "cobak-token",
+      "name": "Cobak",
+      "reason": "low volume"
+    },
+    {
+      "id": "nova-3",
+      "name": "NOVA",
+      "reason": "low volume"
+    },
+    {
+      "id": "silencio",
+      "name": "Silencio",
+      "reason": "low volume"
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "reason": "low volume"
+    },
+    {
+      "id": "superform",
+      "name": "superform",
       "reason": "dropped out of top N"
     },
     {
-      "id": "figure-heloc",
-      "name": "Figure Heloc",
-      "reason": "low volume"
-    },
-    {
-      "id": "gamebuild",
-      "name": "GameBuild",
-      "reason": "low volume"
-    },
-    {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "reason": "low volume"
-    },
-    {
-      "id": "mag7-ssi",
-      "name": "MAG7.ssi",
-      "reason": "low volume"
-    },
-    {
-      "id": "mey-network",
-      "name": "mey-network",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "reason": "low volume"
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "reason": "low volume"
-    },
-    {
-      "id": "request-network",
-      "name": "Request",
-      "reason": "low volume"
-    },
-    {
-      "id": "swarm-network",
-      "name": "swarm-network",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
+      "id": "swissborg",
+      "name": "SwissBorg",
       "reason": "low volume"
     }
   ]
