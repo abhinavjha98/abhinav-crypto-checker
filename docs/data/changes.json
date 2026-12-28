@@ -2,9 +2,19 @@
   "compared_to": "2026-12-27",
   "entered": [
     {
-      "id": "cobak-token",
-      "name": "Cobak",
-      "score": 55
+      "id": "btse-token",
+      "name": "BTSE Token",
+      "score": 62
+    },
+    {
+      "id": "telcoin-2",
+      "name": "Telcoin",
+      "score": 57
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
+      "score": 50
     },
     {
       "id": "wiki-cat",
@@ -12,19 +22,39 @@
       "score": 49
     },
     {
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
+      "score": 47
+    },
+    {
+      "id": "figure-heloc",
+      "name": "Figure Heloc",
+      "score": 46
+    },
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 44
+    },
+    {
       "id": "deapcoin",
       "name": "DEAPCOIN",
       "score": 44
     },
     {
-      "id": "chutes",
-      "name": "Chutes",
-      "score": 43
+      "id": "lorenzo-protocol",
+      "name": "Lorenzo Protocol",
+      "score": 41
     },
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "score": 43
+      "id": "chutes",
+      "name": "Chutes",
+      "score": 40
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "score": 40
     },
     {
       "id": "world-mobile-token",
@@ -34,29 +64,59 @@
     {
       "id": "medibloc",
       "name": "Medibloc",
-      "score": 38
+      "score": 39
     },
     {
-      "id": "lorenzo-protocol",
-      "name": "Lorenzo Protocol",
-      "score": 34
+      "id": "hodl-8",
+      "name": "HODL",
+      "score": 35
     },
     {
-      "id": "bora",
-      "name": "BORA",
-      "score": 24
+      "id": "gradients",
+      "name": "Gradients",
+      "score": 32
+    },
+    {
+      "id": "humanity",
+      "name": "Humanity",
+      "score": 28
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 26
+    },
+    {
+      "id": "ardor",
+      "name": "Ardor",
+      "score": 23
+    },
+    {
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "score": 20
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
+      "score": 19
+    },
+    {
+      "id": "permacast",
+      "name": "Permacast",
+      "score": 15
     }
   ],
   "left": [
     {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
+      "id": "anime",
+      "name": "anime",
+      "reason": "dropped out of top N"
     },
     {
       "id": "bitcast",
-      "name": "Bitcast",
-      "reason": "low volume"
+      "name": "bitcast",
+      "reason": "dropped out of top N"
     },
     {
       "id": "bitdca",
@@ -69,18 +129,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "dogelon-mars",
-      "name": "dogelon-mars",
-      "reason": "dropped out of top N"
-    },
-    {
       "id": "hakimi",
       "name": "hakimi",
       "reason": "dropped out of top N"
     },
     {
-      "id": "hippius",
-      "name": "Hippius",
+      "id": "lcx",
+      "name": "LCX",
       "reason": "low volume"
     },
     {
@@ -94,8 +149,8 @@
       "reason": "low volume"
     },
     {
-      "id": "mira-3",
-      "name": "mira-3",
+      "id": "montra",
+      "name": "montra",
       "reason": "dropped out of top N"
     },
     {
@@ -104,19 +159,19 @@
       "reason": "low volume"
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
+      "id": "natix-network",
+      "name": "NATIX Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
       "reason": "low volume"
     },
     {
       "id": "pocket-network",
       "name": "pocket-network",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "reason": "low volume"
     },
     {
       "id": "tau-fa",
