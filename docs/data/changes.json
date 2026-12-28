@@ -1,146 +1,71 @@
 {
-  "compared_to": "2026-12-26",
+  "compared_to": "2026-12-27",
   "entered": [
     {
-      "id": "doppler-finance",
-      "name": "Doppler Finance",
-      "score": 61
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 54
-    },
-    {
-      "id": "le-chonk",
-      "name": "Le Chonk",
-      "score": 54
-    },
-    {
-      "id": "hyperlane",
-      "name": "Hyperlane",
-      "score": 53
-    },
-    {
-      "id": "mira-3",
-      "name": "Mira",
-      "score": 50
-    },
-    {
-      "id": "pocket-network",
-      "name": "Pocket Network",
-      "score": 50
-    },
-    {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
-      "score": 48
-    },
-    {
-      "id": "coredaoorg",
-      "name": "Core",
-      "score": 44
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 42
-    },
-    {
-      "id": "cheems-token",
-      "name": "Cheems Token",
-      "score": 39
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "score": 36
-    },
-    {
-      "id": "bitcast",
-      "name": "Bitcast",
-      "score": 35
-    },
-    {
-      "id": "lcx",
-      "name": "LCX",
-      "score": 31
-    },
-    {
-      "id": "request-network",
-      "name": "Request",
-      "score": 28
-    }
-  ],
-  "left": [
-    {
-      "id": "alethea-artificial-liquid-intelligence-token",
-      "name": "alethea-artificial-liquid-intelligence-token",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "arcs",
-      "name": "ARCS",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
-      "reason": "low volume"
+      "id": "superform",
+      "name": "Superform",
+      "score": 55
     },
     {
       "id": "chutes",
       "name": "Chutes",
-      "reason": "price too high"
+      "score": 49
     },
     {
-      "id": "cobak-token",
-      "name": "Cobak",
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
+      "score": 44
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 25
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 24
+    }
+  ],
+  "left": [
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
       "reason": "low volume"
     },
     {
-      "id": "nova-3",
-      "name": "NOVA",
-      "reason": "low volume"
-    },
-    {
-      "id": "prize-protocol",
-      "name": "Prize Protocol",
-      "reason": "low volume"
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "reason": "low volume"
-    },
-    {
-      "id": "superform",
-      "name": "superform",
+      "id": "dappos",
+      "name": "dappos",
       "reason": "dropped out of top N"
     },
     {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "reason": "low volume"
-    },
-    {
-      "id": "usdu",
-      "name": "USDu",
-      "reason": "low volume"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "reason": "low volume"
-    },
-    {
-      "id": "wojak-5",
-      "name": "wojak-5",
+      "id": "doppler-finance",
+      "name": "doppler-finance",
       "reason": "dropped out of top N"
     },
     {
-      "id": "world-mobile-token",
-      "name": "World Mobile Token",
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "moolah",
+      "name": "Moolah",
+      "reason": "low volume"
+    },
+    {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "ocean-protocol",
+      "name": "Ocean Protocol",
+      "reason": "low volume"
+    },
+    {
+      "id": "tread-fi",
+      "name": "Tread.fi",
       "reason": "low volume"
     }
   ]
