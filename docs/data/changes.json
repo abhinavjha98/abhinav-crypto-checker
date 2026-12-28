@@ -2,32 +2,62 @@
   "compared_to": "2026-12-27",
   "entered": [
     {
-      "id": "superform",
-      "name": "Superform",
+      "id": "cobak-token",
+      "name": "Cobak",
       "score": 55
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "score": 49
+    },
+    {
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
+      "score": 44
     },
     {
       "id": "chutes",
       "name": "Chutes",
-      "score": 49
+      "score": 43
     },
     {
       "id": "bitkub-coin",
       "name": "KUB Coin",
-      "score": 44
+      "score": 43
+    },
+    {
+      "id": "world-mobile-token",
+      "name": "World Mobile Token",
+      "score": 39
+    },
+    {
+      "id": "medibloc",
+      "name": "Medibloc",
+      "score": 38
+    },
+    {
+      "id": "lorenzo-protocol",
+      "name": "Lorenzo Protocol",
+      "score": 34
     },
     {
       "id": "bora",
       "name": "BORA",
-      "score": 25
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
       "score": 24
     }
   ],
   "left": [
+    {
+      "id": "affine",
+      "name": "affine",
+      "reason": "low volume"
+    },
+    {
+      "id": "bitcast",
+      "name": "Bitcast",
+      "reason": "low volume"
+    },
     {
       "id": "bitdca",
       "name": "BitDCA",
@@ -39,14 +69,34 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "doppler-finance",
-      "name": "doppler-finance",
+      "id": "dogelon-mars",
+      "name": "dogelon-mars",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hakimi",
+      "name": "hakimi",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "reason": "low volume"
+    },
+    {
+      "id": "le-chonk",
+      "name": "le-chonk",
       "reason": "dropped out of top N"
     },
     {
       "id": "marscat-token",
       "name": "Marscat Token",
       "reason": "low volume"
+    },
+    {
+      "id": "mira-3",
+      "name": "mira-3",
+      "reason": "dropped out of top N"
     },
     {
       "id": "moolah",
@@ -59,13 +109,18 @@
       "reason": "low volume"
     },
     {
-      "id": "ocean-protocol",
-      "name": "Ocean Protocol",
+      "id": "pocket-network",
+      "name": "pocket-network",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
       "reason": "low volume"
     },
     {
-      "id": "tread-fi",
-      "name": "Tread.fi",
+      "id": "tau-fa",
+      "name": "TAU FA",
       "reason": "low volume"
     }
   ]
