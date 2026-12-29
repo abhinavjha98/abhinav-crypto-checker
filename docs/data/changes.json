@@ -2,29 +2,29 @@
   "compared_to": "2026-12-28",
   "entered": [
     {
+      "id": "ondo-magnificent-7-and-crypto-portfolio",
+      "name": "Ondo Magnificent 7 and Crypto Portfolio",
+      "score": 67
+    },
+    {
       "id": "banana-gun",
       "name": "Banana Gun",
-      "score": 56
-    },
-    {
-      "id": "anime",
-      "name": "Animecoin",
-      "score": 51
-    },
-    {
-      "id": "dappos",
-      "name": "DAPPOS",
-      "score": 44
+      "score": 58
     },
     {
       "id": "certik",
       "name": "Shentu",
-      "score": 43
+      "score": 51
+    },
+    {
+      "id": "anime",
+      "name": "Animecoin",
+      "score": 50
     },
     {
       "id": "cobak-token",
       "name": "Cobak",
-      "score": 43
+      "score": 44
     },
     {
       "id": "bitdca",
@@ -32,9 +32,19 @@
       "score": 42
     },
     {
+      "id": "apyusd",
+      "name": "apyUSD",
+      "score": 38
+    },
+    {
       "id": "tokamak-network",
       "name": "Tokamak Network",
       "score": 35
+    },
+    {
+      "id": "lcx",
+      "name": "LCX",
+      "score": 25
     }
   ],
   "left": [
@@ -49,8 +59,8 @@
       "reason": "low volume"
     },
     {
-      "id": "axycoin",
-      "name": "AxyCoin",
+      "id": "btse-token",
+      "name": "BTSE Token",
       "reason": "low volume"
     },
     {
@@ -59,19 +69,29 @@
       "reason": "low volume"
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
-      "reason": "low volume"
-    },
-    {
       "id": "humanity",
       "name": "humanity",
       "reason": "dropped out of top N"
     },
     {
-      "id": "mira-3",
-      "name": "mira-3",
-      "reason": "dropped out of top N"
+      "id": "iota-2",
+      "name": "iota",
+      "reason": "low volume"
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "reason": "low volume"
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "reason": "low volume"
+    },
+    {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "reason": "low volume"
     },
     {
       "id": "permacast",
@@ -79,13 +99,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "qanplatform",
-      "name": "QANplatform",
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
       "reason": "low volume"
     },
     {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
+      "id": "sogni-ai",
+      "name": "Sogni AI",
       "reason": "low volume"
     },
     {
@@ -101,11 +121,6 @@
     {
       "id": "usdu",
       "name": "USDu",
-      "reason": "low volume"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
