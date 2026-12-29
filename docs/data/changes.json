@@ -4,34 +4,69 @@
     {
       "id": "banana-gun",
       "name": "Banana Gun",
-      "score": 50
+      "score": 56
+    },
+    {
+      "id": "anime",
+      "name": "Animecoin",
+      "score": 51
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 44
+    },
+    {
+      "id": "certik",
+      "name": "Shentu",
+      "score": 43
     },
     {
       "id": "cobak-token",
       "name": "Cobak",
-      "score": 46
+      "score": 43
     },
     {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "score": 38
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 42
     },
     {
-      "id": "zano",
-      "name": "Zano",
-      "score": 34
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "score": 26
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "score": 35
     }
   ],
   "left": [
     {
+      "id": "ardor",
+      "name": "Ardor",
+      "reason": "low volume"
+    },
+    {
       "id": "asset",
       "name": "REAL",
       "reason": "low volume"
+    },
+    {
+      "id": "axycoin",
+      "name": "AxyCoin",
+      "reason": "low volume"
+    },
+    {
+      "id": "general-impressions",
+      "name": "General Impressions",
+      "reason": "low volume"
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "humanity",
+      "name": "humanity",
+      "reason": "dropped out of top N"
     },
     {
       "id": "mira-3",
@@ -39,8 +74,38 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "permacast",
+      "name": "permacast",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "reason": "low volume"
+    },
+    {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
+      "reason": "low volume"
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "reason": "low volume"
+    },
+    {
+      "id": "tread-fi",
+      "name": "Tread.fi",
+      "reason": "low volume"
+    },
+    {
+      "id": "usdu",
+      "name": "USDu",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
