@@ -2,39 +2,34 @@
   "compared_to": "2026-12-29",
   "entered": [
     {
-      "id": "ethereum-strato",
-      "name": "Ethereum STRATO",
-      "score": 57
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 55
-    },
-    {
-      "id": "asset",
-      "name": "REAL",
-      "score": 53
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "score": 56
     },
     {
       "id": "bc-token",
       "name": "BCGame Coin",
-      "score": 53
+      "score": 55
     },
     {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 47
+      "id": "ethereum-strato",
+      "name": "Ethereum STRATO",
+      "score": 55
     },
     {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 43
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "score": 54
+    },
+    {
+      "id": "asset",
+      "name": "REAL",
+      "score": 54
     },
     {
       "id": "sogni-ai",
       "name": "Sogni AI",
-      "score": 43
+      "score": 44
     },
     {
       "id": "dappos",
@@ -42,18 +37,13 @@
       "score": 42
     },
     {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "score": 42
-    },
-    {
-      "id": "iagon",
-      "name": "Iagon",
+      "id": "general-impressions",
+      "name": "General Impressions",
       "score": 41
     },
     {
-      "id": "general-impressions",
-      "name": "General Impressions",
+      "id": "swissborg",
+      "name": "SwissBorg",
       "score": 41
     },
     {
@@ -62,24 +52,29 @@
       "score": 38
     },
     {
-      "id": "zano",
-      "name": "Zano",
+      "id": "swarm-bzz",
+      "name": "Swarm",
+      "score": 37
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
       "score": 36
     },
     {
       "id": "hakimi",
       "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 34
+      "score": 35
     },
     {
-      "id": "ardor",
-      "name": "Ardor",
-      "score": 26
+      "id": "zcoin",
+      "name": "Firo",
+      "score": 22
     },
     {
       "id": "xphere",
       "name": "Xphere",
-      "score": 14
+      "score": 17
     }
   ],
   "left": [
@@ -99,13 +94,18 @@
       "reason": "low volume"
     },
     {
-      "id": "hashkey-ecopoints",
-      "name": "HashKey Platform Token",
+      "id": "hippius",
+      "name": "Hippius",
       "reason": "low volume"
     },
     {
       "id": "medibloc",
       "name": "Medibloc",
+      "reason": "low volume"
+    },
+    {
+      "id": "ondo-magnificent-7-and-crypto-portfolio",
+      "name": "Ondo Magnificent 7 and Crypto Portfolio",
       "reason": "low volume"
     },
     {
@@ -119,28 +119,18 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "pulsechain-peacock",
-      "name": "pulsechain-peacock",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "qanplatform",
-      "name": "QANplatform",
+      "id": "quark-chain",
+      "name": "QuarkChain",
       "reason": "low volume"
     },
     {
-      "id": "rich-kids-of-tao",
-      "name": "Green Compute",
+      "id": "researchcoin",
+      "name": "ResearchCoin",
       "reason": "low volume"
     },
     {
       "id": "tokamak-network",
       "name": "Tokamak Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
