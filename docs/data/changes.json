@@ -1,126 +1,71 @@
 {
-  "compared_to": "2026-12-28",
+  "compared_to": "2026-12-29",
   "entered": [
-    {
-      "id": "ondo-magnificent-7-and-crypto-portfolio",
-      "name": "Ondo Magnificent 7 and Crypto Portfolio",
-      "score": 67
-    },
-    {
-      "id": "banana-gun",
-      "name": "Banana Gun",
-      "score": 58
-    },
-    {
-      "id": "certik",
-      "name": "Shentu",
-      "score": 51
-    },
-    {
-      "id": "anime",
-      "name": "Animecoin",
-      "score": 50
-    },
-    {
-      "id": "cobak-token",
-      "name": "Cobak",
-      "score": 44
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 42
-    },
-    {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "score": 38
-    },
-    {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "score": 35
-    },
-    {
-      "id": "lcx",
-      "name": "LCX",
-      "score": 25
-    }
-  ],
-  "left": [
-    {
-      "id": "ardor",
-      "name": "Ardor",
-      "reason": "low volume"
-    },
     {
       "id": "asset",
       "name": "REAL",
-      "reason": "low volume"
-    },
-    {
-      "id": "btse-token",
-      "name": "BTSE Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "general-impressions",
-      "name": "General Impressions",
-      "reason": "low volume"
-    },
-    {
-      "id": "humanity",
-      "name": "humanity",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "iota-2",
-      "name": "iota",
-      "reason": "low volume"
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "reason": "low volume"
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "reason": "low volume"
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "reason": "low volume"
-    },
-    {
-      "id": "permacast",
-      "name": "permacast",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "reason": "low volume"
+      "score": 54
     },
     {
       "id": "sogni-ai",
       "name": "Sogni AI",
+      "score": 42
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 40
+    },
+    {
+      "id": "iota-2",
+      "name": "iota",
+      "score": 39
+    },
+    {
+      "id": "general-impressions",
+      "name": "General Impressions",
+      "score": 39
+    },
+    {
+      "id": "ardor",
+      "name": "Ardor",
+      "score": 24
+    },
+    {
+      "id": "xphere",
+      "name": "Xphere",
+      "score": 18
+    }
+  ],
+  "left": [
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
       "reason": "low volume"
     },
     {
-      "id": "swissborg",
-      "name": "SwissBorg",
+      "id": "axycoin",
+      "name": "AxyCoin",
       "reason": "low volume"
     },
     {
-      "id": "tread-fi",
-      "name": "Tread.fi",
+      "id": "dogelon-mars",
+      "name": "dogelon-mars",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "gradients",
+      "name": "Gradients",
       "reason": "low volume"
     },
     {
-      "id": "usdu",
-      "name": "USDu",
+      "id": "medibloc",
+      "name": "Medibloc",
+      "reason": "low volume"
+    },
+    {
+      "id": "palladium-network",
+      "name": "Palladium Network",
       "reason": "low volume"
     }
   ]
