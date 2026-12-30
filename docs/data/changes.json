@@ -2,9 +2,14 @@
   "compared_to": "2026-12-29",
   "entered": [
     {
+      "id": "ethereum-strato",
+      "name": "Ethereum STRATO",
+      "score": 57
+    },
+    {
       "id": "nkyc-token",
       "name": "NKYC Token",
-      "score": 54
+      "score": 55
     },
     {
       "id": "asset",
@@ -12,14 +17,39 @@
       "score": 53
     },
     {
-      "id": "dappos",
-      "name": "DAPPOS",
-      "score": 44
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 53
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 47
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
+      "score": 43
     },
     {
       "id": "sogni-ai",
       "name": "Sogni AI",
       "score": 43
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 42
+    },
+    {
+      "id": "swissborg",
+      "name": "SwissBorg",
+      "score": 42
+    },
+    {
+      "id": "iagon",
+      "name": "Iagon",
+      "score": 41
     },
     {
       "id": "general-impressions",
@@ -32,24 +62,24 @@
       "score": 38
     },
     {
+      "id": "zano",
+      "name": "Zano",
+      "score": 36
+    },
+    {
       "id": "hakimi",
       "name": "\u54c8\u57fa\u7c73 (Hajimi)",
       "score": 34
     },
     {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 34
-    },
-    {
       "id": "ardor",
       "name": "Ardor",
-      "score": 23
+      "score": 26
     },
     {
       "id": "xphere",
       "name": "Xphere",
-      "score": 16
+      "score": 14
     }
   ],
   "left": [
@@ -59,8 +89,18 @@
       "reason": "low volume"
     },
     {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
       "id": "gradients",
       "name": "Gradients",
+      "reason": "low volume"
+    },
+    {
+      "id": "hashkey-ecopoints",
+      "name": "HashKey Platform Token",
       "reason": "low volume"
     },
     {
@@ -69,13 +109,38 @@
       "reason": "low volume"
     },
     {
+      "id": "palladium-network",
+      "name": "Palladium Network",
+      "reason": "low volume"
+    },
+    {
       "id": "peanut-the-squirrel",
       "name": "peanut-the-squirrel",
       "reason": "dropped out of top N"
     },
     {
+      "id": "pulsechain-peacock",
+      "name": "pulsechain-peacock",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "qanplatform",
+      "name": "QANplatform",
+      "reason": "low volume"
+    },
+    {
+      "id": "rich-kids-of-tao",
+      "name": "Green Compute",
+      "reason": "low volume"
+    },
+    {
       "id": "tokamak-network",
       "name": "Tokamak Network",
+      "reason": "low volume"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
