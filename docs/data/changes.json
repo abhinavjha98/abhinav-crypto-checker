@@ -2,56 +2,61 @@
   "compared_to": "2026-12-29",
   "entered": [
     {
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "score": 54
+    },
+    {
       "id": "asset",
       "name": "REAL",
-      "score": 54
+      "score": 53
+    },
+    {
+      "id": "dappos",
+      "name": "DAPPOS",
+      "score": 44
     },
     {
       "id": "sogni-ai",
       "name": "Sogni AI",
-      "score": 42
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 40
-    },
-    {
-      "id": "iota-2",
-      "name": "iota",
-      "score": 39
+      "score": 43
     },
     {
       "id": "general-impressions",
       "name": "General Impressions",
-      "score": 39
+      "score": 41
+    },
+    {
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 38
+    },
+    {
+      "id": "hakimi",
+      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
+      "score": 34
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "score": 34
     },
     {
       "id": "ardor",
       "name": "Ardor",
-      "score": 24
+      "score": 23
     },
     {
       "id": "xphere",
       "name": "Xphere",
-      "score": 18
+      "score": 16
     }
   ],
   "left": [
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "reason": "low volume"
-    },
-    {
       "id": "axycoin",
       "name": "AxyCoin",
       "reason": "low volume"
-    },
-    {
-      "id": "dogelon-mars",
-      "name": "dogelon-mars",
-      "reason": "dropped out of top N"
     },
     {
       "id": "gradients",
@@ -64,8 +69,13 @@
       "reason": "low volume"
     },
     {
-      "id": "palladium-network",
-      "name": "Palladium Network",
+      "id": "peanut-the-squirrel",
+      "name": "peanut-the-squirrel",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
       "reason": "low volume"
     }
   ]
