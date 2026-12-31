@@ -2,41 +2,116 @@
   "compared_to": "2026-12-30",
   "entered": [
     {
+      "id": "xeffy",
+      "name": "Xeffy",
+      "score": 56
+    },
+    {
+      "id": "gno-land",
+      "name": "Gno.land",
+      "score": 56
+    },
+    {
+      "id": "milk-alliance",
+      "name": "MiL.k",
+      "score": 56
+    },
+    {
+      "id": "numa-x",
+      "name": "NUMA-X",
+      "score": 49
+    },
+    {
+      "id": "hastra-auto",
+      "name": "Hastra AUTO",
+      "score": 48
+    },
+    {
+      "id": "chainflip",
+      "name": "Chainflip",
+      "score": 45
+    },
+    {
+      "id": "bora",
+      "name": "BORA",
+      "score": 45
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
+      "score": 44
+    },
+    {
+      "id": "iagon",
+      "name": "Iagon",
+      "score": 43
+    },
+    {
       "id": "railgun",
       "name": "Railgun",
       "score": 41
     },
     {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 38
+      "id": "medibloc",
+      "name": "Medibloc",
+      "score": 39
     },
     {
-      "id": "quark-chain",
-      "name": "QuarkChain",
-      "score": 35
+      "id": "zano",
+      "name": "Zano",
+      "score": 34
+    },
+    {
+      "id": "ardor",
+      "name": "Ardor",
+      "score": 32
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "score": 29
     },
     {
       "id": "adshares",
       "name": "Adshares",
-      "score": 27
+      "score": 28
     },
     {
       "id": "researchcoin",
       "name": "ResearchCoin",
-      "score": 18
+      "score": 17
     }
   ],
   "left": [
     {
-      "id": "bitkub-coin",
-      "name": "KUB Coin",
+      "id": "affine",
+      "name": "affine",
+      "reason": "low volume"
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
       "reason": "low volume"
     },
     {
       "id": "dogelon-mars",
       "name": "dogelon-mars",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "infinity-gaming",
+      "name": "Infinity Gaming",
+      "reason": "low volume"
+    },
+    {
+      "id": "sapien-2",
+      "name": "sapien-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
+      "reason": "low volume"
     }
   ]
 }
