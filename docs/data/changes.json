@@ -1,137 +1,42 @@
 {
-  "compared_to": "2026-12-29",
+  "compared_to": "2026-12-30",
   "entered": [
     {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 56
-    },
-    {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "score": 55
-    },
-    {
-      "id": "ethereum-strato",
-      "name": "Ethereum STRATO",
-      "score": 55
-    },
-    {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "score": 54
-    },
-    {
-      "id": "asset",
-      "name": "REAL",
-      "score": 54
-    },
-    {
-      "id": "sogni-ai",
-      "name": "Sogni AI",
-      "score": 44
-    },
-    {
-      "id": "dappos",
-      "name": "DAPPOS",
-      "score": 42
-    },
-    {
-      "id": "general-impressions",
-      "name": "General Impressions",
+      "id": "railgun",
+      "name": "Railgun",
       "score": 41
     },
     {
-      "id": "swissborg",
-      "name": "SwissBorg",
-      "score": 41
-    },
-    {
-      "id": "bonfida",
-      "name": "Bonfida",
+      "id": "milk-alliance",
+      "name": "MiL.k",
       "score": 38
-    },
-    {
-      "id": "swarm-bzz",
-      "name": "Swarm",
-      "score": 37
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
-      "score": 36
-    },
-    {
-      "id": "hakimi",
-      "name": "\u54c8\u57fa\u7c73 (Hajimi)",
-      "score": 35
-    },
-    {
-      "id": "zcoin",
-      "name": "Firo",
-      "score": 22
-    },
-    {
-      "id": "xphere",
-      "name": "Xphere",
-      "score": 17
-    }
-  ],
-  "left": [
-    {
-      "id": "axycoin",
-      "name": "AxyCoin",
-      "reason": "low volume"
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "reason": "low volume"
-    },
-    {
-      "id": "gradients",
-      "name": "Gradients",
-      "reason": "low volume"
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "reason": "low volume"
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "reason": "low volume"
-    },
-    {
-      "id": "ondo-magnificent-7-and-crypto-portfolio",
-      "name": "Ondo Magnificent 7 and Crypto Portfolio",
-      "reason": "low volume"
-    },
-    {
-      "id": "palladium-network",
-      "name": "Palladium Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "peanut-the-squirrel",
-      "name": "peanut-the-squirrel",
-      "reason": "dropped out of top N"
     },
     {
       "id": "quark-chain",
       "name": "QuarkChain",
-      "reason": "low volume"
+      "score": 35
+    },
+    {
+      "id": "adshares",
+      "name": "Adshares",
+      "score": 27
     },
     {
       "id": "researchcoin",
       "name": "ResearchCoin",
+      "score": 18
+    }
+  ],
+  "left": [
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
       "reason": "low volume"
     },
     {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "reason": "low volume"
+      "id": "dogelon-mars",
+      "name": "dogelon-mars",
+      "reason": "dropped out of top N"
     }
   ]
 }
