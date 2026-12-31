@@ -2,96 +2,131 @@
   "compared_to": "2026-12-30",
   "entered": [
     {
-      "id": "xeffy",
-      "name": "Xeffy",
-      "score": 56
+      "id": "axycoin",
+      "name": "AxyCoin",
+      "score": 62
     },
     {
       "id": "gno-land",
       "name": "Gno.land",
-      "score": 56
+      "score": 58
+    },
+    {
+      "id": "mag7-ssi",
+      "name": "MAG7.ssi",
+      "score": 58
     },
     {
       "id": "milk-alliance",
       "name": "MiL.k",
-      "score": 56
+      "score": 57
     },
     {
-      "id": "numa-x",
-      "name": "NUMA-X",
-      "score": 49
+      "id": "kaio",
+      "name": "KAIO",
+      "score": 55
+    },
+    {
+      "id": "xeffy",
+      "name": "Xeffy",
+      "score": 55
     },
     {
       "id": "hastra-auto",
       "name": "Hastra AUTO",
-      "score": 48
+      "score": 49
     },
     {
-      "id": "chainflip",
-      "name": "Chainflip",
-      "score": 45
+      "id": "numa-x",
+      "name": "NUMA-X",
+      "score": 48
     },
     {
       "id": "bora",
       "name": "BORA",
-      "score": 45
+      "score": 46
     },
     {
       "id": "tokamak-network",
       "name": "Tokamak Network",
+      "score": 45
+    },
+    {
+      "id": "chainflip",
+      "name": "Chainflip",
       "score": 44
     },
     {
       "id": "iagon",
       "name": "Iagon",
-      "score": 43
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 41
+      "score": 40
     },
     {
       "id": "medibloc",
       "name": "Medibloc",
-      "score": 39
+      "score": 40
     },
     {
-      "id": "zano",
-      "name": "Zano",
-      "score": 34
+      "id": "rhea-2",
+      "name": "RHEA",
+      "score": 40
+    },
+    {
+      "id": "call-dog",
+      "name": "CALL DOG",
+      "score": 36
+    },
+    {
+      "id": "quark-chain",
+      "name": "QuarkChain",
+      "score": 35
     },
     {
       "id": "ardor",
       "name": "Ardor",
-      "score": 32
+      "score": 34
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
+      "score": 33
     },
     {
       "id": "hippius",
       "name": "Hippius",
-      "score": 29
+      "score": 32
     },
     {
       "id": "adshares",
       "name": "Adshares",
-      "score": 28
+      "score": 27
+    },
+    {
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
+      "score": 25
+    },
+    {
+      "id": "nano",
+      "name": "Nano",
+      "score": 24
     },
     {
       "id": "researchcoin",
       "name": "ResearchCoin",
-      "score": 17
+      "score": 18
     }
   ],
   "left": [
     {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
-    },
-    {
       "id": "ao-computer",
       "name": "ao Computer",
       "reason": "low volume"
+    },
+    {
+      "id": "bonfida",
+      "name": "bonfida",
+      "reason": "dropped out of top N"
     },
     {
       "id": "dogelon-mars",
@@ -104,14 +139,19 @@
       "reason": "low volume"
     },
     {
-      "id": "sapien-2",
-      "name": "sapien-2",
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "pulsechain-peacock",
+      "name": "pulsechain-peacock",
       "reason": "dropped out of top N"
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
-      "reason": "low volume"
+      "id": "sapien-2",
+      "name": "sapien-2",
+      "reason": "dropped out of top N"
     }
   ]
 }
