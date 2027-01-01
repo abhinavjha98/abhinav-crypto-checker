@@ -4,32 +4,42 @@
     {
       "id": "sapien-2",
       "name": "Sapien",
-      "score": 62
+      "score": 64
     },
     {
       "id": "perle",
       "name": "Perle",
-      "score": 56
+      "score": 57
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "score": 55
+    },
+    {
+      "id": "orochi-network",
+      "name": "Orochi Network",
+      "score": 52
     },
     {
       "id": "naoris",
       "name": "NaoX Protocol",
-      "score": 48
+      "score": 49
     },
     {
-      "id": "elephant-money",
-      "name": "Elephant Money",
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
       "score": 47
     },
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 46
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 40
     },
     {
       "id": "railgun",
       "name": "Railgun",
-      "score": 39
+      "score": 38
     }
   ],
   "left": [
@@ -44,8 +54,8 @@
       "reason": "low volume"
     },
     {
-      "id": "deapcoin",
-      "name": "DEAPCOIN",
+      "id": "bc-token",
+      "name": "BCGame Coin",
       "reason": "low volume"
     },
     {
@@ -64,9 +74,29 @@
       "reason": "low volume"
     },
     {
-      "id": "rhea-2",
-      "name": "rhea-2",
-      "reason": "dropped out of top N"
+      "id": "rich-kids-of-tao",
+      "name": "Green Compute",
+      "reason": "low volume"
+    },
+    {
+      "id": "templar",
+      "name": "\u03c4emplar",
+      "reason": "low volume"
+    },
+    {
+      "id": "unipoly",
+      "name": "Unipoly",
+      "reason": "low volume"
+    },
+    {
+      "id": "xphere",
+      "name": "Xphere",
+      "reason": "low volume"
+    },
+    {
+      "id": "zano",
+      "name": "Zano",
+      "reason": "low volume"
     },
     {
       "id": "zcoin",
