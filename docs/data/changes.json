@@ -2,9 +2,9 @@
   "compared_to": "2026-12-31",
   "entered": [
     {
-      "id": "sapien-2",
-      "name": "Sapien",
-      "score": 63
+      "id": "perle",
+      "name": "Perle",
+      "score": 62
     },
     {
       "id": "btse-token",
@@ -12,19 +12,24 @@
       "score": 58
     },
     {
-      "id": "perle",
-      "name": "Perle",
-      "score": 57
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "score": 55
+    },
+    {
+      "id": "pulsechain-peacock",
+      "name": "PulseChain Peacock",
+      "score": 55
     },
     {
       "id": "orochi-network",
       "name": "Orochi Network",
-      "score": 52
+      "score": 53
     },
     {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 51
+      "id": "naoris",
+      "name": "NaoX Protocol",
+      "score": 50
     },
     {
       "id": "re-protocol-reusde",
@@ -32,34 +37,19 @@
       "score": 48
     },
     {
-      "id": "naoris",
-      "name": "NaoX Protocol",
-      "score": 48
-    },
-    {
-      "id": "railgun",
-      "name": "Railgun",
-      "score": 43
-    },
-    {
       "id": "bitdca",
       "name": "BitDCA",
       "score": 42
     },
     {
-      "id": "bonfida",
-      "name": "Bonfida",
-      "score": 39
-    },
-    {
-      "id": "ao-computer",
-      "name": "ao Computer",
-      "score": 32
+      "id": "fuzzybear",
+      "name": "Fuzzybear",
+      "score": 34
     },
     {
       "id": "moolah",
       "name": "Moolah",
-      "score": 28
+      "score": 29
     }
   ],
   "left": [
@@ -74,14 +64,39 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "affine",
+      "name": "affine",
+      "reason": "low volume"
+    },
+    {
       "id": "apyusd",
       "name": "apyUSD",
+      "reason": "low volume"
+    },
+    {
+      "id": "ardor",
+      "name": "Ardor",
+      "reason": "low volume"
+    },
+    {
+      "id": "aria-chain",
+      "name": "ARIA NETWORK",
       "reason": "low volume"
     },
     {
       "id": "bc-token",
       "name": "BCGame Coin",
       "reason": "low volume"
+    },
+    {
+      "id": "chainflip",
+      "name": "Chainflip",
+      "reason": "low volume"
+    },
+    {
+      "id": "gm-3",
+      "name": "gm-3",
+      "reason": "dropped out of top N"
     },
     {
       "id": "hippius",
@@ -109,13 +124,18 @@
       "reason": "low volume"
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
       "reason": "low volume"
     },
     {
-      "id": "polyswarm",
-      "name": "PolySwarm",
+      "id": "quark-chain",
+      "name": "QuarkChain",
+      "reason": "low volume"
+    },
+    {
+      "id": "researchcoin",
+      "name": "ResearchCoin",
       "reason": "low volume"
     },
     {
@@ -126,11 +146,6 @@
     {
       "id": "swarm-bzz",
       "name": "Swarm",
-      "reason": "low volume"
-    },
-    {
-      "id": "tacit-token",
-      "name": "Tacit Token",
       "reason": "low volume"
     },
     {
