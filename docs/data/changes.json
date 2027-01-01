@@ -4,7 +4,12 @@
     {
       "id": "sapien-2",
       "name": "Sapien",
-      "score": 64
+      "score": 63
+    },
+    {
+      "id": "btse-token",
+      "name": "BTSE Token",
+      "score": 58
     },
     {
       "id": "perle",
@@ -12,37 +17,57 @@
       "score": 57
     },
     {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 55
-    },
-    {
       "id": "orochi-network",
       "name": "Orochi Network",
       "score": 52
     },
     {
-      "id": "naoris",
-      "name": "NaoX Protocol",
-      "score": 49
+      "id": "marscat-token",
+      "name": "Marscat Token",
+      "score": 51
     },
     {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
-      "score": 47
+      "score": 48
     },
     {
-      "id": "bonfida",
-      "name": "Bonfida",
-      "score": 40
+      "id": "naoris",
+      "name": "NaoX Protocol",
+      "score": 48
     },
     {
       "id": "railgun",
       "name": "Railgun",
-      "score": 38
+      "score": 43
+    },
+    {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "score": 42
+    },
+    {
+      "id": "bonfida",
+      "name": "Bonfida",
+      "score": 39
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
+      "score": 32
+    },
+    {
+      "id": "moolah",
+      "name": "Moolah",
+      "score": 28
     }
   ],
   "left": [
+    {
+      "id": "3jane-usd3",
+      "name": "3Jane USD3",
+      "reason": "low volume"
+    },
     {
       "id": "adshares",
       "name": "adshares",
@@ -59,6 +84,11 @@
       "reason": "low volume"
     },
     {
+      "id": "hippius",
+      "name": "Hippius",
+      "reason": "low volume"
+    },
+    {
       "id": "iagon",
       "name": "Iagon",
       "reason": "low volume"
@@ -69,8 +99,23 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "mag7-ssi",
+      "name": "MAG7.ssi",
+      "reason": "low volume"
+    },
+    {
+      "id": "medibloc",
+      "name": "Medibloc",
+      "reason": "low volume"
+    },
+    {
       "id": "nkyc-token",
       "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "polyswarm",
+      "name": "PolySwarm",
       "reason": "low volume"
     },
     {
@@ -79,8 +124,18 @@
       "reason": "low volume"
     },
     {
-      "id": "templar",
-      "name": "\u03c4emplar",
+      "id": "swarm-bzz",
+      "name": "Swarm",
+      "reason": "low volume"
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "tokamak-network",
+      "name": "Tokamak Network",
       "reason": "low volume"
     },
     {
