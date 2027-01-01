@@ -1,157 +1,77 @@
 {
-  "compared_to": "2026-12-30",
+  "compared_to": "2026-12-31",
   "entered": [
     {
-      "id": "axycoin",
-      "name": "AxyCoin",
+      "id": "sapien-2",
+      "name": "Sapien",
       "score": 62
     },
     {
-      "id": "gno-land",
-      "name": "Gno.land",
-      "score": 58
+      "id": "perle",
+      "name": "Perle",
+      "score": 56
     },
     {
-      "id": "mag7-ssi",
-      "name": "MAG7.ssi",
-      "score": 58
-    },
-    {
-      "id": "milk-alliance",
-      "name": "MiL.k",
-      "score": 57
-    },
-    {
-      "id": "kaio",
-      "name": "KAIO",
-      "score": 55
-    },
-    {
-      "id": "xeffy",
-      "name": "Xeffy",
-      "score": 55
-    },
-    {
-      "id": "hastra-auto",
-      "name": "Hastra AUTO",
-      "score": 49
-    },
-    {
-      "id": "numa-x",
-      "name": "NUMA-X",
+      "id": "naoris",
+      "name": "NaoX Protocol",
       "score": 48
     },
     {
-      "id": "bora",
-      "name": "BORA",
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 47
+    },
+    {
+      "id": "ao-computer",
+      "name": "ao Computer",
       "score": 46
     },
     {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
-      "score": 45
-    },
-    {
-      "id": "chainflip",
-      "name": "Chainflip",
-      "score": 44
-    },
-    {
-      "id": "iagon",
-      "name": "Iagon",
-      "score": 40
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "score": 40
-    },
-    {
-      "id": "rhea-2",
-      "name": "RHEA",
-      "score": 40
-    },
-    {
-      "id": "call-dog",
-      "name": "CALL DOG",
-      "score": 36
-    },
-    {
-      "id": "quark-chain",
-      "name": "QuarkChain",
-      "score": 35
-    },
-    {
-      "id": "ardor",
-      "name": "Ardor",
-      "score": 34
-    },
-    {
-      "id": "zano",
-      "name": "Zano",
-      "score": 33
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "score": 32
-    },
-    {
-      "id": "adshares",
-      "name": "Adshares",
-      "score": 27
-    },
-    {
-      "id": "mass-vehicle-ledger",
-      "name": "MVL",
-      "score": 25
-    },
-    {
-      "id": "nano",
-      "name": "Nano",
-      "score": 24
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "score": 18
+      "id": "railgun",
+      "name": "Railgun",
+      "score": 39
     }
   ],
   "left": [
     {
-      "id": "ao-computer",
-      "name": "ao Computer",
+      "id": "adshares",
+      "name": "adshares",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
       "reason": "low volume"
     },
     {
-      "id": "bonfida",
-      "name": "bonfida",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "dogelon-mars",
-      "name": "dogelon-mars",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "infinity-gaming",
-      "name": "Infinity Gaming",
+      "id": "deapcoin",
+      "name": "DEAPCOIN",
       "reason": "low volume"
     },
     {
-      "id": "marscat-token",
-      "name": "Marscat Token",
+      "id": "iagon",
+      "name": "Iagon",
       "reason": "low volume"
     },
     {
-      "id": "pulsechain-peacock",
-      "name": "pulsechain-peacock",
+      "id": "kaio",
+      "name": "kaio",
       "reason": "dropped out of top N"
     },
     {
-      "id": "sapien-2",
-      "name": "sapien-2",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "rhea-2",
+      "name": "rhea-2",
       "reason": "dropped out of top N"
+    },
+    {
+      "id": "zcoin",
+      "name": "Firo",
+      "reason": "low volume"
     }
   ]
 }
