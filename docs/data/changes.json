@@ -1,176 +1,96 @@
 {
-  "compared_to": "2026-12-31",
+  "compared_to": "2027-01-01",
   "entered": [
     {
-      "id": "perle",
-      "name": "Perle",
-      "score": 62
+      "id": "gamebuild",
+      "name": "GameBuild",
+      "score": 51
     },
     {
-      "id": "btse-token",
-      "name": "BTSE Token",
-      "score": 58
-    },
-    {
-      "id": "marscat-token",
-      "name": "Marscat Token",
-      "score": 55
-    },
-    {
-      "id": "pulsechain-peacock",
-      "name": "PulseChain Peacock",
-      "score": 55
-    },
-    {
-      "id": "orochi-network",
-      "name": "Orochi Network",
-      "score": 53
-    },
-    {
-      "id": "naoris",
-      "name": "NaoX Protocol",
-      "score": 50
-    },
-    {
-      "id": "re-protocol-reusde",
-      "name": "Re Protocol reUSDe",
-      "score": 48
-    },
-    {
-      "id": "bitdca",
-      "name": "BitDCA",
-      "score": 42
-    },
-    {
-      "id": "fuzzybear",
-      "name": "Fuzzybear",
-      "score": 34
-    },
-    {
-      "id": "moolah",
-      "name": "Moolah",
-      "score": 29
-    }
-  ],
-  "left": [
-    {
-      "id": "3jane-usd3",
-      "name": "3Jane USD3",
-      "reason": "low volume"
-    },
-    {
-      "id": "adshares",
-      "name": "adshares",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "affine",
-      "name": "affine",
-      "reason": "low volume"
+      "id": "gm-3",
+      "name": "gm",
+      "score": 44
     },
     {
       "id": "apyusd",
       "name": "apyUSD",
-      "reason": "low volume"
+      "score": 38
+    },
+    {
+      "id": "tx",
+      "name": "tx",
+      "score": 35
     },
     {
       "id": "ardor",
       "name": "Ardor",
-      "reason": "low volume"
-    },
-    {
-      "id": "aria-chain",
-      "name": "ARIA NETWORK",
-      "reason": "low volume"
-    },
-    {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "reason": "low volume"
-    },
-    {
-      "id": "chainflip",
-      "name": "Chainflip",
-      "reason": "low volume"
-    },
-    {
-      "id": "gm-3",
-      "name": "gm-3",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "hippius",
-      "name": "Hippius",
-      "reason": "low volume"
-    },
-    {
-      "id": "iagon",
-      "name": "Iagon",
-      "reason": "low volume"
-    },
-    {
-      "id": "kaio",
-      "name": "kaio",
-      "reason": "dropped out of top N"
-    },
-    {
-      "id": "mag7-ssi",
-      "name": "MAG7.ssi",
-      "reason": "low volume"
-    },
-    {
-      "id": "medibloc",
-      "name": "Medibloc",
-      "reason": "low volume"
-    },
-    {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "reason": "low volume"
-    },
-    {
-      "id": "quark-chain",
-      "name": "QuarkChain",
-      "reason": "low volume"
+      "score": 26
     },
     {
       "id": "researchcoin",
       "name": "ResearchCoin",
+      "score": 18
+    }
+  ],
+  "left": [
+    {
+      "id": "bitkub-coin",
+      "name": "KUB Coin",
       "reason": "low volume"
     },
     {
-      "id": "rich-kids-of-tao",
-      "name": "Green Compute",
+      "id": "dappos",
+      "name": "dappos",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "fuzzybear",
+      "name": "fuzzybear",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hakimi",
+      "name": "hakimi",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "hyperlane",
+      "name": "hyperlane",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "marscat-token",
+      "name": "Marscat Token",
       "reason": "low volume"
     },
     {
-      "id": "swarm-bzz",
-      "name": "Swarm",
+      "id": "mass-vehicle-ledger",
+      "name": "MVL",
       "reason": "low volume"
     },
     {
-      "id": "tokamak-network",
-      "name": "Tokamak Network",
+      "id": "nkyc-token",
+      "name": "NKYC Token",
       "reason": "low volume"
     },
     {
-      "id": "unipoly",
-      "name": "Unipoly",
+      "id": "re-protocol-reusde",
+      "name": "Re Protocol reUSDe",
       "reason": "low volume"
     },
     {
-      "id": "xphere",
-      "name": "Xphere",
+      "id": "rhea-2",
+      "name": "rhea-2",
+      "reason": "dropped out of top N"
+    },
+    {
+      "id": "tacit-token",
+      "name": "Tacit Token",
       "reason": "low volume"
     },
     {
-      "id": "zano",
-      "name": "Zano",
-      "reason": "low volume"
-    },
-    {
-      "id": "zcoin",
-      "name": "Firo",
+      "id": "wiki-cat",
+      "name": "Wiki Cat",
       "reason": "low volume"
     }
   ]
