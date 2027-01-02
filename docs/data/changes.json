@@ -2,29 +2,29 @@
   "compared_to": "2027-01-01",
   "entered": [
     {
-      "id": "gamebuild",
-      "name": "GameBuild",
+      "id": "bc-token",
+      "name": "BCGame Coin",
       "score": 57
     },
     {
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "score": 56
+      "id": "3jane-usd3",
+      "name": "3Jane USD3",
+      "score": 52
     },
     {
       "id": "elephant-money",
       "name": "Elephant Money",
-      "score": 48
+      "score": 47
     },
     {
-      "id": "proprietary-trading-network",
-      "name": "Vanta Network",
-      "score": 42
+      "id": "ekubo-protocol",
+      "name": "Ekubo Protocol",
+      "score": 44
     },
     {
       "id": "vvs-finance",
       "name": "VVS Finance",
-      "score": 42
+      "score": 40
     },
     {
       "id": "railgun",
@@ -32,26 +32,61 @@
       "score": 40
     },
     {
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
+      "score": 40
+    },
+    {
+      "id": "apyusd",
+      "name": "apyUSD",
+      "score": 38
+    },
+    {
       "id": "quark-chain",
       "name": "QuarkChain",
       "score": 35
     },
     {
-      "id": "adshares",
-      "name": "Adshares",
-      "score": 29
-    },
-    {
       "id": "ardor",
       "name": "Ardor",
-      "score": 27
+      "score": 28
+    },
+    {
+      "id": "hippius",
+      "name": "Hippius",
+      "score": 28
+    },
+    {
+      "id": "xphere",
+      "name": "Xphere",
+      "score": 23
+    },
+    {
+      "id": "zcoin",
+      "name": "Firo",
+      "score": 19
+    },
+    {
+      "id": "researchcoin",
+      "name": "ResearchCoin",
+      "score": 16
     }
   ],
   "left": [
     {
+      "id": "bitdca",
+      "name": "BitDCA",
+      "reason": "low volume"
+    },
+    {
       "id": "bitkub-coin",
       "name": "KUB Coin",
       "reason": "low volume"
+    },
+    {
+      "id": "dappos",
+      "name": "dappos",
+      "reason": "dropped out of top N"
     },
     {
       "id": "fuzzybear",
@@ -64,13 +99,13 @@
       "reason": "dropped out of top N"
     },
     {
-      "id": "hyperlane",
-      "name": "hyperlane",
-      "reason": "dropped out of top N"
+      "id": "hodl-8",
+      "name": "HODL",
+      "reason": "low volume"
     },
     {
-      "id": "marscat-token",
-      "name": "Marscat Token",
+      "id": "hunt-token",
+      "name": "Hunt",
       "reason": "low volume"
     },
     {
@@ -79,19 +114,24 @@
       "reason": "low volume"
     },
     {
+      "id": "nano",
+      "name": "Nano",
+      "reason": "low volume"
+    },
+    {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
+      "reason": "low volume"
+    },
+    {
+      "id": "rekt-4",
+      "name": "Rekt",
       "reason": "low volume"
     },
     {
       "id": "rhea-2",
       "name": "rhea-2",
       "reason": "dropped out of top N"
-    },
-    {
-      "id": "score",
-      "name": "Score",
-      "reason": "low volume"
     },
     {
       "id": "tacit-token",
@@ -104,8 +144,8 @@
       "reason": "low volume"
     },
     {
-      "id": "wiki-cat",
-      "name": "Wiki Cat",
+      "id": "templar",
+      "name": "\u03c4emplar",
       "reason": "low volume"
     }
   ]
