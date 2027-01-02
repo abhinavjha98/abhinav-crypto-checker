@@ -4,32 +4,47 @@
     {
       "id": "gamebuild",
       "name": "GameBuild",
-      "score": 51
+      "score": 57
     },
     {
-      "id": "gm-3",
-      "name": "gm",
-      "score": 44
+      "id": "bc-token",
+      "name": "BCGame Coin",
+      "score": 56
     },
     {
-      "id": "apyusd",
-      "name": "apyUSD",
-      "score": 38
+      "id": "elephant-money",
+      "name": "Elephant Money",
+      "score": 48
     },
     {
-      "id": "tx",
-      "name": "tx",
+      "id": "proprietary-trading-network",
+      "name": "Vanta Network",
+      "score": 42
+    },
+    {
+      "id": "vvs-finance",
+      "name": "VVS Finance",
+      "score": 42
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
+      "score": 40
+    },
+    {
+      "id": "quark-chain",
+      "name": "QuarkChain",
       "score": 35
+    },
+    {
+      "id": "adshares",
+      "name": "Adshares",
+      "score": 29
     },
     {
       "id": "ardor",
       "name": "Ardor",
-      "score": 26
-    },
-    {
-      "id": "researchcoin",
-      "name": "ResearchCoin",
-      "score": 18
+      "score": 27
     }
   ],
   "left": [
@@ -37,11 +52,6 @@
       "id": "bitkub-coin",
       "name": "KUB Coin",
       "reason": "low volume"
-    },
-    {
-      "id": "dappos",
-      "name": "dappos",
-      "reason": "dropped out of top N"
     },
     {
       "id": "fuzzybear",
@@ -69,11 +79,6 @@
       "reason": "low volume"
     },
     {
-      "id": "nkyc-token",
-      "name": "NKYC Token",
-      "reason": "low volume"
-    },
-    {
       "id": "re-protocol-reusde",
       "name": "Re Protocol reUSDe",
       "reason": "low volume"
@@ -84,8 +89,18 @@
       "reason": "dropped out of top N"
     },
     {
+      "id": "score",
+      "name": "Score",
+      "reason": "low volume"
+    },
+    {
       "id": "tacit-token",
       "name": "Tacit Token",
+      "reason": "low volume"
+    },
+    {
+      "id": "targon",
+      "name": "Targon",
       "reason": "low volume"
     },
     {
